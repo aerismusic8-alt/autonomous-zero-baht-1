@@ -1,26 +1,26 @@
 [
   {
-    "path": "data/content/drafts/upload2shell-cve-2026-125396.json",
+    "path": "data/content/drafts/progress-map-for-the-lean-formalization-of-alessandro-masullo-s-manuscript.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/the-mythology-of-conscious-ai.json",
+    "path": "data/content/drafts/a-partial-evaluator-for-c.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/the-engineering-manager-s-role-is-under-attack-again.json",
+    "path": "data/content/drafts/a-beginner-s-guide-to-local-ai-with-inkling-qwen-and-unsloth.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/tasklet-yc-p26-is-hiring-product-and-agent-infra-engineers.json",
+    "path": "data/content/drafts/0rwx-a-simple-model-of-ai-usage-inspired-by-unix-permissions.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/pandex-official-european-law-for-ai-agents-over-mcp.json",
+    "path": "data/content/drafts/yes-17m-lines-of-lean-is-a-lot.json",
     "passed": true,
     "errors": []
   }
