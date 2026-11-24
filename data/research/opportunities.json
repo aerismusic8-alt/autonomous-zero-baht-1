@@ -1,190 +1,186 @@
 [
   {
-    "title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
-    "url": "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
-    "summary": " Article URL:  https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3  \n Comments URL:  https://news.ycombinator.com/item?id=50605045  \n Points: 229 \n # Comments: 169 ",
+    "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+    "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+    "summary": " We built NariQ: 3-bit-or-lower quantizations of Qwen3.8-27B that retain near-BF16 quality across agentic tasks, math, multilingual reasoning, and image understanding. To our knowledge, this is the first 3-bit-or-lower quantization that retains BF16 lvl performance on long-horizon agentic tasks. Benchmarks (BF16 / 3-bit / 2.5-bit / 2-bit): - DeepSWE: 39.8 / 41.0 / 41.9 / 28.6 - Terminal-Bench 2.1: 62.6 / 63.8 / 60.2 / 52.4 - AIME 25+26: 97.7 / 98.3 / 96.5 / 86.0 - MSGM: 94.0 / 93.1 / 91.8 / 90.6 - RealWorldQA: 82.4 / 82.4 / 81.3 / 80.9 Decode speed is comparable to other quants on an RTX PRO 6000. Context-length results below (3-bit / 2.5-bit / 2-bit / Unsloth UD-IQ3_XXS): - 4K: 88.9 / 99.2 / 111.7 / 94.7 - 16K: 84.5 / 93.8 / 105.1 / 89.8 - 64K: 70.7 / 77.5 / 85.0 / 74.8 Running these currently require our llama.cpp fork:\n( https://github.com/nari-labs/nari-llama.cpp ) Feedback and questions welcome. We'd love to hear how these perform on your workloads. \n \n Comments URL:  https://news",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-11-23T09:09:38.975650+00:00"
+    "researched_at": "2026-11-24T10:59:17.666434+00:00"
   },
   {
-    "title": "A Partial Evaluator for C",
-    "url": "https://phoenix.labri.fr/software/tempo/",
-    "summary": " Article URL:  https://phoenix.labri.fr/software/tempo/  \n Comments URL:  https://news.ycombinator.com/item?id=50607627  \n Points: 55 \n # Comments: 4 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "software"
-    ],
-    "researched_at": "2026-11-23T09:09:38.975585+00:00"
-  },
-  {
-    "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-    "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-    "summary": " Article URL:  https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth  \n Comments URL:  https://news.ycombinator.com/item?id=50603845  \n Points: 480 \n # Comments: 201 ",
+    "title": "Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex",
+    "url": "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/",
+    "summary": " Article URL:  https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/  \n Comments URL:  https://news.ycombinator.com/item?id=50625888  \n Points: 14 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-11-23T09:09:38.975684+00:00"
+    "researched_at": "2026-11-24T10:59:17.666347+00:00"
   },
   {
-    "title": "0rwx – A simple model of AI usage, inspired by Unix permissions",
-    "url": "https://0rwx.com/",
-    "summary": " Article URL:  https://0rwx.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50605445  \n Points: 52 \n # Comments: 13 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-11-23T09:09:38.975643+00:00"
-  },
-  {
-    "title": "Yes, 17M lines of Lean is a lot",
-    "url": "https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot/",
-    "summary": " Article URL:  https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot/  \n Comments URL:  https://news.ycombinator.com/item?id=50607668  \n Points: 46 \n # Comments: 58 ",
+    "title": "The search for a top dark matter candidate",
+    "url": "https://www.smithsonianmag.com/science-nature/the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field-180989923/",
+    "summary": " Article URL:  https://www.smithsonianmag.com/science-nature/the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field-180989923/  \n Comments URL:  https://news.ycombinator.com/item?id=50620831  \n Points: 48 \n # Comments: 30 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975575+00:00"
+    "researched_at": "2026-11-24T10:59:17.666389+00:00"
   },
   {
-    "title": "XNU Linux: Full OS X GUI Userspace on Linux",
-    "url": "https://github.com/AFK-surf/xnulinux",
-    "summary": " Article URL:  https://github.com/AFK-surf/xnulinux  \n Comments URL:  https://news.ycombinator.com/item?id=50607261  \n Points: 257 \n # Comments: 107 ",
+    "title": "The Power of GraphQL, Without GraphQL",
+    "url": "https://cobalt27.dev/",
+    "summary": " Article URL:  https://cobalt27.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=50621466  \n Points: 55 \n # Comments: 32 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975592+00:00"
+    "researched_at": "2026-11-24T10:59:17.666384+00:00"
   },
   {
-    "title": "What we learned operating auth for 1k APIs",
-    "url": "https://nango.dev/blog/lessons-from-operating-api-auth-for-900-apis/",
-    "summary": " Article URL:  https://nango.dev/blog/lessons-from-operating-api-auth-for-900-apis/  \n Comments URL:  https://news.ycombinator.com/item?id=50606072  \n Points: 41 \n # Comments: 6 ",
+    "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
+    "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
+    "summary": " Article URL:  https://stalw.art/blog/microsoft-exchange-replacement/  \n Comments URL:  https://news.ycombinator.com/item?id=50620349  \n Points: 482 \n # Comments: 258 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975625+00:00"
+    "researched_at": "2026-11-24T10:59:17.666396+00:00"
   },
   {
-    "title": "What Happened to Silicon Valley?",
-    "url": "https://www.oreilly.com/radar/what-happened-to-silicon-valley/",
-    "summary": " Article URL:  https://www.oreilly.com/radar/what-happened-to-silicon-valley/  \n Comments URL:  https://news.ycombinator.com/item?id=50602947  \n Points: 638 \n # Comments: 340 ",
+    "title": "Rune: Rust VM for Emacs",
+    "url": "https://github.com/CeleritasCelery/rune",
+    "summary": " Article URL:  https://github.com/CeleritasCelery/rune  \n Comments URL:  https://news.ycombinator.com/item?id=50622804  \n Points: 42 \n # Comments: 11 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975712+00:00"
+    "researched_at": "2026-11-24T10:59:17.666374+00:00"
   },
   {
-    "title": "Treemap of the Riemann Hypothesis Lean Proof",
-    "url": "https://pengowray.github.io/riemann-zeta-proof-visualizer/",
-    "summary": " Article URL:  https://pengowray.github.io/riemann-zeta-proof-visualizer/  \n Comments URL:  https://news.ycombinator.com/item?id=50606499  \n Points: 79 \n # Comments: 23 ",
+    "title": "Per Arm's request, this site will be discontinued on 4 December 2026 :(",
+    "url": "https://arm.jonpalmisc.com/",
+    "summary": " Article URL:  https://arm.jonpalmisc.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50617499  \n Points: 1048 \n # Comments: 242 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975610+00:00"
+    "researched_at": "2026-11-24T10:59:17.666411+00:00"
   },
   {
-    "title": "The struggle for freedom: How BSD escaped AT&T licensing",
-    "url": "https://fosscomics.com/posts/16.%20BSD%20Unix%20Part%206%20-%20The%20Struggle%20for%20Freedom/",
-    "summary": " Article URL:  https://fosscomics.com/posts/16.%20BSD%20Unix%20Part%206%20-%20The%20Struggle%20for%20Freedom/  \n Comments URL:  https://news.ycombinator.com/item?id=50604123  \n Points: 113 \n # Comments: 38 ",
+    "title": "Nvidia Reinstates Jensen Huang as CEO",
+    "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+    "summary": "  https://nvidianews.nvidia.com/news/nvidia-board-reinstates-j...   https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-congress...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50611576  \n Points: 2581 \n # Comments: 3492 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975677+00:00"
+    "researched_at": "2026-11-24T10:59:17.666423+00:00"
   },
   {
-    "title": "The Usefulness of Useless Knowledge [pdf] (1939)",
-    "url": "https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf",
-    "summary": " Article URL:  https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=50604472  \n Points: 120 \n # Comments: 22 ",
+    "title": "New material gets stronger the more it bends",
+    "url": "https://source.washu.edu/2026/11/breakthrough-material-gets-stronger-the-more-it-bends/",
+    "summary": " Article URL:  https://source.washu.edu/2026/11/breakthrough-material-gets-stronger-the-more-it-bends/  \n Comments URL:  https://news.ycombinator.com/item?id=50610170  \n Points: 30 \n # Comments: 15 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975670+00:00"
+    "researched_at": "2026-11-24T10:59:17.666438+00:00"
   },
   {
-    "title": "The New Docker: Built to Run on Trust",
-    "url": "https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/",
-    "summary": " Article URL:  https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/  \n Comments URL:  https://news.ycombinator.com/item?id=50607194  \n Points: 35 \n # Comments: 56 ",
+    "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
+    "url": "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription",
+    "summary": " Article URL:  https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription  \n Comments URL:  https://news.ycombinator.com/item?id=50622774  \n Points: 375 \n # Comments: 119 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975599+00:00"
+    "researched_at": "2026-11-24T10:59:17.666380+00:00"
   },
   {
-    "title": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
-    "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
-    "summary": " Article URL:  https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife  \n Comments URL:  https://news.ycombinator.com/item?id=50602843  \n Points: 485 \n # Comments: 242 ",
+    "title": "Making a dumb TV just smart enough",
+    "url": "https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/",
+    "summary": " Article URL:  https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/  \n Comments URL:  https://news.ycombinator.com/item?id=50622934  \n Points: 80 \n # Comments: 25 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975721+00:00"
+    "researched_at": "2026-11-24T10:59:17.666368+00:00"
   },
   {
-    "title": "Nyx, the Oldest Internet Service Provider",
-    "url": "https://nyx.net/",
-    "summary": " Article URL:  https://nyx.net/  \n Comments URL:  https://news.ycombinator.com/item?id=50603465  \n Points: 131 \n # Comments: 20 ",
+    "title": "Latent Introspection: LLMs Can Detect Prior Concept Injections",
+    "url": "https://arxiv.org/abs/2602.20031",
+    "summary": " Article URL:  https://arxiv.org/abs/2602.20031  \n Comments URL:  https://news.ycombinator.com/item?id=50620328  \n Points: 61 \n # Comments: 4 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975697+00:00"
+    "researched_at": "2026-11-24T10:59:17.666400+00:00"
   },
   {
-    "title": "Localcode, open source agentic coding on your Mac with one command",
-    "url": "https://github.com/mjwsolo/localcode",
-    "summary": " Article URL:  https://github.com/mjwsolo/localcode  \n Comments URL:  https://news.ycombinator.com/item?id=50604540  \n Points: 58 \n # Comments: 13 ",
+    "title": "Ladybird is now in alpha",
+    "url": "https://ladybird.org/posts/alpha/",
+    "summary": " Article URL:  https://ladybird.org/posts/alpha/  \n Comments URL:  https://news.ycombinator.com/item?id=50614249  \n Points: 1986 \n # Comments: 463 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975663+00:00"
+    "researched_at": "2026-11-24T10:59:17.666418+00:00"
   },
   {
-    "title": "GL.iNet Security Notice 2026-11-20",
-    "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
-    "summary": " Article URL:  https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20  \n Comments URL:  https://news.ycombinator.com/item?id=50604988  \n Points: 191 \n # Comments: 92 ",
+    "title": "GPUI is getting its own repository",
+    "url": "https://github.com/zed-industries/gpui",
+    "summary": " Article URL:  https://github.com/zed-industries/gpui  \n Comments URL:  https://news.ycombinator.com/item?id=50619103  \n Points: 264 \n # Comments: 102 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975657+00:00"
+    "researched_at": "2026-11-24T10:59:17.666407+00:00"
   },
   {
-    "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-    "url": "https://spelunkr.tv",
-    "summary": " Article URL:  https://spelunkr.tv  \n Comments URL:  https://news.ycombinator.com/item?id=50606192  \n Points: 493 \n # Comments: 74 ",
+    "title": "Freeing the iPod Nano 5G",
+    "url": "https://viktorkrapivin.com/blog/nano5g-priv-prvd",
+    "summary": " Article URL:  https://viktorkrapivin.com/blog/nano5g-priv-prvd  \n Comments URL:  https://news.ycombinator.com/item?id=50620721  \n Points: 112 \n # Comments: 12 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975618+00:00"
+    "researched_at": "2026-11-24T10:59:17.666393+00:00"
   },
   {
-    "title": "CollectWise (YC F24) Is Hiring",
-    "url": "https://www.ycombinator.com/companies/collectwise/jobs/lgobCse-founding-customer-success-manager",
-    "summary": " Article URL:  https://www.ycombinator.com/companies/collectwise/jobs/lgobCse-founding-customer-success-manager  \n Comments URL:  https://news.ycombinator.com/item?id=50608390  \n Points: 0 \n # Comments: 0 ",
+    "title": "Drone Maps of Salvage Yards",
+    "url": "https://salvageyarddrone.wordpress.com/",
+    "summary": " Article URL:  https://salvageyarddrone.wordpress.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50623515  \n Points: 84 \n # Comments: 35 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975560+00:00"
+    "researched_at": "2026-11-24T10:59:17.666364+00:00"
   },
   {
-    "title": "Assume People Are Not Interested in Your Blog Post",
-    "url": "https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post/",
-    "summary": " Article URL:  https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post/  \n Comments URL:  https://news.ycombinator.com/item?id=50603143  \n Points: 183 \n # Comments: 93 ",
+    "title": "Bored.com: Fun, interesting and cool websites to explore when bored",
+    "url": "https://www.bored.com/",
+    "summary": " Article URL:  https://www.bored.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50619207  \n Points: 247 \n # Comments: 53 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975704+00:00"
+    "researched_at": "2026-11-24T10:59:17.666403+00:00"
   },
   {
-    "title": "A miniature San Francisco with live buses, planes and boats",
-    "url": "https://smallsf.com/",
-    "summary": " Article URL:  https://smallsf.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50603589  \n Points: 261 \n # Comments: 92 ",
+    "title": "AMD EPYC Zen 6 vs. Zen 1 Performance: 12.1x Geo Mean in Less Than 10 Years",
+    "url": "https://www.phoronix.com/review/amd-epyc-9006-7601",
+    "summary": " Article URL:  https://www.phoronix.com/review/amd-epyc-9006-7601  \n Comments URL:  https://news.ycombinator.com/item?id=50624061  \n Points: 94 \n # Comments: 35 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-23T09:09:38.975690+00:00"
+    "researched_at": "2026-11-24T10:59:17.666360+00:00"
+  },
+  {
+    "title": "2035 Came Early",
+    "url": "https://fzakaria.com/2026/11/23/2035-came-early",
+    "summary": " Article URL:  https://fzakaria.com/2026/11/23/2035-came-early  \n Comments URL:  https://news.ycombinator.com/item?id=50624497  \n Points: 243 \n # Comments: 66 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-11-24T10:59:17.666355+00:00"
+  },
+  {
+    "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
+    "url": "https://twitter.com/ylecun/status/2124550037912920090",
+    "summary": " Article URL:  https://twitter.com/ylecun/status/2124550037912920090  \n Comments URL:  https://news.ycombinator.com/item?id=50615308  \n Points: 1692 \n # Comments: 946 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-11-24T10:59:17.666415+00:00"
   }
 ]
