@@ -1,203 +1,194 @@
 [
   {
-    "title": "Launch HN: Versine (YC F26) – MCP to send and receive money",
-    "url": "https://news.ycombinator.com/item?id=50634426",
-    "summary": " Hey HN, we’re Harshith, Param, and Vishnu and we're building Versine ( https://versine.com ). Versine lets you send and request money just by talking or texting with your AI (think Venmo with an MCP). We’re software engineers who have worked on distributed systems at Stripe, Databricks, and Amazon. Versine is an MCP that sits in front of a wallet with a balance. With it, your agent can do things like: - Send money to someone with your approval (via passkey in our app) - Send and request money to/from up to 100 people at once - Send money to people without a Versine account (they cash out to their bank in 2 mins) - Pay people without your explicit approval to trusted contacts (you can set this) Here’s a demo:  https://youtube.com/shorts/Q9X7zioEqi0  We started working on this because assistants are frustratingly hands-off when it comes to finance and money movement. You can have your assistant go through a receipt and map out all the amounts owed taking care of splitting the subtotal, ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 2,
-    "matched_keywords": [
-      "ai",
-      "software"
-    ],
-    "researched_at": "2026-11-25T09:53:04.760315+00:00"
-  },
-  {
-    "title": "Top open problems in mathematics ranked by LLM-assessed importance",
-    "url": "https://www.proofatlas.ai/open-problems/",
-    "summary": " Article URL:  https://www.proofatlas.ai/open-problems/  \n Comments URL:  https://news.ycombinator.com/item?id=50637871  \n Points: 51 \n # Comments: 20 ",
+    "title": "The polynomial Hirsch conjecture is false [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
+    "summary": " Article URL:  https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=50644980  \n Points: 153 \n # Comments: 42 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-11-25T09:53:04.760281+00:00"
+    "researched_at": "2026-11-26T09:35:07.111560+00:00"
   },
   {
-    "title": "Ternary Bonsai 2.5 27B",
-    "url": "https://prismml.com/news/bonsai-2-5-27b",
-    "summary": " Article URL:  https://prismml.com/news/bonsai-2-5-27b  \n Comments URL:  https://news.ycombinator.com/item?id=50633922  \n Points: 444 \n # Comments: 140 ",
+    "title": "The New York Times warns photographers not to update Photoshop over AI features",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+    "summary": "  https://archive.ph/pcUgy  \n \n Comments URL:  https://news.ycombinator.com/item?id=50647673  \n Points: 378 \n # Comments: 317 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-11-25T09:53:04.760319+00:00"
+    "researched_at": "2026-11-26T09:35:07.111534+00:00"
   },
   {
-    "title": "Taking over US Treasury subdomains for $3 each",
-    "url": "https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each",
-    "summary": " Article URL:  https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each  \n Comments URL:  https://news.ycombinator.com/item?id=50638478  \n Points: 79 \n # Comments: 17 ",
+    "title": "Tell HN: Lots of Ask HNs again",
+    "url": "https://news.ycombinator.com/item?id=50649864",
+    "summary": " There have been questions about why the /ask page ( https://news.ycombinator.com/ask ) was running dry of Ask HNs - e.g.:  Ask HN: Why is Ask HN only showing me 14 posts?  -  https://news.ycombinator.com/item?id=49984484  - Oct 2026 (47 comments)  Ask HN: Why is pagination gone on \"Ask HN\", and showing only 19 items?  -  https://news.ycombinator.com/item?id=50280719  - Oct 2026 (3 comments) I believe I found the problem. The pool of stories for  https://news.ycombinator.com/ask  has traditionally been drawn from the ranked stories list from which we generate the frontpage. That list is restricted to the top 1500 ranked submissions, and it seems the % of submissions which are text posts (i.e. no linked URL) had declined enough to starve the Ask HN feed. The solution is to compute a separate list of ranked Ask HNs. p.s. \"Ask HN\" is the conventional name but it means text posts. The title can also start with \"Tell HN\" or nothing in particular. They're just posts which were submitted with",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-11-25T09:53:04.760228+00:00"
+    "researched_at": "2026-11-26T09:35:07.111510+00:00"
   },
   {
-    "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
-    "url": "https://gpu-demo-gallery.pages.dev/",
-    "summary": " Article URL:  https://gpu-demo-gallery.pages.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=50638503  \n Points: 116 \n # Comments: 25 ",
+    "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+    "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+    "summary": " Article URL:  https://twitter.com/thsottiaux/status/2125784147889393806  \n Comments URL:  https://news.ycombinator.com/item?id=50651117  \n Points: 228 \n # Comments: 116 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-11-25T09:53:04.760223+00:00"
+    "researched_at": "2026-11-26T09:35:07.111489+00:00"
   },
   {
-    "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-    "summary": " Article URL:  https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=50637220  \n Points: 622 \n # Comments: 324 ",
+    "title": "Moat: Your OpenRouter Replacement",
+    "url": "https://commandcode.ai/moat",
+    "summary": " Article URL:  https://commandcode.ai/moat  \n Comments URL:  https://news.ycombinator.com/item?id=50652184  \n Points: 48 \n # Comments: 29 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-11-25T09:53:04.760292+00:00"
+    "researched_at": "2026-11-26T09:35:07.111460+00:00"
   },
   {
-    "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-    "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
-    "summary": " Article URL:  https://www.marginalia.nu/log/a_141_marginalia_update/  \n Comments URL:  https://news.ycombinator.com/item?id=50638220  \n Points: 111 \n # Comments: 48 ",
+    "title": "Bare Metal Qwen",
+    "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
+    "summary": " Article URL:  https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os  \n Comments URL:  https://news.ycombinator.com/item?id=50648365  \n Points: 144 \n # Comments: 36 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-11-25T09:53:04.760232+00:00"
+    "researched_at": "2026-11-26T09:35:07.111520+00:00"
   },
   {
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-    "summary": " Article URL:  https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/  \n Comments URL:  https://news.ycombinator.com/item?id=50634658  \n Points: 263 \n # Comments: 82 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-11-25T09:53:04.760301+00:00"
-  },
-  {
-    "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-    "url": "https://news.ycombinator.com/item?id=50630809",
-    "summary": " Basically the title. Anthropic is accusing me and my company of using their API for distillation. We are not. We do not train our own models. Our only usage which I think could get us flagged is automated regression benchmarks whenever we change some AI settings. But this is not against their policy? Now I've got 24h to prove we didn't. Has anyone dealt with this too? How can you prove that you are not distilling Anthropic models without breaking your user's privacy? \n \n Comments URL:  https://news.ycombinator.com/item?id=50630809  \n Points: 278 \n # Comments: 217 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-11-25T09:53:04.760326+00:00"
-  },
-  {
-    "title": "Active intrusion campaign against Check Point security management servers",
-    "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
-    "summary": " Article URL:  https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign  \n Comments URL:  https://news.ycombinator.com/item?id=50630594  \n Points: 282 \n # Comments: 140 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-11-25T09:53:04.760330+00:00"
-  },
-  {
-    "title": "Why Automated Proof-Solving Is the Same Old Dead End",
-    "url": "https://arxiv.org/abs/2611.31286",
-    "summary": " Article URL:  https://arxiv.org/abs/2611.31286  \n Comments URL:  https://news.ycombinator.com/item?id=50639929  \n Points: 15 \n # Comments: 6 ",
+    "title": "Unconditional Integer Factorization in Subexponential Time",
+    "url": "https://github.com/google-research/google-research/tree/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/integer_factorization",
+    "summary": " Article URL:  https://github.com/google-research/google-research/tree/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/integer_factorization  \n Comments URL:  https://news.ycombinator.com/item?id=50651627  \n Points: 27 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-25T09:53:04.760211+00:00"
+    "researched_at": "2026-11-26T09:35:07.111479+00:00"
   },
   {
-    "title": "Serving Qwen via AWS Lambdas for fun and 80x negative profit",
-    "url": "https://noahbuilt.it/writing/qwen-on-5600-lambdas",
-    "summary": " Article URL:  https://noahbuilt.it/writing/qwen-on-5600-lambdas  \n Comments URL:  https://news.ycombinator.com/item?id=50638070  \n Points: 68 \n # Comments: 11 ",
+    "title": "Slow Ubuntu security response times",
+    "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
+    "summary": " Article URL:  https://www.openwall.com/lists/oss-security/2026/11/25/9  \n Comments URL:  https://news.ycombinator.com/item?id=50647181  \n Points: 282 \n # Comments: 130 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-25T09:53:04.760249+00:00"
+    "researched_at": "2026-11-26T09:35:07.111538+00:00"
   },
   {
-    "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
-    "url": "https://greydanus.github.io/2026/11/12/pengpt/",
-    "summary": " Article URL:  https://greydanus.github.io/2026/11/12/pengpt/  \n Comments URL:  https://news.ycombinator.com/item?id=50637056  \n Points: 247 \n # Comments: 44 ",
+    "title": "Qualcomm's Oryon 3 Reaches the Top",
+    "url": "https://chipsandcheese.com/p/qualcomms-oryon-3-reaches-the-top",
+    "summary": " Article URL:  https://chipsandcheese.com/p/qualcomms-oryon-3-reaches-the-top  \n Comments URL:  https://news.ycombinator.com/item?id=50651158  \n Points: 48 \n # Comments: 19 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-25T09:53:04.760297+00:00"
+    "researched_at": "2026-11-26T09:35:07.111484+00:00"
   },
   {
-    "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-    "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-    "summary": " Article URL:  https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being  \n Comments URL:  https://news.ycombinator.com/item?id=50637686  \n Points: 225 \n # Comments: 84 ",
+    "title": "Nfs2root: A 12-year-old pre-auth remote root in the Linux kernel's NFS server",
+    "url": "https://opensec.in/blog/nfs2root-cve-2026-99362",
+    "summary": " Article URL:  https://opensec.in/blog/nfs2root-cve-2026-99362  \n Comments URL:  https://news.ycombinator.com/item?id=50647161  \n Points: 141 \n # Comments: 54 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-25T09:53:04.760285+00:00"
+    "researched_at": "2026-11-26T09:35:07.111543+00:00"
   },
   {
-    "title": "Macrohistory in Six Facts",
-    "url": "https://basilhalperin.com/essays/macrohistory.html",
-    "summary": " Article URL:  https://basilhalperin.com/essays/macrohistory.html  \n Comments URL:  https://news.ycombinator.com/item?id=50637891  \n Points: 72 \n # Comments: 34 ",
+    "title": "Much shorter version of GRH Lean verification from Anthropic",
+    "url": "https://github.com/lsernau/grh-lean",
+    "summary": " Article URL:  https://github.com/lsernau/grh-lean  \n Comments URL:  https://news.ycombinator.com/item?id=50648050  \n Points: 450 \n # Comments: 228 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-25T09:53:04.760264+00:00"
+    "researched_at": "2026-11-26T09:35:07.111530+00:00"
   },
   {
-    "title": "Lua for data representation (2025)",
-    "url": "https://citrons.xyz/journal/2025-07-23",
-    "summary": " Article URL:  https://citrons.xyz/journal/2025-07-23  \n Comments URL:  https://news.ycombinator.com/item?id=50637888  \n Points: 58 \n # Comments: 20 ",
+    "title": "Minipg: PostgreSQL as a Single Executable",
+    "url": "https://progrium.github.io/minipg/",
+    "summary": " Article URL:  https://progrium.github.io/minipg/  \n Comments URL:  https://news.ycombinator.com/item?id=50650892  \n Points: 116 \n # Comments: 17 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-25T09:53:04.760273+00:00"
+    "researched_at": "2026-11-26T09:35:07.111497+00:00"
   },
   {
-    "title": "I've been drinking wine in my kitchen",
-    "url": "https://scottaaronson.blog/?p=10362",
-    "summary": " Article URL:  https://scottaaronson.blog/?p=10362  \n Comments URL:  https://news.ycombinator.com/item?id=50637874  \n Points: 198 \n # Comments: 165 ",
+    "title": "Lions' Commentary on Unix: Why It Was Secretly Copied for 20 Years",
+    "url": "https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix/",
+    "summary": " Article URL:  https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix/  \n Comments URL:  https://news.ycombinator.com/item?id=50651719  \n Points: 93 \n # Comments: 15 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-25T09:53:04.760277+00:00"
+    "researched_at": "2026-11-26T09:35:07.111472+00:00"
   },
   {
-    "title": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
-    "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
-    "summary": " Article URL:  https://rida.dev/blog/bypassing-ios-safari-60-fps-limit  \n Comments URL:  https://news.ycombinator.com/item?id=50637890  \n Points: 181 \n # Comments: 69 ",
+    "title": "I checked Clojure's core with Lean and found unreported bugs",
+    "url": "https://s.conao3.com/blog/2026/e4f733",
+    "summary": " Article URL:  https://s.conao3.com/blog/2026/e4f733  \n Comments URL:  https://news.ycombinator.com/item?id=50642939  \n Points: 221 \n # Comments: 78 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-25T09:53:04.760269+00:00"
+    "researched_at": "2026-11-26T09:35:07.111573+00:00"
   },
   {
-    "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
-    "url": "https://buttons.joshwcomeau.com/",
-    "summary": " Article URL:  https://buttons.joshwcomeau.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50638032  \n Points: 368 \n # Comments: 47 ",
+    "title": "How did pinwheel calculators work?",
+    "url": "https://blog.coredump.cx/p/how-did-pinwheel-calculators-work",
+    "summary": " Article URL:  https://blog.coredump.cx/p/how-did-pinwheel-calculators-work  \n Comments URL:  https://news.ycombinator.com/item?id=50637448  \n Points: 70 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-25T09:53:04.760260+00:00"
+    "researched_at": "2026-11-26T09:35:07.111577+00:00"
   },
   {
-    "title": "A faster algorithm for extracting hexadecimal digits of π",
-    "url": "https://www.stylewarning.com/posts/faster-digit-extraction/",
-    "summary": " Article URL:  https://www.stylewarning.com/posts/faster-digit-extraction/  \n Comments URL:  https://news.ycombinator.com/item?id=50638075  \n Points: 40 \n # Comments: 1 ",
+    "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
+    "url": "https://scottaaronson.blog/?p=10379",
+    "summary": " See also  The matrix multiplication exponent is nine fourths [pdf]  -  https://news.ycombinator.com/item?id=50637220  \n \n Comments URL:  https://news.ycombinator.com/item?id=50646108  \n Points: 1495 \n # Comments: 1301 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-25T09:53:04.760241+00:00"
+    "researched_at": "2026-11-26T09:35:07.111555+00:00"
+  },
+  {
+    "title": "Deriving Black-Scholes",
+    "url": "https://david.alvarezrosa.com/posts/deriving-black-scholes/",
+    "summary": " Article URL:  https://david.alvarezrosa.com/posts/deriving-black-scholes/  \n Comments URL:  https://news.ycombinator.com/item?id=50644814  \n Points: 74 \n # Comments: 48 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-11-26T09:35:07.111568+00:00"
+  },
+  {
+    "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
+    "url": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
+    "summary": " Article URL:  https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/  \n Comments URL:  https://news.ycombinator.com/item?id=50648323  \n Points: 94 \n # Comments: 12 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-11-26T09:35:07.111525+00:00"
+  },
+  {
+    "title": "Collection of preserved UI style guides",
+    "url": "https://aresluna.org/ui-style-guides/",
+    "summary": " Article URL:  https://aresluna.org/ui-style-guides/  \n Comments URL:  https://news.ycombinator.com/item?id=50649834  \n Points: 160 \n # Comments: 18 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-11-26T09:35:07.111515+00:00"
+  },
+  {
+    "title": "1Password Security Incident",
+    "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+    "summary": " Article URL:  https://1password.com/blog/update-on-nov-2026-security-incident  \n Comments URL:  https://news.ycombinator.com/item?id=50644817  \n Points: 1411 \n # Comments: 604 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-11-26T09:35:07.111564+00:00"
   }
 ]
