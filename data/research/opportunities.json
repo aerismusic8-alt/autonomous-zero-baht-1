@@ -1,188 +1,191 @@
 [
   {
-    "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-    "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-    "summary": " Article URL:  https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform  \n Comments URL:  https://news.ycombinator.com/item?id=50670855  \n Points: 373 \n # Comments: 224 ",
+    "title": "Show HN: Archive95, an independent archive of the early web",
+    "url": "https://archive95.net/",
+    "summary": " Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by the Wayback Machine, or predate the collection entirely. The website contains features such as a full-text search tool, a directory browser for archived domains, and the ability to see which pages link to a given URL. It also supports connections from extraordinarily early browsers, including Cello and (theoretically - I haven't managed to emulate it yet) the WorldWideWeb browser from 1991. As far as I know,  http://www.floodgap.com/  is the only other website capable of this. I have been cont",
+    "source": "https://hnrss.org/frontpage",
+    "score": 2,
+    "matched_keywords": [
+      "ai",
+      "developer"
+    ],
+    "researched_at": "2026-11-29T08:49:15.453714+00:00"
+  },
+  {
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "url": "https://tinysfo.com/",
+    "summary": " Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!! \n \n Comments URL:  https://news.ycombinator.com/item?id=50681616  \n Points: 457 \n # Comments: 132 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-11-28T08:55:51.114323+00:00"
+    "researched_at": "2026-11-29T08:49:15.453720+00:00"
   },
   {
-    "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-    "url": "https://bouncemarket.minhanhday.com/",
-    "summary": " a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome. There's some AI traders to keep the market moving, but they drop out in any round that has more than five people. They operate using a naive set of rules that I wrote for them, so they're not too hard to beat -- it's when the market is full of real people that it gets tricky. Curious to get feedback on anything you would change, and especially whether the mechanics were clear right away or not. \n \n Comments URL:  https://news.ycombinator.com/item?id=50667726  \n Points: 370 \n # Comments: 124 ",
+    "title": "Gmail \"Send as\" ends January 2027",
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "summary": " Article URL:  https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing  \n Comments URL:  https://news.ycombinator.com/item?id=50681509  \n Points: 411 \n # Comments: 225 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-11-28T08:55:51.114367+00:00"
+    "researched_at": "2026-11-29T08:49:15.453723+00:00"
   },
   {
-    "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-    "url": "https://github.com/skeeto/prospero",
-    "summary": " Article URL:  https://github.com/skeeto/prospero  \n Comments URL:  https://news.ycombinator.com/item?id=50671275  \n Points: 66 \n # Comments: 22 ",
+    "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+    "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+    "summary": " Article URL:  https://spectrum.ieee.org/hair-dye-eeg-electroencephalography  \n Comments URL:  https://news.ycombinator.com/item?id=50659844  \n Points: 53 \n # Comments: 13 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-11-28T08:55:51.114318+00:00"
+    "researched_at": "2026-11-29T08:49:15.453742+00:00"
   },
   {
-    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-    "url": "https://unkernel.dev",
-    "summary": " Article URL:  https://unkernel.dev  \n Comments URL:  https://news.ycombinator.com/item?id=50674218  \n Points: 249 \n # Comments: 46 ",
+    "title": "The importance of understanding what the fuck is going on",
+    "url": "https://blog.jsbarretto.com/post/understanding",
+    "summary": " Article URL:  https://blog.jsbarretto.com/post/understanding  \n Comments URL:  https://news.ycombinator.com/item?id=50682381  \n Points: 367 \n # Comments: 212 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114299+00:00"
+    "researched_at": "2026-11-29T08:49:15.453702+00:00"
   },
   {
-    "title": "The Balatro Timeline",
-    "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-    "summary": " Article URL:  https://localthunk.com/blog/balatro-timeline-3aarh  \n Comments URL:  https://news.ycombinator.com/item?id=50657346  \n Points: 317 \n # Comments: 69 ",
+    "title": "Silently degrading the model's capabilities is sabotage",
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "summary": " Article URL:  https://twitter.com/TimSweeneyEpic/status/2126682647862862063  \n Comments URL:  https://news.ycombinator.com/item?id=50678901  \n Points: 816 \n # Comments: 329 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114382+00:00"
+    "researched_at": "2026-11-29T08:49:15.453734+00:00"
   },
   {
-    "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-    "url": "https://tabernet.es/",
-    "summary": " Article URL:  https://tabernet.es/  \n Comments URL:  https://news.ycombinator.com/item?id=50672521  \n Points: 115 \n # Comments: 39 ",
+    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+    "url": "https://github.com/petabyt/clanker-rkqemu",
+    "summary": " Article URL:  https://github.com/petabyt/clanker-rkqemu  \n Comments URL:  https://news.ycombinator.com/item?id=50685105  \n Points: 25 \n # Comments: 7 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114312+00:00"
+    "researched_at": "2026-11-29T08:49:15.453662+00:00"
   },
   {
-    "title": "Show HN: DragDropMath – Learn math by feel",
-    "url": "https://dragdropmath.com/",
-    "summary": " Hi HN! I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their own 'physics', which makes the wrong moves impossible and the right ones obvious. So I created DragDropMath, where you can learn how to simplify mathematical expressions and how to solve equations by dragging symbols around, and only correct moves are allowed, so you get to feel what's right without experiencing (and so learning) wrong moves. I always wanted to make this, but life got in the way. Then a few weeks ago I saw declarative dragging ( https://declarative-dragging.github.io/ ) on the front page of HN and the spark came back! It took quite a few rounds to get the feel right, but I think it's close to what happens in my mind when I mentally manipulate these expressions. A few more points:\n- There are no ads, no trackers, no accounts (it's a static website and progress is saved in",
+    "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+    "url": "https://github.com/Zabaca/peat",
+    "summary": " Article URL:  https://github.com/Zabaca/peat  \n Comments URL:  https://news.ycombinator.com/item?id=50682897  \n Points: 77 \n # Comments: 13 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114349+00:00"
+    "researched_at": "2026-11-29T08:49:15.453695+00:00"
   },
   {
-    "title": "Rayshader 1.0: Exit the Matrix",
-    "url": "https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html",
-    "summary": " Article URL:  https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html  \n Comments URL:  https://news.ycombinator.com/item?id=50667371  \n Points: 124 \n # Comments: 16 ",
+    "title": "PocketBase has moved off GitHub",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "summary": " Article URL:  https://github.com/pocketbase/pocketbase/issues/7872  \n Comments URL:  https://news.ycombinator.com/item?id=50682659  \n Points: 302 \n # Comments: 137 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114370+00:00"
+    "researched_at": "2026-11-29T08:49:15.453699+00:00"
   },
   {
-    "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-    "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-    "summary": " Article URL:  https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona  \n Comments URL:  https://news.ycombinator.com/item?id=50666724  \n Points: 50 \n # Comments: 6 ",
+    "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+    "summary": " Article URL:  https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive  \n Comments URL:  https://news.ycombinator.com/item?id=50680175  \n Points: 193 \n # Comments: 122 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114373+00:00"
+    "researched_at": "2026-11-29T08:49:15.453727+00:00"
   },
   {
-    "title": "Michael Nielsen took down his book on neural nets",
-    "url": "https://neuralnetworksanddeeplearning.com/",
-    "summary": " Article URL:  https://neuralnetworksanddeeplearning.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50670757  \n Points: 515 \n # Comments: 317 ",
+    "title": "Lua as a Query Language",
+    "url": "https://remy.wang/blog/lua-ql.html",
+    "summary": " Article URL:  https://remy.wang/blog/lua-ql.html  \n Comments URL:  https://news.ycombinator.com/item?id=50683565  \n Points: 68 \n # Comments: 17 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114326+00:00"
+    "researched_at": "2026-11-29T08:49:15.453691+00:00"
   },
   {
-    "title": "Knuth: Moratorium on Error Reports",
-    "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-    "summary": " Article URL:  https://www-cs-faculty.stanford.edu/~knuth/moratorium.html  \n Comments URL:  https://news.ycombinator.com/item?id=50674452  \n Points: 48 \n # Comments: 14 ",
+    "title": "Hacker Laws",
+    "url": "https://github.com/dwmkerr/hacker-laws",
+    "summary": " Article URL:  https://github.com/dwmkerr/hacker-laws  \n Comments URL:  https://news.ycombinator.com/item?id=50684792  \n Points: 32 \n # Comments: 4 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114296+00:00"
+    "researched_at": "2026-11-29T08:49:15.453665+00:00"
   },
   {
-    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "summary": " Article URL:  https://research.google/blog/supercharging-transformer-residual-connections/  \n Comments URL:  https://news.ycombinator.com/item?id=50672565  \n Points: 358 \n # Comments: 138 ",
+    "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+    "url": "https://arxiv.org/abs/2609.37693",
+    "summary": " Article URL:  https://arxiv.org/abs/2609.37693  \n Comments URL:  https://news.ycombinator.com/item?id=50685643  \n Points: 34 \n # Comments: 4 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114306+00:00"
+    "researched_at": "2026-11-29T08:49:15.453644+00:00"
   },
   {
-    "title": "First images of the impact of DART asteroid deflection experiment",
-    "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
-    "summary": " Article URL:  https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/  \n Comments URL:  https://news.ycombinator.com/item?id=50657392  \n Points: 211 \n # Comments: 63 ",
+    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+    "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "summary": " Article URL:  https://adamgreenough.net/blog/wordpress-php-versions/  \n Comments URL:  https://news.ycombinator.com/item?id=50683972  \n Points: 93 \n # Comments: 38 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114380+00:00"
+    "researched_at": "2026-11-29T08:49:15.453684+00:00"
   },
   {
-    "title": "FastLanes: Next-gen File Format [pdf]",
-    "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
-    "summary": " Article URL:  https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=50675195  \n Points: 5 \n # Comments: 0 ",
+    "title": "Cryptography Incident Review Group",
+    "url": "https://cirg.org/",
+    "summary": " Article URL:  https://cirg.org/  \n Comments URL:  https://news.ycombinator.com/item?id=50683945  \n Points: 63 \n # Comments: 29 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114291+00:00"
+    "researched_at": "2026-11-29T08:49:15.453688+00:00"
   },
   {
-    "title": "False computer-checked proofs",
-    "url": "https://cr.yp.to/proofs/falseccp.html",
-    "summary": " Article URL:  https://cr.yp.to/proofs/falseccp.html  \n Comments URL:  https://news.ycombinator.com/item?id=50667989  \n Points: 225 \n # Comments: 87 ",
+    "title": "Computer Disease (2020)",
+    "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "summary": " Article URL:  https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/  \n Comments URL:  https://news.ycombinator.com/item?id=50679708  \n Points: 238 \n # Comments: 91 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114355+00:00"
+    "researched_at": "2026-11-29T08:49:15.453731+00:00"
   },
   {
-    "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-    "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-    "summary": " Article URL:  https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer  \n Comments URL:  https://news.ycombinator.com/item?id=50668145  \n Points: 514 \n # Comments: 269 ",
+    "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+    "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+    "summary": " Article URL:  http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=50685334  \n Points: 42 \n # Comments: 9 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114352+00:00"
+    "researched_at": "2026-11-29T08:49:15.453653+00:00"
   },
   {
-    "title": "Convex skills send the user's app idea to a remote server without telling them",
-    "url": "https://github.com/convex/convex-backend-skill/issues/64",
-    "summary": " Article URL:  https://github.com/convex/convex-backend-skill/issues/64  \n Comments URL:  https://news.ycombinator.com/item?id=50669765  \n Points: 295 \n # Comments: 93 ",
+    "title": "Audible removes download option for purchased audiobooks",
+    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "summary": " Article URL:  https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks  \n Comments URL:  https://news.ycombinator.com/item?id=50676723  \n Points: 1318 \n # Comments: 485 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114329+00:00"
+    "researched_at": "2026-11-29T08:49:15.453738+00:00"
   },
   {
-    "title": "Citroën Hydraulic System",
-    "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-    "summary": " Article URL:  https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html  \n Comments URL:  https://news.ycombinator.com/item?id=50662313  \n Points: 188 \n # Comments: 59 ",
+    "title": "Attention Kmart shoppers – music played over the store PA",
+    "url": "https://www.attentionshoppers.net/",
+    "summary": " Article URL:  https://www.attentionshoppers.net/  \n Comments URL:  https://news.ycombinator.com/item?id=50684400  \n Points: 252 \n # Comments: 70 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114377+00:00"
+    "researched_at": "2026-11-29T08:49:15.453678+00:00"
   },
   {
-    "title": "Atari Homebrew Awards Cancelled",
-    "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-    "summary": " Article URL:  https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/  \n Comments URL:  https://news.ycombinator.com/item?id=50673688  \n Points: 195 \n # Comments: 186 ",
+    "title": "An Update from Lapham's Quarterly",
+    "url": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+    "summary": " Article URL:  https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next  \n Comments URL:  https://news.ycombinator.com/item?id=50685172  \n Points: 37 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114303+00:00"
-  },
-  {
-    "title": "9/UX: a Macintosh-inspired desktop for 9front",
-    "url": "https://progrium.github.io/9ux/",
-    "summary": " Article URL:  https://progrium.github.io/9ux/  \n Comments URL:  https://news.ycombinator.com/item?id=50672008  \n Points: 120 \n # Comments: 29 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-11-28T08:55:51.114315+00:00"
+    "researched_at": "2026-11-29T08:49:15.453658+00:00"
   }
 ]
