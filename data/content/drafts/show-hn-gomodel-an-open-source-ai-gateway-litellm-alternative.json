@@ -1,0 +1,27 @@
+{
+  "id": "show-hn-gomodel-an-open-source-ai-gateway-litellm-alternative",
+  "created_at": "2026-12-01T17:26:26.109362+00:00",
+  "source_title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+  "source_url": "https://gomodel.enterpilot.io/",
+  "source_feed": "https://hnrss.org/frontpage",
+  "research_score": 2,
+  "formats": {
+    "seo_article_outline": {
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "sections": [
+        "ปัญหาหรือคำถามที่ผู้อ่านต้องการคำตอบ",
+        "ข้อมูลพื้นฐานและข้อเท็จจริงที่ตรวจสอบได้",
+        "ทางเลือกหรือขั้นตอนที่ผู้อ่านนำไปใช้ได้",
+        "ข้อจำกัดและสิ่งที่ควรตรวจสอบเพิ่มเติม",
+        "สรุปและขั้นตอนถัดไป"
+      ],
+      "source_summary_for_editor": "In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod.  I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute. Wait - what is AI gateway ?\nIt's software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with guardrails. Also, with an AI gateway you can talk to all providers / models with one dialect - OpenAI-compatible API or Anthropic-compatible API. What did we ship since April ?\nMCP proxy, guardrails, plugin system, messages/Anthropic-compatible api, rate limits, LiteLLM migration command, 25+ new providers, early enterprise version, and more. This year:\n- LiteLLM was compromised two times\n- PortkeyAI stopped maintaining the open-source project after being acquired by Palo Alto Networks\n- TensorZe",
+      "source_url": "https://gomodel.enterpilot.io/"
+    },
+    "facebook_post": "กำลังรวบรวมข้อมูลเรื่อง: Show HN: GoModel – an open-source AI gateway – LiteLLM alternative\\n\\nก่อนตัดสินใจ ควรตรวจสอบแหล่งข้อมูลและเปรียบเทียบทางเลือกให้เหมาะกับความต้องการของตนเอง\\n\\nแหล่งข้อมูลสำหรับตรวจสอบ: https://gomodel.enterpilot.io/",
+    "short_video_script": "Hook: คุณกำลังหาข้อมูลเรื่อง Show HN: GoModel – an open-source AI gateway – LiteLLM alternative อยู่หรือไม่?\\n\\nเนื้อหา: เริ่มจากตรวจสอบข้อมูลต้นทาง เปรียบเทียบข้อเท็จจริงและข้อจำกัด อย่าตัดสินใจจากพาดหัวเพียงอย่างเดียว\\n\\nCTA: อ่านข้อมูลต้นทางและตรวจสอบรายละเอียดเพิ่มเติมได้ที่ https://gomodel.enterpilot.io/",
+    "affiliate_disclosure": "Disclosure: หากมีลิงก์ Affiliate ในฉบับเผยแพร่ ผู้จัดทำอาจได้รับค่าคอมมิชชันโดยไม่มีค่าใช้จ่ายเพิ่มสำหรับผู้ซื้อ"
+  },
+  "status": "draft_requires_human_review",
+  "first_hand_experience_claimed": false
+}
