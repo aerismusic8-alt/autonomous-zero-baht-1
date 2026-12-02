@@ -1,199 +1,198 @@
 [
   {
-    "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-    "url": "https://gomodel.enterpilot.io/",
-    "summary": " In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod.  I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute. Wait - what is AI gateway ?\nIt's software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with guardrails. Also, with an AI gateway you can talk to all providers / models with one dialect - OpenAI-compatible API or Anthropic-compatible API. What did we ship since April ?\nMCP proxy, guardrails, plugin system, messages/Anthropic-compatible api, rate limits, LiteLLM migration command, 25+ new providers, early enterprise version, and more. This year:\n- LiteLLM was compromised two times\n- PortkeyAI stopped maintaining the open-source project after being acquired by Palo Alto Networks\n- TensorZe",
+    "title": "Truss: A programming language optimized for agent-written software",
+    "url": "https://github.com/finiteloop/truss",
+    "summary": " Article URL:  https://github.com/finiteloop/truss  \n Comments URL:  https://news.ycombinator.com/item?id=50733838  \n Points: 78 \n # Comments: 54 ",
     "source": "https://hnrss.org/frontpage",
-    "score": 2,
+    "score": 1,
     "matched_keywords": [
-      "ai",
       "software"
     ],
-    "researched_at": "2026-12-01T17:26:26.108723+00:00"
+    "researched_at": "2026-12-02T22:46:34.429309+00:00"
   },
   {
-    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-    "summary": " Article URL:  https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html  \n Comments URL:  https://news.ycombinator.com/item?id=50713966  \n Points: 197 \n # Comments: 158 ",
+    "title": "The end of freelance web development",
+    "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+    "summary": " Article URL:  https://marcarea.com/weblog/2026/11/04/ai-and-me  \n Comments URL:  https://news.ycombinator.com/item?id=50732864  \n Points: 250 \n # Comments: 227 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-01T17:26:26.108743+00:00"
+    "researched_at": "2026-12-02T22:46:34.429336+00:00"
   },
   {
-    "title": "Show HN: A GUI for polishing the text your coding agent writes",
-    "url": "https://draftmux.raine.dev/",
-    "summary": " Article URL:  https://draftmux.raine.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=50713581  \n Points: 149 \n # Comments: 65 ",
+    "title": "The Uberization of Software",
+    "url": "https://lsrx.net/blog/the-uberization-of-software",
+    "summary": " Article URL:  https://lsrx.net/blog/the-uberization-of-software  \n Comments URL:  https://news.ycombinator.com/item?id=50735630  \n Points: 17 \n # Comments: 1 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "software"
+    ],
+    "researched_at": "2026-12-02T22:46:34.429287+00:00"
+  },
+  {
+    "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+    "url": "https://therightsmonster.org/",
+    "summary": " Article URL:  https://therightsmonster.org/  \n Comments URL:  https://news.ycombinator.com/item?id=50736019  \n Points: 22 \n # Comments: 17 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-01T17:26:26.108750+00:00"
+    "researched_at": "2026-12-02T22:46:34.429273+00:00"
   },
   {
-    "title": "Hetzner Inference API",
-    "url": "https://www.hetzner.com/ai/inference-api/",
-    "summary": " Article URL:  https://www.hetzner.com/ai/inference-api/  \n Comments URL:  https://news.ycombinator.com/item?id=50712416  \n Points: 451 \n # Comments: 150 ",
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "summary": " Article URL:  https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html  \n Comments URL:  https://news.ycombinator.com/item?id=50736464  \n Points: 184 \n # Comments: 22 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-01T17:26:26.108756+00:00"
+    "researched_at": "2026-12-02T22:46:34.429266+00:00"
   },
   {
-    "title": "Goals don't work. Rely on your values",
-    "url": "https://adam.ci/train/goals-do-not-work/",
-    "summary": " Article URL:  https://adam.ci/train/goals-do-not-work/  \n Comments URL:  https://news.ycombinator.com/item?id=50713342  \n Points: 245 \n # Comments: 93 ",
+    "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+    "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+    "summary": " Article URL:  https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396  \n Comments URL:  https://news.ycombinator.com/item?id=50731512  \n Points: 106 \n # Comments: 120 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-01T17:26:26.108753+00:00"
+    "researched_at": "2026-12-02T22:46:34.429344+00:00"
   },
   {
-    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-    "summary": " Article URL:  https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=50707904  \n Points: 304 \n # Comments: 156 ",
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "summary": " Article URL:  https://www.dwarkesh.com/p/no-internal-external-gap  \n Comments URL:  https://news.ycombinator.com/item?id=50735572  \n Points: 328 \n # Comments: 163 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-01T17:26:26.108785+00:00"
+    "researched_at": "2026-12-02T22:46:34.429295+00:00"
   },
   {
-    "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-    "url": "https://blog.cloudflare.com/open-clairic/",
-    "summary": " Article URL:  https://blog.cloudflare.com/open-clairic/  \n Comments URL:  https://news.ycombinator.com/item?id=50710269  \n Points: 258 \n # Comments: 54 ",
+    "title": "AI adoption is an org design problem",
+    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+    "summary": " Article URL:  https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem  \n Comments URL:  https://news.ycombinator.com/item?id=50733215  \n Points: 88 \n # Comments: 46 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-01T17:26:26.108766+00:00"
+    "researched_at": "2026-12-02T22:46:34.429325+00:00"
   },
   {
-    "title": "Cause of FAA systems failure that grounded flights identified, contractor says",
-    "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
-    "summary": "  https://www.l3harris.com/newsroom/press-release/2026/11/l3ha...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50710127  \n Points: 100 \n # Comments: 76 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-01T17:26:26.108769+00:00"
-  },
-  {
-    "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-    "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-    "summary": " Article URL:  https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia  \n Comments URL:  https://news.ycombinator.com/item?id=50709211  \n Points: 283 \n # Comments: 162 ",
+    "title": "Zig gets improved float parser/formatter",
+    "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+    "summary": " Article URL:  https://codeberg.org/ziglang/zig/pulls/37793  \n Comments URL:  https://news.ycombinator.com/item?id=50733624  \n Points: 128 \n # Comments: 29 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-01T17:26:26.108776+00:00"
+    "researched_at": "2026-12-02T22:46:34.429318+00:00"
   },
   {
-    "title": "Post-quantum cryptography is still safe",
-    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-    "summary": " Article URL:  https://blog.cloudflare.com/pq-is-still-safe/  \n Comments URL:  https://news.ycombinator.com/item?id=50709585  \n Points: 214 \n # Comments: 36 ",
+    "title": "What to Make of the NSA Advisory",
+    "url": "https://words.filippo.io/nsa-advisory/",
+    "summary": " Article URL:  https://words.filippo.io/nsa-advisory/  \n Comments URL:  https://news.ycombinator.com/item?id=50734452  \n Points: 356 \n # Comments: 114 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-01T17:26:26.108772+00:00"
+    "researched_at": "2026-12-02T22:46:34.429304+00:00"
   },
   {
-    "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-    "url": "https://hugo0.com/micromorts",
-    "summary": " Article URL:  https://hugo0.com/micromorts  \n Comments URL:  https://news.ycombinator.com/item?id=50715275  \n Points: 150 \n # Comments: 73 ",
+    "title": "Subminute CI",
+    "url": "https://engineering.moab.com/posts/subminute-ci/",
+    "summary": " Article URL:  https://engineering.moab.com/posts/subminute-ci/  \n Comments URL:  https://news.ycombinator.com/item?id=50732761  \n Points: 118 \n # Comments: 45 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-01T17:26:26.108729+00:00"
+    "researched_at": "2026-12-02T22:46:34.429340+00:00"
   },
   {
-    "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-    "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-    "summary": " Article URL:  https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/  \n Comments URL:  https://news.ycombinator.com/item?id=50714812  \n Points: 268 \n # Comments: 115 ",
+    "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+    "url": "https://guitarist.tools",
+    "summary": " Article URL:  https://guitarist.tools  \n Comments URL:  https://news.ycombinator.com/item?id=50735795  \n Points: 30 \n # Comments: 13 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-01T17:26:26.108739+00:00"
+    "researched_at": "2026-12-02T22:46:34.429280+00:00"
   },
   {
-    "title": "Cryptopocalypse",
-    "url": "https://www.argmin.net/p/cryptopocalypse",
-    "summary": " Article URL:  https://www.argmin.net/p/cryptopocalypse  \n Comments URL:  https://news.ycombinator.com/item?id=50716305  \n Points: 131 \n # Comments: 45 ",
+    "title": "OpenSSH Post-Quantum Cryptography",
+    "url": "https://www.openssh.org/pq.html",
+    "summary": " Article URL:  https://www.openssh.org/pq.html  \n Comments URL:  https://news.ycombinator.com/item?id=50734745  \n Points: 105 \n # Comments: 9 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-01T17:26:26.108705+00:00"
+    "researched_at": "2026-12-02T22:46:34.429300+00:00"
   },
   {
-    "title": "C++ Needs to Catch Up",
-    "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
-    "summary": " Article URL:  https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast  \n Comments URL:  https://news.ycombinator.com/item?id=50712143  \n Points: 181 \n # Comments: 185 ",
+    "title": "NSA advises immediate transition to post-quantum cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "summary": " Article URL:  https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/  \n Comments URL:  https://news.ycombinator.com/item?id=50730738  \n Points: 1392 \n # Comments: 792 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-01T17:26:26.108763+00:00"
+    "researched_at": "2026-12-02T22:46:34.429353+00:00"
   },
   {
-    "title": "Bob's Company",
-    "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-    "summary": " Article URL:  https://lucumr.pocoo.org/2026/11/28/bob/  \n Comments URL:  https://news.ycombinator.com/item?id=50712373  \n Points: 413 \n # Comments: 237 ",
+    "title": "NPM crossed 1T monthly downloads in September",
+    "url": "https://jonchurch.com/npm-global-trend/",
+    "summary": " Article URL:  https://jonchurch.com/npm-global-trend/  \n Comments URL:  https://news.ycombinator.com/item?id=50733695  \n Points: 44 \n # Comments: 23 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-01T17:26:26.108759+00:00"
+    "researched_at": "2026-12-02T22:46:34.429313+00:00"
   },
   {
-    "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-    "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-    "summary": " Article URL:  https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/  \n Comments URL:  https://news.ycombinator.com/item?id=50707866  \n Points: 622 \n # Comments: 475 ",
+    "title": "Meta Announces IRL App",
+    "url": "https://irl.meta.com/",
+    "summary": " Article URL:  https://irl.meta.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50732953  \n Points: 57 \n # Comments: 46 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-01T17:26:26.108789+00:00"
+    "researched_at": "2026-12-02T22:46:34.429332+00:00"
   },
   {
-    "title": "Baggins End",
-    "url": "https://www.bagginsend.net/",
-    "summary": " Article URL:  https://www.bagginsend.net/  \n Comments URL:  https://news.ycombinator.com/item?id=50713737  \n Points: 66 \n # Comments: 29 ",
+    "title": "Laravel Go",
+    "url": "https://github.com/laravel/go",
+    "summary": " Article URL:  https://github.com/laravel/go  \n Comments URL:  https://news.ycombinator.com/item?id=50733083  \n Points: 104 \n # Comments: 96 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-01T17:26:26.108746+00:00"
+    "researched_at": "2026-12-02T22:46:34.429329+00:00"
   },
   {
-    "title": "Anthropic suspended us in the most critical time of the year",
-    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-    "summary": " Article URL:  https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/  \n Comments URL:  https://news.ycombinator.com/item?id=50716345  \n Points: 47 \n # Comments: 23 ",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "summary": " Article URL:  https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/  \n Comments URL:  https://news.ycombinator.com/item?id=50731215  \n Points: 87 \n # Comments: 19 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-01T17:26:26.108699+00:00"
+    "researched_at": "2026-12-02T22:46:34.429348+00:00"
   },
   {
-    "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-    "url": "https://adventofpuzzles.io/",
-    "summary": " Article URL:  https://adventofpuzzles.io/  \n Comments URL:  https://news.ycombinator.com/item?id=50708657  \n Points: 342 \n # Comments: 83 ",
+    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+    "url": "https://8e9f.github.io/amber_eye/",
+    "summary": " Article URL:  https://8e9f.github.io/amber_eye/  \n Comments URL:  https://news.ycombinator.com/item?id=50733552  \n Points: 134 \n # Comments: 73 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-01T17:26:26.108781+00:00"
+    "researched_at": "2026-12-02T22:46:34.429321+00:00"
   },
   {
-    "title": "Advent of Code 2026",
-    "url": "https://adventofcode.com/2026",
-    "summary": " Article URL:  https://adventofcode.com/2026  \n Comments URL:  https://news.ycombinator.com/item?id=50714945  \n Points: 527 \n # Comments: 241 ",
+    "title": "After a year of tinkering, my factory is finally running smoothly",
+    "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+    "summary": " Article URL:  https://twitter.com/Steve_Yegge/status/2127977854944288923  \n Comments URL:  https://news.ycombinator.com/item?id=50736864  \n Points: 20 \n # Comments: 37 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-01T17:26:26.108732+00:00"
+    "researched_at": "2026-12-02T22:46:34.429238+00:00"
   }
 ]
