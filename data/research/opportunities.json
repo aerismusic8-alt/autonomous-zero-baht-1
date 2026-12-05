@@ -1,198 +1,194 @@
 [
   {
-    "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-    "url": "https://github.com/giovantenne/nixorium",
-    "summary": " Article URL:  https://github.com/giovantenne/nixorium  \n Comments URL:  https://news.ycombinator.com/item?id=50746009  \n Points: 126 \n # Comments: 49 ",
+    "title": "The spectrum between coding and vibe coding",
+    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+    "summary": " Article URL:  https://dmitryfrank.com/articles/ai_for_coding_in_2026  \n Comments URL:  https://news.ycombinator.com/item?id=50763084  \n Points: 195 \n # Comments: 112 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-04T02:01:20.839858+00:00"
+    "researched_at": "2026-12-05T09:08:45.625533+00:00"
   },
   {
-    "title": "Rex is now available to everyone",
-    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-    "summary": " Article URL:  https://www.superlogical.com/updates/rex-available-to-everyone  \n Comments URL:  https://news.ycombinator.com/item?id=50749139  \n Points: 640 \n # Comments: 235 ",
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "summary": "  https://github.com/openai/math/tree/main/preprints/Exotic-fo...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50769342  \n Points: 185 \n # Comments: 111 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-04T02:01:20.839836+00:00"
+    "researched_at": "2026-12-05T09:08:45.625469+00:00"
   },
   {
-    "title": "Post-quantum key exchange in Tailscale v1.106",
-    "url": "https://tailscale.com/blog/pqc-key-exchange",
-    "summary": " Article URL:  https://tailscale.com/blog/pqc-key-exchange  \n Comments URL:  https://news.ycombinator.com/item?id=50750276  \n Points: 310 \n # Comments: 49 ",
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "summary": "  https://archive.ph/vNsW4  \n \n Comments URL:  https://news.ycombinator.com/item?id=50767519  \n Points: 180 \n # Comments: 28 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-04T02:01:20.839828+00:00"
+    "researched_at": "2026-12-05T09:08:45.625498+00:00"
   },
   {
-    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-    "summary": " Article URL:  https://github.com/MiniMax-AI/MiniMax-M4  \n Comments URL:  https://news.ycombinator.com/item?id=50747624  \n Points: 410 \n # Comments: 145 ",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "summary": " Article URL:  https://echo.ls/dots-cwc/  \n Comments URL:  https://news.ycombinator.com/item?id=50768834  \n Points: 548 \n # Comments: 232 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-04T02:01:20.839848+00:00"
+    "researched_at": "2026-12-05T09:08:45.625483+00:00"
   },
   {
-    "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
-    "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-    "summary": "  https://www.reuters.com/world/china/us-senators-grill-nvidia...   https://www.nytimes.com/2026/12/03/business/jensen-huang-sec... ,  https://archive.ph/6Yopp  \n \n Comments URL:  https://news.ycombinator.com/item?id=50753804  \n Points: 84 \n # Comments: 255 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "business"
-    ],
-    "researched_at": "2026-12-04T02:01:20.839790+00:00"
-  },
-  {
-    "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-    "url": "https://drawsolve.com/blog/building-with-ai",
-    "summary": " Article URL:  https://drawsolve.com/blog/building-with-ai  \n Comments URL:  https://news.ycombinator.com/item?id=50754860  \n Points: 36 \n # Comments: 28 ",
+    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "summary": " Article URL:  https://andonlabs.com/evals/mmm-bench  \n Comments URL:  https://news.ycombinator.com/item?id=50769052  \n Points: 100 \n # Comments: 66 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-04T02:01:20.839771+00:00"
+    "researched_at": "2026-12-05T09:08:45.625479+00:00"
   },
   {
-    "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
-    "url": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
-    "summary": " Article URL:  https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer  \n Comments URL:  https://news.ycombinator.com/item?id=50752914  \n Points: 24 \n # Comments: 22 ",
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "summary": " Article URL:  https://spectrum.ieee.org/anthropic-ipo-security  \n Comments URL:  https://news.ycombinator.com/item?id=50764475  \n Points: 354 \n # Comments: 210 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-04T02:01:20.839798+00:00"
+    "researched_at": "2026-12-05T09:08:45.625516+00:00"
   },
   {
-    "title": "Flux 3.1 Image",
-    "url": "https://bfl.ai/blog/flux-3-1",
-    "summary": " Article URL:  https://bfl.ai/blog/flux-3-1  \n Comments URL:  https://news.ycombinator.com/item?id=50750293  \n Points: 101 \n # Comments: 29 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-04T02:01:20.839825+00:00"
-  },
-  {
-    "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-    "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-    "summary": " Article URL:  https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/  \n Comments URL:  https://news.ycombinator.com/item?id=50752861  \n Points: 218 \n # Comments: 140 ",
+    "title": "What broke when I enabled PQC for Git and SSH",
+    "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "summary": " Article URL:  https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f  \n Comments URL:  https://news.ycombinator.com/item?id=50770294  \n Points: 88 \n # Comments: 34 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T02:01:20.839804+00:00"
+    "researched_at": "2026-12-05T09:08:45.625459+00:00"
   },
   {
-    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-    "summary": " Article URL:  https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090  \n Comments URL:  https://news.ycombinator.com/item?id=50751970  \n Points: 193 \n # Comments: 44 ",
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "url": "https://tinybrowser.ericc.ch/",
+    "summary": " Article URL:  https://tinybrowser.ericc.ch/  \n Comments URL:  https://news.ycombinator.com/item?id=50769304  \n Points: 110 \n # Comments: 44 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T02:01:20.839812+00:00"
+    "researched_at": "2026-12-05T09:08:45.625474+00:00"
   },
   {
-    "title": "The post-quantum right answers for December 2026",
-    "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
-    "summary": " Article URL:  https://www.latacora.com/blog/post-quantum-right-answers-december-2026/  \n Comments URL:  https://news.ycombinator.com/item?id=50754649  \n Points: 9 \n # Comments: 5 ",
+    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+    "summary": "  https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo...   https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50764364  \n Points: 249 \n # Comments: 73 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T02:01:20.839777+00:00"
+    "researched_at": "2026-12-05T09:08:45.625525+00:00"
   },
   {
-    "title": "Prelude 9B open European model",
-    "url": "https://openeurollm.eu/blog/prelude-announcement",
-    "summary": " Article URL:  https://openeurollm.eu/blog/prelude-announcement  \n Comments URL:  https://news.ycombinator.com/item?id=50749376  \n Points: 812 \n # Comments: 202 ",
+    "title": "Pipedream Cybersecurity Incident",
+    "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+    "summary": " Article URL:  https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE  \n Comments URL:  https://news.ycombinator.com/item?id=50770684  \n Points: 18 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T02:01:20.839832+00:00"
+    "researched_at": "2026-12-05T09:08:45.625442+00:00"
   },
   {
-    "title": "Personal Finance in Claude",
-    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-    "summary": " Article URL:  https://claude.com/resources/articles/introducing-personal-finance-in-claude  \n Comments URL:  https://news.ycombinator.com/item?id=50754549  \n Points: 56 \n # Comments: 77 ",
+    "title": "Our next chapter: Thunderbird Technologies Corporation",
+    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+    "summary": " Article URL:  https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/  \n Comments URL:  https://news.ycombinator.com/item?id=50764602  \n Points: 219 \n # Comments: 142 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T02:01:20.839781+00:00"
+    "researched_at": "2026-12-05T09:08:45.625511+00:00"
   },
   {
-    "title": "NixOS 26.11",
-    "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-    "summary": " Article URL:  https://nixos.org/blog/announcements/2026/nixos-2611/  \n Comments URL:  https://news.ycombinator.com/item?id=50751083  \n Points: 388 \n # Comments: 165 ",
+    "title": "Open Source Volumetric Capture",
+    "url": "https://ritmps.github.io/chumps/",
+    "summary": " Article URL:  https://ritmps.github.io/chumps/  \n Comments URL:  https://news.ycombinator.com/item?id=50764457  \n Points: 156 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T02:01:20.839821+00:00"
+    "researched_at": "2026-12-05T09:08:45.625520+00:00"
   },
   {
-    "title": "Laravel for COBOL",
-    "url": "https://github.com/pihedy/laravel-cobol",
-    "summary": " Article URL:  https://github.com/pihedy/laravel-cobol  \n Comments URL:  https://news.ycombinator.com/item?id=50748433  \n Points: 382 \n # Comments: 120 ",
+    "title": "NSA, NIST, and post-quantum cryptography",
+    "url": "https://blog.cr.yp.to/20220805-nsa.html",
+    "summary": " Article URL:  https://blog.cr.yp.to/20220805-nsa.html  \n Comments URL:  https://news.ycombinator.com/item?id=50770896  \n Points: 35 \n # Comments: 5 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T02:01:20.839840+00:00"
+    "researched_at": "2026-12-05T09:08:45.625436+00:00"
   },
   {
-    "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-    "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-    "summary": " Article URL:  https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901  \n Comments URL:  https://news.ycombinator.com/item?id=50751763  \n Points: 130 \n # Comments: 39 ",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "summary": " Article URL:  https://www.anthropic.com/research/measuring-capabilities-pacing-frontier  \n Comments URL:  https://news.ycombinator.com/item?id=50765700  \n Points: 167 \n # Comments: 85 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T02:01:20.839817+00:00"
+    "researched_at": "2026-12-05T09:08:45.625507+00:00"
   },
   {
-    "title": "How Far Behind Are Open-Weight Models?",
-    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-    "summary": " Article URL:  https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html  \n Comments URL:  https://news.ycombinator.com/item?id=50748168  \n Points: 511 \n # Comments: 431 ",
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "url": "https://blesswrong.com",
+    "summary": " Article URL:  https://blesswrong.com  \n Comments URL:  https://news.ycombinator.com/item?id=50764235  \n Points: 475 \n # Comments: 350 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T02:01:20.839844+00:00"
+    "researched_at": "2026-12-05T09:08:45.625529+00:00"
   },
   {
-    "title": "Honeypots that hack the hacking agent back",
-    "url": "https://github.com/NebuSec/ArtexPot",
-    "summary": " Article URL:  https://github.com/NebuSec/ArtexPot  \n Comments URL:  https://news.ycombinator.com/item?id=50752625  \n Points: 32 \n # Comments: 10 ",
+    "title": "I just heard from a reliable source that ECC P-256 was broken",
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "summary": " Article URL:  https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html  \n Comments URL:  https://news.ycombinator.com/item?id=50767100  \n Points: 411 \n # Comments: 184 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T02:01:20.839808+00:00"
+    "researched_at": "2026-12-05T09:08:45.625503+00:00"
   },
   {
-    "title": "Fingerprinting Chess Players by Their Move Timings",
-    "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
-    "summary": " Article URL:  https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings  \n Comments URL:  https://news.ycombinator.com/item?id=50747426  \n Points: 88 \n # Comments: 26 ",
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "summary": " Article URL:  https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys  \n Comments URL:  https://news.ycombinator.com/item?id=50767789  \n Points: 247 \n # Comments: 99 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T02:01:20.839852+00:00"
+    "researched_at": "2026-12-05T09:08:45.625494+00:00"
   },
   {
-    "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
-    "url": "https://ctlogs.dev/",
-    "summary": " Article URL:  https://ctlogs.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=50754944  \n Points: 6 \n # Comments: 0 ",
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "summary": " Article URL:  https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems  \n Comments URL:  https://news.ycombinator.com/item?id=50770970  \n Points: 66 \n # Comments: 12 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-04T02:01:20.839751+00:00"
+    "researched_at": "2026-12-05T09:08:45.625426+00:00"
+  },
+  {
+    "title": "FreeHand",
+    "url": "https://microsoft.github.io/FreeHand/",
+    "summary": " Article URL:  https://microsoft.github.io/FreeHand/  \n Comments URL:  https://news.ycombinator.com/item?id=50770612  \n Points: 23 \n # Comments: 8 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-05T09:08:45.625447+00:00"
+  },
+  {
+    "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "url": "https://bspicesim.com/",
+    "summary": " Article URL:  https://bspicesim.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50770393  \n Points: 86 \n # Comments: 28 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-05T09:08:45.625451+00:00"
   }
 ]
