@@ -1,190 +1,196 @@
 [
   {
-    "title": "Unpatched Critical Vulnerabilities in Orjson",
-    "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-    "summary": " Article URL:  https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/  \n Comments URL:  https://news.ycombinator.com/item?id=50837317  \n Points: 58 \n # Comments: 4 ",
+    "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+    "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+    "summary": " Article URL:  https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/  \n Comments URL:  https://news.ycombinator.com/item?id=50851912  \n Points: 320 \n # Comments: 131 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-10T15:25:18.127847+00:00"
+    "researched_at": "2026-12-11T16:27:14.787931+00:00"
   },
   {
-    "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-    "url": "https://github.com/apple-aiml-research/ml-simplefold",
-    "summary": " Article URL:  https://github.com/apple-aiml-research/ml-simplefold  \n Comments URL:  https://news.ycombinator.com/item?id=50834275  \n Points: 55 \n # Comments: 0 ",
+    "title": "Pretraining data can play a large role in misalignment",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "summary": " Article URL:  https://alignment.anthropic.com/2026/pretraining-misalignment/  \n Comments URL:  https://news.ycombinator.com/item?id=50847451  \n Points: 225 \n # Comments: 168 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-10T15:25:18.127890+00:00"
+    "researched_at": "2026-12-11T16:27:14.787963+00:00"
   },
   {
-    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-    "url": "https://github.com/facebookresearch/universal-brain",
-    "summary": " Article URL:  https://github.com/facebookresearch/universal-brain  \n Comments URL:  https://news.ycombinator.com/item?id=50832741  \n Points: 287 \n # Comments: 174 ",
+    "title": "OpenFace – a permanent archive for open-source AI models",
+    "url": "https://openface.co/",
+    "summary": " Article URL:  https://openface.co/  \n Comments URL:  https://news.ycombinator.com/item?id=50850418  \n Points: 350 \n # Comments: 83 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-10T15:25:18.127899+00:00"
+    "researched_at": "2026-12-11T16:27:14.787947+00:00"
   },
   {
-    "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
-    "url": "https://whyileftgoogle.ai/",
-    "summary": " Article URL:  https://whyileftgoogle.ai/  \n Comments URL:  https://news.ycombinator.com/item?id=50839045  \n Points: 11 \n # Comments: 1 ",
+    "title": "Is your son an open source AI hacker?",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "summary": "  https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50848787  \n Points: 856 \n # Comments: 149 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-10T15:25:18.127810+00:00"
+    "researched_at": "2026-12-11T16:27:14.787955+00:00"
   },
   {
-    "title": "Why Postgres synchronous replication doesn't have to cost 3x",
-    "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
-    "summary": " Article URL:  https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x  \n Comments URL:  https://news.ycombinator.com/item?id=50835970  \n Points: 58 \n # Comments: 12 ",
+    "title": "Behind the Curtain: Unsafe AI Houses",
+    "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+    "summary": " Article URL:  https://www.axios.com/2026/12/10/ai-nsa-safety-offices  \n Comments URL:  https://news.ycombinator.com/item?id=50842713  \n Points: 26 \n # Comments: 18 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-11T16:27:14.787984+00:00"
+  },
+  {
+    "title": "Ask HN: Technical Books for Learning AI?",
+    "url": "https://news.ycombinator.com/item?id=50854831",
+    "summary": " Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! \n \n Comments URL:  https://news.ycombinator.com/item?id=50854831  \n Points: 15 \n # Comments: 12 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-11T16:27:14.787891+00:00"
+  },
+  {
+    "title": "A Statement from Cryptography Researchers",
+    "url": "https://cryptography-letter.ai",
+    "summary": " Article URL:  https://cryptography-letter.ai  \n Comments URL:  https://news.ycombinator.com/item?id=50852427  \n Points: 40 \n # Comments: 3 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-11T16:27:14.787922+00:00"
+  },
+  {
+    "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
+    "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
+    "summary": " Article URL:  https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/  \n Comments URL:  https://news.ycombinator.com/item?id=50854826  \n Points: 3 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127870+00:00"
+    "researched_at": "2026-12-11T16:27:14.787900+00:00"
   },
   {
-    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-    "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-    "summary": " Article URL:  https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/  \n Comments URL:  https://news.ycombinator.com/item?id=50835309  \n Points: 112 \n # Comments: 39 ",
+    "title": "Stop the STOP CSAM Act",
+    "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+    "summary": " Article URL:  https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/  \n Comments URL:  https://news.ycombinator.com/item?id=50854703  \n Points: 131 \n # Comments: 10 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127885+00:00"
+    "researched_at": "2026-12-11T16:27:14.787905+00:00"
   },
   {
-    "title": "The internet needs new locks. Don't let NSA pick them",
-    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-    "summary": " Article URL:  https://soghoian.net/blog/internet-needs-new-locks/  \n Comments URL:  https://news.ycombinator.com/item?id=50826306  \n Points: 1220 \n # Comments: 490 ",
+    "title": "Radius",
+    "url": "https://earendil.com/posts/radius/",
+    "summary": " Article URL:  https://earendil.com/posts/radius/  \n Comments URL:  https://news.ycombinator.com/item?id=50853931  \n Points: 98 \n # Comments: 64 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127925+00:00"
+    "researched_at": "2026-12-11T16:27:14.787909+00:00"
   },
   {
-    "title": "Stolen ebike recovery, the FLIT way",
-    "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
-    "summary": " Article URL:  https://flit.bike/stolen-ebike-recovery-the-flit-way/  \n Comments URL:  https://news.ycombinator.com/item?id=50835779  \n Points: 121 \n # Comments: 85 ",
+    "title": "HashiCorp hasn't updated about the breach since 44 hours",
+    "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+    "summary": " Article URL:  https://twitter.com/GergelyOrosz/status/2131369752366821563  \n Comments URL:  https://news.ycombinator.com/item?id=50852885  \n Points: 117 \n # Comments: 38 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127880+00:00"
+    "researched_at": "2026-12-11T16:27:14.787914+00:00"
   },
   {
-    "title": "Run iOS 27 as an App on Android",
-    "url": "https://github.com/tiann/iDroid",
-    "summary": " Article URL:  https://github.com/tiann/iDroid  \n Comments URL:  https://news.ycombinator.com/item?id=50833569  \n Points: 405 \n # Comments: 138 ",
+    "title": "GitLab pushes a prompt injection to every instance",
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "summary": " Article URL:  https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/  \n Comments URL:  https://news.ycombinator.com/item?id=50843712  \n Points: 727 \n # Comments: 389 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127894+00:00"
+    "researched_at": "2026-12-11T16:27:14.787977+00:00"
   },
   {
-    "title": "Qwen-SVG",
-    "url": "https://github.com/QwenLM/Qwen-SVG",
-    "summary": " Article URL:  https://github.com/QwenLM/Qwen-SVG  \n Comments URL:  https://news.ycombinator.com/item?id=50837516  \n Points: 198 \n # Comments: 39 ",
+    "title": "Evangelion UI",
+    "url": "https://www.ff.bio/ui/evangelion",
+    "summary": " Article URL:  https://www.ff.bio/ui/evangelion  \n Comments URL:  https://news.ycombinator.com/item?id=50842081  \n Points: 958 \n # Comments: 168 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127833+00:00"
+    "researched_at": "2026-12-11T16:27:14.787987+00:00"
   },
   {
-    "title": "Programming Vehicles in Games",
-    "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
-    "summary": " Article URL:  https://wassimulator.com/blog/programming-vehicles-in-games  \n Comments URL:  https://news.ycombinator.com/item?id=50837498  \n Points: 69 \n # Comments: 16 ",
+    "title": "Don McLean has died",
+    "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+    "summary": " Article URL:  https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/  \n Comments URL:  https://news.ycombinator.com/item?id=50850750  \n Points: 204 \n # Comments: 102 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127838+00:00"
+    "researched_at": "2026-12-11T16:27:14.787935+00:00"
   },
   {
-    "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-    "url": "https://olo-desktop.com/",
-    "summary": " Article URL:  https://olo-desktop.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50829167  \n Points: 509 \n # Comments: 249 ",
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "summary": " Article URL:  https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants  \n Comments URL:  https://news.ycombinator.com/item?id=50852005  \n Points: 1250 \n # Comments: 550 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127915+00:00"
+    "researched_at": "2026-12-11T16:27:14.787927+00:00"
   },
   {
-    "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-    "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-    "summary": " Article URL:  https://hyperknot.com/blog/github-sponsors-fee-bug/  \n Comments URL:  https://news.ycombinator.com/item?id=50837118  \n Points: 1354 \n # Comments: 291 ",
+    "title": "Compromising Global Passport, Visa and Immigration Systems",
+    "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+    "summary": " Article URL:  https://eaton-works.com/2026/12/10/god-mode-at-the-border/  \n Comments URL:  https://news.ycombinator.com/item?id=50850084  \n Points: 298 \n # Comments: 100 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127853+00:00"
+    "researched_at": "2026-12-11T16:27:14.787952+00:00"
   },
   {
-    "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-    "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-    "summary": " Article URL:  https://www.fortiguard.com/psirt/FG-IR-26-290  \n Comments URL:  https://news.ycombinator.com/item?id=50831882  \n Points: 206 \n # Comments: 46 ",
+    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+    "summary": "  https://applescoop.org/story/anthropic-model-4-gaberil-secre...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50847550  \n Points: 417 \n # Comments: 232 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127904+00:00"
+    "researched_at": "2026-12-11T16:27:14.787959+00:00"
   },
   {
-    "title": "FBI hack hit more than 100k people, including judges, White House staff",
-    "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
-    "summary": " Article URL:  https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/  \n Comments URL:  https://news.ycombinator.com/item?id=50838714  \n Points: 17 \n # Comments: 1 ",
+    "title": "Bring back netbooks please",
+    "url": "https://jetgirl.art/bring-back-netbooks-please/",
+    "summary": " Article URL:  https://jetgirl.art/bring-back-netbooks-please/  \n Comments URL:  https://news.ycombinator.com/item?id=50844197  \n Points: 536 \n # Comments: 500 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127822+00:00"
+    "researched_at": "2026-12-11T16:27:14.787973+00:00"
   },
   {
-    "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-    "url": "https://maccus.fr/en/theta-danish-social-network/",
-    "summary": " Article URL:  https://maccus.fr/en/theta-danish-social-network/  \n Comments URL:  https://news.ycombinator.com/item?id=50836606  \n Points: 430 \n # Comments: 194 ",
+    "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+    "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+    "summary": " Article URL:  https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html  \n Comments URL:  https://news.ycombinator.com/item?id=50846306  \n Points: 237 \n # Comments: 91 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127859+00:00"
+    "researched_at": "2026-12-11T16:27:14.787969+00:00"
   },
   {
-    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-    "summary": " Article URL:  https://blog.cloudflare.com/1111-withdrawal-from-belgium/  \n Comments URL:  https://news.ycombinator.com/item?id=50836021  \n Points: 608 \n # Comments: 346 ",
+    "title": "Attention really is all you need",
+    "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+    "summary": " Article URL:  https://nickalexander.org/attention-really-is-all-you-need.html  \n Comments URL:  https://news.ycombinator.com/item?id=50843521  \n Points: 734 \n # Comments: 244 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127864+00:00"
-  },
-  {
-    "title": "Apple tests locking iPhone apps over missed device payments",
-    "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-    "summary": " Article URL:  https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/  \n Comments URL:  https://news.ycombinator.com/item?id=50835942  \n Points: 150 \n # Comments: 100 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127875+00:00"
-  },
-  {
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "summary": " Article URL:  https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/  \n Comments URL:  https://news.ycombinator.com/item?id=50838361  \n Points: 50 \n # Comments: 7 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127828+00:00"
-  },
-  {
-    "title": ".NET Framework flaw lets unauthenticated attackers run code",
-    "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
-    "summary": " Article URL:  https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce  \n Comments URL:  https://news.ycombinator.com/item?id=50828804  \n Points: 302 \n # Comments: 115 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-10T15:25:18.127921+00:00"
+    "researched_at": "2026-12-11T16:27:14.787981+00:00"
   }
 ]

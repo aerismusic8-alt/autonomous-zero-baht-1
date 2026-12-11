@@ -1,26 +1,26 @@
 [
   {
-    "path": "data/content/drafts/unpatched-critical-vulnerabilities-in-orjson.json",
+    "path": "data/content/drafts/whoops-we-all-relied-on-microsoft-and-got-burned-again.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/simplefold2-efficient-biomolecular-co-folding-with-transformers.json",
+    "path": "data/content/drafts/pretraining-data-can-play-a-large-role-in-misalignment.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/meta-s-universal-brain-model-one-encoder-for-five-brain-devices-113k-hours.json",
+    "path": "data/content/drafts/openface-a-permanent-archive-for-open-source-ai-models.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/google-translate-engineer-resigns-in-protest-of-ai-recursive-self-improvement.json",
+    "path": "data/content/drafts/is-your-son-an-open-source-ai-hacker.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/why-postgres-synchronous-replication-doesn-t-have-to-cost-3x.json",
+    "path": "data/content/drafts/behind-the-curtain-unsafe-ai-houses.json",
     "passed": true,
     "errors": []
   }
