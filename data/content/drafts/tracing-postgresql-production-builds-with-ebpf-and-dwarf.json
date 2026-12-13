@@ -1,0 +1,27 @@
+{
+  "id": "tracing-postgresql-production-builds-with-ebpf-and-dwarf",
+  "created_at": "2026-12-13T14:28:57.960845+00:00",
+  "source_title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+  "source_url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+  "source_feed": "https://hnrss.org/frontpage",
+  "research_score": 0,
+  "formats": {
+    "seo_article_outline": {
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "sections": [
+        "ปัญหาหรือคำถามที่ผู้อ่านต้องการคำตอบ",
+        "ข้อมูลพื้นฐานและข้อเท็จจริงที่ตรวจสอบได้",
+        "ทางเลือกหรือขั้นตอนที่ผู้อ่านนำไปใช้ได้",
+        "ข้อจำกัดและสิ่งที่ควรตรวจสอบเพิ่มเติม",
+        "สรุปและขั้นตอนถัดไป"
+      ],
+      "source_summary_for_editor": "Article URL:  https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html  \n Comments URL:  https://news.ycombinator.com/item?id=50874099  \n Points: 32 \n # Comments: 0",
+      "source_url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html"
+    },
+    "facebook_post": "กำลังรวบรวมข้อมูลเรื่อง: Tracing PostgreSQL Production Builds with eBPF and Dwarf\\n\\nก่อนตัดสินใจ ควรตรวจสอบแหล่งข้อมูลและเปรียบเทียบทางเลือกให้เหมาะกับความต้องการของตนเอง\\n\\nแหล่งข้อมูลสำหรับตรวจสอบ: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+    "short_video_script": "Hook: คุณกำลังหาข้อมูลเรื่อง Tracing PostgreSQL Production Builds with eBPF and Dwarf อยู่หรือไม่?\\n\\nเนื้อหา: เริ่มจากตรวจสอบข้อมูลต้นทาง เปรียบเทียบข้อเท็จจริงและข้อจำกัด อย่าตัดสินใจจากพาดหัวเพียงอย่างเดียว\\n\\nCTA: อ่านข้อมูลต้นทางและตรวจสอบรายละเอียดเพิ่มเติมได้ที่ https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+    "affiliate_disclosure": "Disclosure: หากมีลิงก์ Affiliate ในฉบับเผยแพร่ ผู้จัดทำอาจได้รับค่าคอมมิชชันโดยไม่มีค่าใช้จ่ายเพิ่มสำหรับผู้ซื้อ"
+  },
+  "status": "draft_requires_human_review",
+  "first_hand_experience_claimed": false
+}
