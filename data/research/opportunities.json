@@ -1,186 +1,196 @@
 [
   {
-    "title": "The abc conjecture [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-    "summary": " Article URL:  https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=50867875  \n Points: 581 \n # Comments: 541 ",
+    "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+    "url": "https://github.com/gnawbit/tabretake",
+    "summary": " TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike common screen-recording and editing tools, it replays in a real browser, and exports landscape 16:9 and portrait 9:16 GIFs, MP4s and posters from a single timeline. It runs purely locally, is open source and free, and needs no sign-up. Recording currently only supports web apps; existing screen recordings can also be marked up and re-edited, and I will consider more platforms later. To try it: npm i -g @gnawbit/tabretake, then tabretake demo (Node 22 or 24 recommended). Project repo:  https://github.com/gnawbit/tabretake  \n \n Comments URL:  https://news.ycombinator.com/item?id=50890206  \n Points: 4 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-13T14:28:57.959473+00:00"
+    "researched_at": "2026-12-14T15:43:26.078734+00:00"
   },
   {
-    "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-    "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-    "summary": " Article URL:  https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md  \n Comments URL:  https://news.ycombinator.com/item?id=50872883  \n Points: 136 \n # Comments: 20 ",
+    "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+    "url": "https://github.com/rafaelfranca/rails-formal",
+    "summary": " Article URL:  https://github.com/rafaelfranca/rails-formal  \n Comments URL:  https://news.ycombinator.com/item?id=50890071  \n Points: 5 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-13T14:28:57.959435+00:00"
+    "researched_at": "2026-12-14T15:43:26.078750+00:00"
   },
   {
-    "title": "Why JRR Tolkien never goes out of date",
-    "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
-    "summary": " Article URL:  https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date  \n Comments URL:  https://news.ycombinator.com/item?id=50870982  \n Points: 90 \n # Comments: 219 ",
+    "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+    "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+    "summary": " Article URL:  https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/  \n Comments URL:  https://news.ycombinator.com/item?id=50888828  \n Points: 38 \n # Comments: 29 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-14T15:43:26.078771+00:00"
+  },
+  {
+    "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+    "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
+    "summary": " Article URL:  https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md  \n Comments URL:  https://news.ycombinator.com/item?id=50890109  \n Points: 3 \n # Comments: 0 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-14T15:43:26.078746+00:00"
+  },
+  {
+    "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+    "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+    "summary": " Article URL:  https://tadhglewis.dev/github-sponsors-not-paid/  \n Comments URL:  https://news.ycombinator.com/item?id=50888574  \n Points: 920 \n # Comments: 142 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-14T15:43:26.078779+00:00"
+  },
+  {
+    "title": "Ask HN: How do you deal with AI anxiety?",
+    "url": "https://news.ycombinator.com/item?id=50890747",
+    "summary": " The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models become much and much better.\nIt feels awful since I feel like there's nothing I can do about it. \nWhite collar jobs? Done. Blue collar and supposedly other \"safe\" ones? Overcrowded soon, apocalypse too since white collars won't be able to pay them and ultimately automated. \nI absolutely hate to be stuck in this dooming state but my rational side always brings it back, it's been severely affecting my mental health and motivation to do anything. It feels like nothing is worth doing anymore, aside from engaging with friends and family but that won't put food in the table long term. I've become an ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-14T15:43:26.078714+00:00"
+  },
+  {
+    "title": "Algorithmic Wage Experiments Destabilize Nursing",
+    "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+    "summary": " Article URL:  https://ainowinstitute.org/publications/research/same-gig-different-pay  \n Comments URL:  https://news.ycombinator.com/item?id=50891230  \n Points: 3 \n # Comments: 0 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-14T15:43:26.078679+00:00"
+  },
+  {
+    "title": "Show HN: P3dK – a 3D-printing workbench that runs in the browser",
+    "url": "https://p3dk.com/",
+    "summary": " Article URL:  https://p3dk.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50890802  \n Points: 5 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959455+00:00"
+    "researched_at": "2026-12-14T15:43:26.078702+00:00"
   },
   {
-    "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-    "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-    "summary": " Article URL:  https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html  \n Comments URL:  https://news.ycombinator.com/item?id=50874099  \n Points: 32 \n # Comments: 0 ",
+    "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
+    "url": "https://clackety.hunvreus.workers.dev/",
+    "summary": " I used this in  https://classy.md  initially and thought I'd reuse it in other places. Kind of silly, but it helps me get in the zone when I'm writing. \n \n Comments URL:  https://news.ycombinator.com/item?id=50888820  \n Points: 36 \n # Comments: 14 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959419+00:00"
+    "researched_at": "2026-12-14T15:43:26.078776+00:00"
   },
   {
-    "title": "The extended Riemann hypothesis",
-    "url": "https://math.mit.edu/~drew/erh/",
-    "summary": " Article URL:  https://math.mit.edu/~drew/erh/  \n Comments URL:  https://news.ycombinator.com/item?id=50870672  \n Points: 412 \n # Comments: 224 ",
+    "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+    "url": "https://github.com/skillland-io/skill-validator",
+    "summary": " Agent skills (SKILL.md for Claude Code, Codex, Cursor) have a loose format and nothing checks them. This is an MIT linter with 61 rules, and each one quotes the spec or vendor docs it's based on. Try it: npx -p @skillland/validator skillland check ./my-skill. I ran it on 4k+ popular skills: 1k+ never say when to use them, and 100+ pipe a download into a shell. Which rules look wrong to you? \n \n Comments URL:  https://news.ycombinator.com/item?id=50889337  \n Points: 12 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959458+00:00"
+    "researched_at": "2026-12-14T15:43:26.078759+00:00"
   },
   {
-    "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-    "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-    "summary": " Article URL:  https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/  \n Comments URL:  https://news.ycombinator.com/item?id=50871717  \n Points: 108 \n # Comments: 18 ",
+    "title": "Service Degradation on Microsoft 365",
+    "url": "https://status.cloud.microsoft/#2026-12-14",
+    "summary": " Article URL:  https://status.cloud.microsoft/#2026-12-14  \n Comments URL:  https://news.ycombinator.com/item?id=50891222  \n Points: 4 \n # Comments: 1 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959447+00:00"
+    "researched_at": "2026-12-14T15:43:26.078689+00:00"
   },
   {
-    "title": "RScode: A VSCode Clone in Rust",
-    "url": "https://github.com/rokartur/rscode",
-    "summary": " Article URL:  https://github.com/rokartur/rscode  \n Comments URL:  https://news.ycombinator.com/item?id=50872936  \n Points: 122 \n # Comments: 85 ",
+    "title": "If Lisp and C made a super-baby",
+    "url": "https://x2c-lang.dev/",
+    "summary": " Article URL:  https://x2c-lang.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=50891104  \n Points: 3 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959431+00:00"
+    "researched_at": "2026-12-14T15:43:26.078693+00:00"
   },
   {
-    "title": "Oxford Handbooks",
-    "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
-    "summary": " Article URL:  https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk  \n Comments URL:  https://news.ycombinator.com/item?id=50873458  \n Points: 61 \n # Comments: 37 ",
+    "title": "HashiCorp HCP Terraform is still down after the weekend",
+    "url": "https://status.hashicorp.com",
+    "summary": " Article URL:  https://status.hashicorp.com  \n Comments URL:  https://news.ycombinator.com/item?id=50889233  \n Points: 136 \n # Comments: 78 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959423+00:00"
+    "researched_at": "2026-12-14T15:43:26.078763+00:00"
   },
   {
-    "title": "Memory safe C and C++, checked at compile time",
-    "url": "https://safe-c-project.github.io/",
-    "summary": " Article URL:  https://safe-c-project.github.io/  \n Comments URL:  https://news.ycombinator.com/item?id=50873078  \n Points: 241 \n # Comments: 128 ",
+    "title": "Has the tech industry just gone mad?",
+    "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+    "summary": " Article URL:  https://slissner.com/posts/has-the-tech-industry-just-gone-mad/  \n Comments URL:  https://news.ycombinator.com/item?id=50889591  \n Points: 17 \n # Comments: 11 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959427+00:00"
+    "researched_at": "2026-12-14T15:43:26.078754+00:00"
   },
   {
-    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-    "summary": " Article URL:  https://www.openwall.com/lists/oss-security/2026/12/12/5  \n Comments URL:  https://news.ycombinator.com/item?id=50867581  \n Points: 368 \n # Comments: 113 ",
+    "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+    "summary": " Article URL:  https://github.com/google-antigravity/antigravity-cli/issues/1641  \n Comments URL:  https://news.ycombinator.com/item?id=50888073  \n Points: 232 \n # Comments: 114 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959477+00:00"
+    "researched_at": "2026-12-14T15:43:26.078785+00:00"
   },
   {
-    "title": "Installing PWA just became way easier",
-    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-    "summary": " Article URL:  https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/  \n Comments URL:  https://news.ycombinator.com/item?id=50871407  \n Points: 235 \n # Comments: 109 ",
+    "title": "GPUI Kit 1.0",
+    "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+    "summary": " Article URL:  https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0  \n Comments URL:  https://news.ycombinator.com/item?id=50890140  \n Points: 10 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959451+00:00"
+    "researched_at": "2026-12-14T15:43:26.078742+00:00"
   },
   {
-    "title": "I found re-used images in Alzheimer's papers",
-    "url": "https://science.caseyhandmer.com/alzheimers/",
-    "summary": " Article URL:  https://science.caseyhandmer.com/alzheimers/  \n Comments URL:  https://news.ycombinator.com/item?id=50870018  \n Points: 593 \n # Comments: 271 ",
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "summary": " Article URL:  https://api-docs.deepseek.com/zh-cn/updates/  \n Comments URL:  https://news.ycombinator.com/item?id=50889013  \n Points: 775 \n # Comments: 387 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959462+00:00"
+    "researched_at": "2026-12-14T15:43:26.078767+00:00"
   },
   {
-    "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-    "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-    "summary": " Article URL:  https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat  \n Comments URL:  https://news.ycombinator.com/item?id=50875205  \n Points: 56 \n # Comments: 30 ",
+    "title": "Bash/POSIX-compatible shell implemented in Rust",
+    "url": "https://brush.sh/",
+    "summary": " Article URL:  https://brush.sh/  \n Comments URL:  https://news.ycombinator.com/item?id=50890188  \n Points: 5 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959407+00:00"
+    "researched_at": "2026-12-14T15:43:26.078738+00:00"
   },
   {
-    "title": "Disappearing White Christmas",
-    "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-    "summary": " Article URL:  https://www.adriankrebs.ch/blog/white-christmas/  \n Comments URL:  https://news.ycombinator.com/item?id=50874752  \n Points: 126 \n # Comments: 68 ",
+    "title": "An O(N) implicit representation for the Koch Snowflake",
+    "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+    "summary": " Article URL:  https://www.mattkeeter.com/blog/2026-11-23-snowflake/  \n Comments URL:  https://news.ycombinator.com/item?id=50890715  \n Points: 9 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959411+00:00"
+    "researched_at": "2026-12-14T15:43:26.078721+00:00"
   },
   {
-    "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-    "url": "https://github.com/Pauli1Go/a12z-linux",
-    "summary": " Article URL:  https://github.com/Pauli1Go/a12z-linux  \n Comments URL:  https://news.ycombinator.com/item?id=50869295  \n Points: 131 \n # Comments: 28 ",
+    "title": "Advent of NT4",
+    "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+    "summary": " Article URL:  https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html  \n Comments URL:  https://news.ycombinator.com/item?id=50888384  \n Points: 69 \n # Comments: 20 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959466+00:00"
-  },
-  {
-    "title": "Cat Petting Simulator",
-    "url": "https://pet-the-cat.pages.dev/",
-    "summary": " Article URL:  https://pet-the-cat.pages.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=50869171  \n Points: 369 \n # Comments: 119 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959469+00:00"
-  },
-  {
-    "title": "Ask HN: What are you optimistic about?",
-    "url": "https://news.ycombinator.com/item?id=50872798",
-    "summary": " I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about) \n \n Comments URL:  https://news.ycombinator.com/item?id=50872798  \n Points: 304 \n # Comments: 621 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959443+00:00"
-  },
-  {
-    "title": "Ask HN: Best Podcasts of 2026?",
-    "url": "https://news.ycombinator.com/item?id=50876124",
-    "summary": " For me:\n- TBPN\n- World War II with Tom Hanks\n- Bear Hunt\n- Prof G Markets\n- Philosphize This!\n- Stratechery\n- Sean Carroll’s Mindscape\n- Cheeky Pint \n \n Comments URL:  https://news.ycombinator.com/item?id=50876124  \n Points: 6 \n # Comments: 5 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959385+00:00"
-  },
-  {
-    "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
-    "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-    "summary": " Article URL:  https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/  \n Comments URL:  https://news.ycombinator.com/item?id=50875995  \n Points: 168 \n # Comments: 96 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959395+00:00"
-  },
-  {
-    "title": "Apple's password reset is offline with error 503",
-    "url": "https://iforgot.apple.com/",
-    "summary": " Article URL:  https://iforgot.apple.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50875702  \n Points: 28 \n # Comments: 6 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-13T14:28:57.959400+00:00"
+    "researched_at": "2026-12-14T15:43:26.078782+00:00"
   }
 ]
