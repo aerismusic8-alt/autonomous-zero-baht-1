@@ -1,196 +1,202 @@
 [
   {
-    "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
-    "url": "https://github.com/gnawbit/tabretake",
-    "summary": " TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike common screen-recording and editing tools, it replays in a real browser, and exports landscape 16:9 and portrait 9:16 GIFs, MP4s and posters from a single timeline. It runs purely locally, is open source and free, and needs no sign-up. Recording currently only supports web apps; existing screen recordings can also be marked up and re-edited, and I will consider more platforms later. To try it: npm i -g @gnawbit/tabretake, then tabretake demo (Node 22 or 24 recommended). Project repo:  https://github.com/gnawbit/tabretake  \n \n Comments URL:  https://news.ycombinator.com/item?id=50890206  \n Points: 4 \n # Comments: 0 ",
+    "title": "Ask HN: How do I stop getting dumber",
+    "url": "https://news.ycombinator.com/item?id=50906074",
+    "summary": " I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information \n \n Comments URL:  https://news.ycombinator.com/item?id=50906074  \n Points: 379 \n # Comments: 291 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 2,
+    "matched_keywords": [
+      "ai",
+      "productivity"
+    ],
+    "researched_at": "2026-12-15T20:21:53.184812+00:00"
+  },
+  {
+    "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+    "url": "https://news.ycombinator.com/item?id=50908326",
+    "summary": " I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the case. On my team alone we probably have 10 different little tools but everyone seems to only uses their own ones. \n \n Comments URL:  https://news.ycombinator.com/item?id=50908326  \n Points: 79 \n # Comments: 58 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 2,
+    "matched_keywords": [
+      "ai",
+      "workflow"
+    ],
+    "researched_at": "2026-12-15T20:21:53.184761+00:00"
+  },
+  {
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "summary": " Article URL:  https://jo3-l.dev/posts/chonky-sdk/  \n Comments URL:  https://news.ycombinator.com/item?id=50906767  \n Points: 104 \n # Comments: 41 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-14T15:43:26.078734+00:00"
+    "researched_at": "2026-12-15T20:21:53.184790+00:00"
   },
   {
-    "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
-    "url": "https://github.com/rafaelfranca/rails-formal",
-    "summary": " Article URL:  https://github.com/rafaelfranca/rails-formal  \n Comments URL:  https://news.ycombinator.com/item?id=50890071  \n Points: 5 \n # Comments: 1 ",
+    "title": "Perplexity: The Browser in the Agent API",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "summary": " Article URL:  https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api  \n Comments URL:  https://news.ycombinator.com/item?id=50905922  \n Points: 72 \n # Comments: 40 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-14T15:43:26.078750+00:00"
+    "researched_at": "2026-12-15T20:21:53.184820+00:00"
   },
   {
-    "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-    "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-    "summary": " Article URL:  https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/  \n Comments URL:  https://news.ycombinator.com/item?id=50888828  \n Points: 38 \n # Comments: 29 ",
+    "title": "OpenPilot 1.0",
+    "url": "https://blog.comma.ai/openpilot1.0/",
+    "summary": " Article URL:  https://blog.comma.ai/openpilot1.0/  \n Comments URL:  https://news.ycombinator.com/item?id=50909348  \n Points: 130 \n # Comments: 29 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-14T15:43:26.078771+00:00"
+    "researched_at": "2026-12-15T20:21:53.184742+00:00"
   },
   {
-    "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
-    "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
-    "summary": " Article URL:  https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md  \n Comments URL:  https://news.ycombinator.com/item?id=50890109  \n Points: 3 \n # Comments: 0 ",
+    "title": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+    "summary": " Article URL:  https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523  \n Comments URL:  https://news.ycombinator.com/item?id=50908952  \n Points: 32 \n # Comments: 28 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-14T15:43:26.078746+00:00"
+    "researched_at": "2026-12-15T20:21:53.184748+00:00"
   },
   {
-    "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-    "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-    "summary": " Article URL:  https://tadhglewis.dev/github-sponsors-not-paid/  \n Comments URL:  https://news.ycombinator.com/item?id=50888574  \n Points: 920 \n # Comments: 142 ",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "summary": " Article URL:  https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/  \n Comments URL:  https://news.ycombinator.com/item?id=50908817  \n Points: 17 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-14T15:43:26.078779+00:00"
+    "researched_at": "2026-12-15T20:21:53.184754+00:00"
   },
   {
-    "title": "Ask HN: How do you deal with AI anxiety?",
-    "url": "https://news.ycombinator.com/item?id=50890747",
-    "summary": " The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models become much and much better.\nIt feels awful since I feel like there's nothing I can do about it. \nWhite collar jobs? Done. Blue collar and supposedly other \"safe\" ones? Overcrowded soon, apocalypse too since white collars won't be able to pay them and ultimately automated. \nI absolutely hate to be stuck in this dooming state but my rational side always brings it back, it's been severely affecting my mental health and motivation to do anything. It feels like nothing is worth doing anymore, aside from engaging with friends and family but that won't put food in the table long term. I've become an ",
+    "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "summary": " Article URL:  https://help.openai.com/en/articles/6825453-chatgpt-release-notes  \n Comments URL:  https://news.ycombinator.com/item?id=50906936  \n Points: 101 \n # Comments: 69 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-14T15:43:26.078714+00:00"
+    "researched_at": "2026-12-15T20:21:53.184786+00:00"
   },
   {
-    "title": "Algorithmic Wage Experiments Destabilize Nursing",
-    "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-    "summary": " Article URL:  https://ainowinstitute.org/publications/research/same-gig-different-pay  \n Comments URL:  https://news.ycombinator.com/item?id=50891230  \n Points: 3 \n # Comments: 0 ",
+    "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+    "summary": " Article URL:  https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=50905945  \n Points: 56 \n # Comments: 17 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-14T15:43:26.078679+00:00"
+    "researched_at": "2026-12-15T20:21:53.184816+00:00"
   },
   {
-    "title": "Show HN: P3dK – a 3D-printing workbench that runs in the browser",
-    "url": "https://p3dk.com/",
-    "summary": " Article URL:  https://p3dk.com/  \n Comments URL:  https://news.ycombinator.com/item?id=50890802  \n Points: 5 \n # Comments: 0 ",
+    "title": "ZRuby: A Ruby Implementation in Zig",
+    "url": "https://github.com/tenderlove/zruby",
+    "summary": " Article URL:  https://github.com/tenderlove/zruby  \n Comments URL:  https://news.ycombinator.com/item?id=50906148  \n Points: 125 \n # Comments: 23 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T15:43:26.078702+00:00"
+    "researched_at": "2026-12-15T20:21:53.184806+00:00"
   },
   {
-    "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
-    "url": "https://clackety.hunvreus.workers.dev/",
-    "summary": " I used this in  https://classy.md  initially and thought I'd reuse it in other places. Kind of silly, but it helps me get in the zone when I'm writing. \n \n Comments URL:  https://news.ycombinator.com/item?id=50888820  \n Points: 36 \n # Comments: 14 ",
+    "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+    "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+    "summary": " Article URL:  https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/  \n Comments URL:  https://news.ycombinator.com/item?id=50907564  \n Points: 26 \n # Comments: 18 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T15:43:26.078776+00:00"
+    "researched_at": "2026-12-15T20:21:53.184773+00:00"
   },
   {
-    "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
-    "url": "https://github.com/skillland-io/skill-validator",
-    "summary": " Agent skills (SKILL.md for Claude Code, Codex, Cursor) have a loose format and nothing checks them. This is an MIT linter with 61 rules, and each one quotes the spec or vendor docs it's based on. Try it: npx -p @skillland/validator skillland check ./my-skill. I ran it on 4k+ popular skills: 1k+ never say when to use them, and 100+ pipe a download into a shell. Which rules look wrong to you? \n \n Comments URL:  https://news.ycombinator.com/item?id=50889337  \n Points: 12 \n # Comments: 1 ",
+    "title": "This Weight Does Not Spark Joy",
+    "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+    "summary": " Article URL:  https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/  \n Comments URL:  https://news.ycombinator.com/item?id=50905672  \n Points: 84 \n # Comments: 11 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T15:43:26.078759+00:00"
+    "researched_at": "2026-12-15T20:21:53.184837+00:00"
   },
   {
-    "title": "Service Degradation on Microsoft 365",
-    "url": "https://status.cloud.microsoft/#2026-12-14",
-    "summary": " Article URL:  https://status.cloud.microsoft/#2026-12-14  \n Comments URL:  https://news.ycombinator.com/item?id=50891222  \n Points: 4 \n # Comments: 1 ",
+    "title": "Sprites 2",
+    "url": "https://docs.fly.io/sprites/sprites-2/overview",
+    "summary": " Article URL:  https://docs.fly.io/sprites/sprites-2/overview  \n Comments URL:  https://news.ycombinator.com/item?id=50906969  \n Points: 67 \n # Comments: 34 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T15:43:26.078689+00:00"
+    "researched_at": "2026-12-15T20:21:53.184782+00:00"
   },
   {
-    "title": "If Lisp and C made a super-baby",
-    "url": "https://x2c-lang.dev/",
-    "summary": " Article URL:  https://x2c-lang.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=50891104  \n Points: 3 \n # Comments: 0 ",
+    "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+    "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+    "summary": " Article URL:  https://twitter.com/ProtonVPN/status/2132843995231666445  \n Comments URL:  https://news.ycombinator.com/item?id=50906352  \n Points: 143 \n # Comments: 94 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T15:43:26.078693+00:00"
+    "researched_at": "2026-12-15T20:21:53.184798+00:00"
   },
   {
-    "title": "HashiCorp HCP Terraform is still down after the weekend",
-    "url": "https://status.hashicorp.com",
-    "summary": " Article URL:  https://status.hashicorp.com  \n Comments URL:  https://news.ycombinator.com/item?id=50889233  \n Points: 136 \n # Comments: 78 ",
+    "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+    "url": "https://news.ycombinator.com/item?id=50905886",
+    "summary": " When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I'll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can't even write a file outside /tmp? Come on! And keeping that file around until tomorrow takes a VPC, a security group and a mount target? There's gotta be an easier way... So I went back to EC2. A real computer, finally. But it's a fixed size, and scaling up requires a PhD in distributed systems. I was told to use an Auto Scaling Group (which, it turns out, scales by adding more machines, not by growing the one I have). So I learned ECS, where I got less control for more money. Boooo... Then Fargate. WTF is a Fargate?? Then EKS. Do I really need fucking Kubernetes for a weekend project?? Then Elastic Beanstalk. Am I in Jack and the Beanstalk now? Fee-fi-fo-fum. Scaling down is a research proje",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T15:43:26.078763+00:00"
+    "researched_at": "2026-12-15T20:21:53.184833+00:00"
   },
   {
-    "title": "Has the tech industry just gone mad?",
-    "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
-    "summary": " Article URL:  https://slissner.com/posts/has-the-tech-industry-just-gone-mad/  \n Comments URL:  https://news.ycombinator.com/item?id=50889591  \n Points: 17 \n # Comments: 11 ",
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "summary": " Article URL:  https://github.com/lostfnm/hotd0g  \n Comments URL:  https://news.ycombinator.com/item?id=50906571  \n Points: 1136 \n # Comments: 533 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T15:43:26.078754+00:00"
+    "researched_at": "2026-12-15T20:21:53.184794+00:00"
   },
   {
-    "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-    "summary": " Article URL:  https://github.com/google-antigravity/antigravity-cli/issues/1641  \n Comments URL:  https://news.ycombinator.com/item?id=50888073  \n Points: 232 \n # Comments: 114 ",
+    "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+    "url": "https://kybersql.com/whitepaper",
+    "summary": " Article URL:  https://kybersql.com/whitepaper  \n Comments URL:  https://news.ycombinator.com/item?id=50907117  \n Points: 32 \n # Comments: 7 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T15:43:26.078785+00:00"
+    "researched_at": "2026-12-15T20:21:53.184779+00:00"
   },
   {
-    "title": "GPUI Kit 1.0",
-    "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-    "summary": " Article URL:  https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0  \n Comments URL:  https://news.ycombinator.com/item?id=50890140  \n Points: 10 \n # Comments: 0 ",
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "url": "https://arxiv.org/abs/2612.19018",
+    "summary": " Article URL:  https://arxiv.org/abs/2612.19018  \n Comments URL:  https://news.ycombinator.com/item?id=50906326  \n Points: 34 \n # Comments: 3 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T15:43:26.078742+00:00"
+    "researched_at": "2026-12-15T20:21:53.184802+00:00"
   },
   {
-    "title": "DeepSeek-v4.1-Flash-1214",
-    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-    "summary": " Article URL:  https://api-docs.deepseek.com/zh-cn/updates/  \n Comments URL:  https://news.ycombinator.com/item?id=50889013  \n Points: 775 \n # Comments: 387 ",
+    "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+    "url": "https://github.com/rfgplk/fibmalloc",
+    "summary": " Article URL:  https://github.com/rfgplk/fibmalloc  \n Comments URL:  https://news.ycombinator.com/item?id=50907779  \n Points: 89 \n # Comments: 23 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T15:43:26.078767+00:00"
+    "researched_at": "2026-12-15T20:21:53.184768+00:00"
   },
   {
-    "title": "Bash/POSIX-compatible shell implemented in Rust",
-    "url": "https://brush.sh/",
-    "summary": " Article URL:  https://brush.sh/  \n Comments URL:  https://news.ycombinator.com/item?id=50890188  \n Points: 5 \n # Comments: 0 ",
+    "title": "A Public Acme CA That Signs with ML-DSA – Smallstep",
+    "url": "https://pqc.step.toys/",
+    "summary": " Article URL:  https://pqc.step.toys/  \n Comments URL:  https://news.ycombinator.com/item?id=50909648  \n Points: 15 \n # Comments: 4 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-14T15:43:26.078738+00:00"
-  },
-  {
-    "title": "An O(N) implicit representation for the Koch Snowflake",
-    "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
-    "summary": " Article URL:  https://www.mattkeeter.com/blog/2026-11-23-snowflake/  \n Comments URL:  https://news.ycombinator.com/item?id=50890715  \n Points: 9 \n # Comments: 0 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-14T15:43:26.078721+00:00"
-  },
-  {
-    "title": "Advent of NT4",
-    "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-    "summary": " Article URL:  https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html  \n Comments URL:  https://news.ycombinator.com/item?id=50888384  \n Points: 69 \n # Comments: 20 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-14T15:43:26.078782+00:00"
+    "researched_at": "2026-12-15T20:21:53.184734+00:00"
   }
 ]
