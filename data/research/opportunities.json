@@ -1,200 +1,193 @@
 [
   {
-    "title": "Way faster lossless compression with LLMs",
-    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-    "summary": " Article URL:  https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/  \n Comments URL:  https://news.ycombinator.com/item?id=50913660  \n Points: 147 \n # Comments: 75 ",
+    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "url": "https://news.ycombinator.com/item?id=50927980",
+    "summary": " According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret. This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada. The bill was opposed by all opposing parties in Canada’s legislature.  https://ccla.org/take-action/civil-liberties-alerts/bill-c-2...   https://windscribe.com/blog/windscribe-is-leaving-canada/  \n \n Co",
+    "source": "https://hnrss.org/frontpage",
+    "score": 2,
+    "matched_keywords": [
+      "ai",
+      "business"
+    ],
+    "researched_at": "2026-12-17T07:20:41.888773+00:00"
+  },
+  {
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai/",
+    "summary": " Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up, have one voice \"tell me more,\" or sum up the table: where the voices agree, where they differ, and one thing to carry with you. The replies are imagined by AI from each person's real teachings and way of speaking. They're not quotes, and the site says so. I think of it as an invitation to go and read the real words. Under the hood it's one HTML page on GitHub Pages, with a small Cloudflare Worker",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-16T12:27:53.515803+00:00"
+    "researched_at": "2026-12-17T07:20:41.888788+00:00"
   },
   {
-    "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
-    "url": "https://github.com/yazinsai/localgpt",
-    "summary": " Article URL:  https://github.com/yazinsai/localgpt  \n Comments URL:  https://news.ycombinator.com/item?id=50914919  \n Points: 23 \n # Comments: 7 ",
+    "title": "Muse Ember 1.1",
+    "url": "https://dev.meta.ai/models/muse-ember",
+    "summary": " Article URL:  https://dev.meta.ai/models/muse-ember  \n Comments URL:  https://news.ycombinator.com/item?id=50925648  \n Points: 173 \n # Comments: 77 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-16T12:27:53.515792+00:00"
+    "researched_at": "2026-12-17T07:20:41.888797+00:00"
   },
   {
-    "title": "OpenPilot 1.0",
-    "url": "https://blog.comma.ai/openpilot1.0/",
-    "summary": " Article URL:  https://blog.comma.ai/openpilot1.0/  \n Comments URL:  https://news.ycombinator.com/item?id=50909348  \n Points: 929 \n # Comments: 324 ",
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "summary": " Article URL:  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/  \n Comments URL:  https://news.ycombinator.com/item?id=50925298  \n Points: 286 \n # Comments: 111 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-16T12:27:53.515827+00:00"
+    "researched_at": "2026-12-17T07:20:41.888802+00:00"
   },
   {
-    "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-    "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-    "summary": " Article URL:  https://twitter.com/ArtificialAnlys/status/2133008110524805444  \n Comments URL:  https://news.ycombinator.com/item?id=50916885  \n Points: 52 \n # Comments: 16 ",
+    "title": "AI undermines decades of research on effective problem solving",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "summary": " Article URL:  https://www.fast.ai/posts/2026-12-09-problem-finding/  \n Comments URL:  https://news.ycombinator.com/item?id=50921804  \n Points: 460 \n # Comments: 196 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-16T12:27:53.515768+00:00"
+    "researched_at": "2026-12-17T07:20:41.888843+00:00"
   },
   {
-    "title": "Gemini Decision 2",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "summary": "  https://artificialanalysis.ai/evaluations/artificial-analysi...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50911482  \n Points: 458 \n # Comments: 137 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-16T12:27:53.515818+00:00"
-  },
-  {
-    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-    "summary": " Article URL:  https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026  \n Comments URL:  https://news.ycombinator.com/item?id=50914594  \n Points: 133 \n # Comments: 42 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-16T12:27:53.515796+00:00"
-  },
-  {
-    "title": "AI was cheap until we couldn't work without it",
-    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-    "summary": " Article URL:  https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/  \n Comments URL:  https://news.ycombinator.com/item?id=50911359  \n Points: 285 \n # Comments: 316 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-16T12:27:53.515821+00:00"
-  },
-  {
-    "title": "AI attack tools are making margin calls on tech debt",
-    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "summary": " Article URL:  https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/  \n Comments URL:  https://news.ycombinator.com/item?id=50914441  \n Points: 264 \n # Comments: 184 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-16T12:27:53.515799+00:00"
-  },
-  {
-    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-    "summary": " Article URL:  https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/  \n Comments URL:  https://news.ycombinator.com/item?id=50917761  \n Points: 160 \n # Comments: 96 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-16T12:27:53.515737+00:00"
-  },
-  {
-    "title": "We call upon Congress to protect open source and open-weight A.I.",
-    "url": "https://openintelligence.foundation/protect-open-models/",
-    "summary": "  https://web.archive.org/web/20261216004833/https://openintel...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50913048  \n Points: 879 \n # Comments: 299 ",
+    "title": "Xorg-Server 26.1.0",
+    "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+    "summary": " Article URL:  https://lists.x.org/archives/xorg-announce/2026-December/003775.html  \n Comments URL:  https://news.ycombinator.com/item?id=50925118  \n Points: 164 \n # Comments: 79 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T12:27:53.515806+00:00"
+    "researched_at": "2026-12-17T07:20:41.888814+00:00"
   },
   {
-    "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-    "url": "https://cloud-lab-lovis.vercel.app",
-    "summary": " Article URL:  https://cloud-lab-lovis.vercel.app  \n Comments URL:  https://news.ycombinator.com/item?id=50917360  \n Points: 89 \n # Comments: 12 ",
+    "title": "Windscribe Is Leaving Canada",
+    "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+    "summary": " Article URL:  https://windscribe.com/blog/windscribe-is-leaving-canada/  \n Comments URL:  https://news.ycombinator.com/item?id=50926931  \n Points: 329 \n # Comments: 44 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T12:27:53.515746+00:00"
+    "researched_at": "2026-12-17T07:20:41.888793+00:00"
   },
   {
-    "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
-    "url": "https://www.ycombinator.com/companies/truevault",
-    "summary": " Article URL:  https://www.ycombinator.com/companies/truevault  \n Comments URL:  https://news.ycombinator.com/item?id=50918333  \n Points: 0 \n # Comments: 0 ",
+    "title": "Upcoming Critical PHP Security Release",
+    "url": "https://www.php.net/archive/2026.php",
+    "summary": " Article URL:  https://www.php.net/archive/2026.php  \n Comments URL:  https://news.ycombinator.com/item?id=50925121  \n Points: 217 \n # Comments: 127 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T12:27:53.515728+00:00"
+    "researched_at": "2026-12-17T07:20:41.888810+00:00"
   },
   {
-    "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-    "url": "https://sparkyniner.github.io/undertone/",
-    "summary": " hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time since transfer of information is slow. I have gotten a max range of 20 metres outdoors. it is fully open source.  https://github.com/sparkyniner/undertone  \n \n Comments URL:  https://news.ycombinator.com/item?id=50914988  \n Points: 71 \n # Comments: 15 ",
+    "title": "The end of Anna's Archive",
+    "url": "https://annas-archive.gl/",
+    "summary": " Article URL:  https://annas-archive.gl/  \n Comments URL:  https://news.ycombinator.com/item?id=50924202  \n Points: 2864 \n # Comments: 700 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T12:27:53.515786+00:00"
+    "researched_at": "2026-12-17T07:20:41.888829+00:00"
   },
   {
-    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-    "summary": " Article URL:  https://www.youtube.com/watch?v=1Lka-hNXP74  \n Comments URL:  https://news.ycombinator.com/item?id=50912948  \n Points: 763 \n # Comments: 204 ",
+    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+    "summary": " Article URL:  https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/  \n Comments URL:  https://news.ycombinator.com/item?id=50924548  \n Points: 418 \n # Comments: 120 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T12:27:53.515810+00:00"
+    "researched_at": "2026-12-17T07:20:41.888818+00:00"
   },
   {
-    "title": "Pwned Rewind: Your Data Breach History in Review",
-    "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-    "summary": " Article URL:  https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/  \n Comments URL:  https://news.ycombinator.com/item?id=50917420  \n Points: 22 \n # Comments: 4 ",
+    "title": "SDR32 – A Modern RTL-SDR Alternative",
+    "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+    "summary": " Article URL:  https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative  \n Comments URL:  https://news.ycombinator.com/item?id=50923155  \n Points: 162 \n # Comments: 44 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T12:27:53.515742+00:00"
+    "researched_at": "2026-12-17T07:20:41.888839+00:00"
   },
   {
-    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-    "url": "https://www.health100.com/phr_privacy_policy",
-    "summary": " Article URL:  https://www.health100.com/phr_privacy_policy  \n Comments URL:  https://news.ycombinator.com/item?id=50910525  \n Points: 376 \n # Comments: 107 ",
+    "title": "Reflections on Xkcd's \"Internet Friends\"",
+    "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+    "summary": " Article URL:  https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/  \n Comments URL:  https://news.ycombinator.com/item?id=50931374  \n Points: 16 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T12:27:53.515825+00:00"
+    "researched_at": "2026-12-17T07:20:41.888711+00:00"
   },
   {
-    "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-    "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-    "summary": " Article URL:  https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/  \n Comments URL:  https://news.ycombinator.com/item?id=50916849  \n Points: 95 \n # Comments: 45 ",
+    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "summary": " Article URL:  https://redis.io/blog/security-incident-redis-development-systems-122026/  \n Comments URL:  https://news.ycombinator.com/item?id=50923985  \n Points: 333 \n # Comments: 85 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T12:27:53.515772+00:00"
+    "researched_at": "2026-12-17T07:20:41.888833+00:00"
   },
   {
-    "title": "I figured out how to handle cell phones in my classroom",
-    "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-    "summary": " Article URL:  https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved  \n Comments URL:  https://news.ycombinator.com/item?id=50915069  \n Points: 402 \n # Comments: 319 ",
+    "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+    "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+    "summary": " Article URL:  https://www.pgbouncer.org/changelog.html#pgbouncer-126x  \n Comments URL:  https://news.ycombinator.com/item?id=50928992  \n Points: 136 \n # Comments: 23 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T12:27:53.515777+00:00"
+    "researched_at": "2026-12-17T07:20:41.888742+00:00"
   },
   {
-    "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-    "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-    "summary": " Article URL:  https://www.aeaweb.org/articles?id=10.1257/aer.20231366  \n Comments URL:  https://news.ycombinator.com/item?id=50912733  \n Points: 140 \n # Comments: 91 ",
+    "title": "Own Your Phone",
+    "url": "https://www.ownyourphone.org/",
+    "summary": " Article URL:  https://www.ownyourphone.org/  \n Comments URL:  https://news.ycombinator.com/item?id=50925154  \n Points: 1010 \n # Comments: 278 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T12:27:53.515814+00:00"
+    "researched_at": "2026-12-17T07:20:41.888806+00:00"
   },
   {
-    "title": "Fiat EV for €9990",
-    "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
-    "summary": " Article URL:  https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore  \n Comments URL:  https://news.ycombinator.com/item?id=50917218  \n Points: 91 \n # Comments: 150 ",
+    "title": "Linux privilege escalation on every kernel from v4.20",
+    "url": "https://seclists.org/oss-sec/2026/q4/1214",
+    "summary": "  https://agus.red/DirtyWrap  \n \n Comments URL:  https://news.ycombinator.com/item?id=50928210  \n Points: 311 \n # Comments: 111 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-16T12:27:53.515759+00:00"
+    "researched_at": "2026-12-17T07:20:41.888746+00:00"
+  },
+  {
+    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "summary": " Article URL:  https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html  \n Comments URL:  https://news.ycombinator.com/item?id=50924467  \n Points: 151 \n # Comments: 105 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-17T07:20:41.888825+00:00"
+  },
+  {
+    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+    "summary": " Article URL:  https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/  \n Comments URL:  https://news.ycombinator.com/item?id=50930674  \n Points: 206 \n # Comments: 157 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-17T07:20:41.888729+00:00"
+  },
+  {
+    "title": "CU scientists discover first new land mammal from the US in 8 decades",
+    "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+    "summary": " Article URL:  https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades  \n Comments URL:  https://news.ycombinator.com/item?id=50927987  \n Points: 67 \n # Comments: 6 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-17T07:20:41.888754+00:00"
+  },
+  {
+    "title": "A woman buried in France 23k years ago carried Siberian DNA",
+    "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+    "summary": " Article URL:  https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635  \n Comments URL:  https://news.ycombinator.com/item?id=50929378  \n Points: 61 \n # Comments: 17 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-17T07:20:41.888736+00:00"
   }
 ]
