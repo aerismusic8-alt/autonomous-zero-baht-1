@@ -1,0 +1,27 @@
+{
+  "id": "swarmholler-search-anna-s-archive-and-other-book-and-paper-catalogs-offline",
+  "created_at": "2026-12-19T06:18:14.599964+00:00",
+  "source_title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+  "source_url": "https://github.com/emberian/swarmholler",
+  "source_feed": "https://hnrss.org/frontpage",
+  "research_score": 1,
+  "formats": {
+    "seo_article_outline": {
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "sections": [
+        "ปัญหาหรือคำถามที่ผู้อ่านต้องการคำตอบ",
+        "ข้อมูลพื้นฐานและข้อเท็จจริงที่ตรวจสอบได้",
+        "ทางเลือกหรือขั้นตอนที่ผู้อ่านนำไปใช้ได้",
+        "ข้อจำกัดและสิ่งที่ควรตรวจสอบเพิ่มเติม",
+        "สรุปและขั้นตอนถัดไป"
+      ],
+      "source_summary_for_editor": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\"  \n \n Comments URL:  https://news.ycombinator.com/item?id=50954980  \n Points: 259 \n # Comments: 18",
+      "source_url": "https://github.com/emberian/swarmholler"
+    },
+    "facebook_post": "กำลังรวบรวมข้อมูลเรื่อง: Swarmholler: Search Anna's Archive and other book and paper catalogs offline\\n\\nก่อนตัดสินใจ ควรตรวจสอบแหล่งข้อมูลและเปรียบเทียบทางเลือกให้เหมาะกับความต้องการของตนเอง\\n\\nแหล่งข้อมูลสำหรับตรวจสอบ: https://github.com/emberian/swarmholler",
+    "short_video_script": "Hook: คุณกำลังหาข้อมูลเรื่อง Swarmholler: Search Anna's Archive and other book and paper catalogs offline อยู่หรือไม่?\\n\\nเนื้อหา: เริ่มจากตรวจสอบข้อมูลต้นทาง เปรียบเทียบข้อเท็จจริงและข้อจำกัด อย่าตัดสินใจจากพาดหัวเพียงอย่างเดียว\\n\\nCTA: อ่านข้อมูลต้นทางและตรวจสอบรายละเอียดเพิ่มเติมได้ที่ https://github.com/emberian/swarmholler",
+    "affiliate_disclosure": "Disclosure: หากมีลิงก์ Affiliate ในฉบับเผยแพร่ ผู้จัดทำอาจได้รับค่าคอมมิชชันโดยไม่มีค่าใช้จ่ายเพิ่มสำหรับผู้ซื้อ"
+  },
+  "status": "draft_requires_human_review",
+  "first_hand_experience_claimed": false
+}

@@ -1,196 +1,190 @@
 [
   {
-    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-    "url": "https://www.workatastartup.com/jobs/131519",
-    "summary": " Article URL:  https://www.workatastartup.com/jobs/131519  \n Comments URL:  https://news.ycombinator.com/item?id=50942629  \n Points: 0 \n # Comments: 0 ",
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "url": "https://github.com/emberian/swarmholler",
+    "summary": "  \"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\"  \n \n Comments URL:  https://news.ycombinator.com/item?id=50954980  \n Points: 259 \n # Comments: 18 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-18T06:39:58.422474+00:00"
+    "researched_at": "2026-12-19T06:18:14.599090+00:00"
   },
   {
-    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-    "url": "https://www.gr.inc/releases/relic",
-    "summary": " Article URL:  https://www.gr.inc/releases/relic  \n Comments URL:  https://news.ycombinator.com/item?id=50946994  \n Points: 15 \n # Comments: 5 ",
+    "title": "Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "summary": " Article URL:  https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/  \n Comments URL:  https://news.ycombinator.com/item?id=50953587  \n Points: 655 \n # Comments: 543 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-18T06:39:58.422435+00:00"
+    "researched_at": "2026-12-19T06:18:14.599101+00:00"
   },
   {
-    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-    "url": "https://github.com/web-casa/divemakeup",
-    "summary": " Article URL:  https://github.com/web-casa/divemakeup  \n Comments URL:  https://news.ycombinator.com/item?id=50947359  \n Points: 23 \n # Comments: 5 ",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "summary": " Article URL:  https://www.anthropic.com/news/expanding-safeguards-ai-research  \n Comments URL:  https://news.ycombinator.com/item?id=50960304  \n Points: 330 \n # Comments: 286 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-18T06:39:58.422413+00:00"
+    "researched_at": "2026-12-19T06:18:14.599004+00:00"
   },
   {
-    "title": "Mistral 5 Nano and Flash",
-    "url": "https://mistral.ai/news/mistral-5/",
-    "summary": " Article URL:  https://mistral.ai/news/mistral-5/  \n Comments URL:  https://news.ycombinator.com/item?id=50940325  \n Points: 1191 \n # Comments: 318 ",
+    "title": "Ask HN: How can one help improve open models?",
+    "url": "https://news.ycombinator.com/item?id=50960937",
+    "summary": " in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? \n \n Comments URL:  https://news.ycombinator.com/item?id=50960937  \n Points: 130 \n # Comments: 37 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-18T06:39:58.422492+00:00"
+    "researched_at": "2026-12-19T06:18:14.598998+00:00"
   },
   {
-    "title": "Goodbye Electron: Native desktop and web on Rune",
-    "url": "https://opencode.ai/changelog/v2.6.0",
-    "summary": " Article URL:  https://opencode.ai/changelog/v2.6.0  \n Comments URL:  https://news.ycombinator.com/item?id=50936753  \n Points: 889 \n # Comments: 517 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-18T06:39:58.422508+00:00"
-  },
-  {
-    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-    "url": "https://news.ycombinator.com/item?id=50936177",
-    "summary": " Hey, Long time lurker here. I simply don't know where to ask for advice.\nMy company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool. I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can't cancel some very expensive subscription and can't receive any bills per mail. This account was subscribed to Gemini (google one or whatever they call it). Words can't describe in how difficult of a spot I'm now in. There are multiple accounts I can't reach, with subscriptions that keep charging me, etc. Does anyone have any advice? I'm honestly baffled that this is even possible and that this is still happening even after the recent high profile case on X Is google taking any mea",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-18T06:39:58.422522+00:00"
-  },
-  {
-    "title": "1Password autofill leaked name, email and partial card numbers",
-    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-    "summary": " Article URL:  https://www.terra.security/blog/1leak-1password-autofill-leak  \n Comments URL:  https://news.ycombinator.com/item?id=50939439  \n Points: 414 \n # Comments: 205 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-18T06:39:58.422496+00:00"
-  },
-  {
-    "title": "Π1: Expanding the Horizon of Physical Autonomy",
-    "url": "https://www.pi.website/blog/pi1",
-    "summary": " Article URL:  https://www.pi.website/blog/pi1  \n Comments URL:  https://news.ycombinator.com/item?id=50945268  \n Points: 87 \n # Comments: 24 ",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "summary": " Article URL:  https://modulovalue.com/blog/bugs-in-a-verified-parser/  \n Comments URL:  https://news.ycombinator.com/item?id=50958822  \n Points: 398 \n # Comments: 92 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T06:39:58.422463+00:00"
+    "researched_at": "2026-12-19T06:18:14.599014+00:00"
   },
   {
-    "title": "The Hacker News community in your city",
-    "url": "https://meet.hn",
-    "summary": " Previously:  Show HN: Meet.hn – Meet the Hacker News community in your city  -  https://news.ycombinator.com/item?id=41539125  - Sept 2024 (372 comments) \n \n Comments URL:  https://news.ycombinator.com/item?id=50947153  \n Points: 103 \n # Comments: 27 ",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "summary": " Article URL:  https://github.com/V3sr/chonk.cpp  \n Comments URL:  https://news.ycombinator.com/item?id=50956530  \n Points: 262 \n # Comments: 85 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T06:39:58.422430+00:00"
+    "researched_at": "2026-12-19T06:18:14.599060+00:00"
   },
   {
-    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-    "url": "https://github.com/FedNazar/KittenRed",
-    "summary": " Article URL:  https://github.com/FedNazar/KittenRed  \n Comments URL:  https://news.ycombinator.com/item?id=50944081  \n Points: 66 \n # Comments: 17 ",
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "summary": " Article URL:  https://knoxcall.com/blog/article/redis-github-breach-package-signing-key  \n Comments URL:  https://news.ycombinator.com/item?id=50957204  \n Points: 231 \n # Comments: 91 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T06:39:58.422470+00:00"
+    "researched_at": "2026-12-19T06:18:14.599047+00:00"
   },
   {
-    "title": "Mojo v1.3.0",
-    "url": "https://mojolang.org/releases/v1.3.0/",
-    "summary": " Article URL:  https://mojolang.org/releases/v1.3.0/  \n Comments URL:  https://news.ycombinator.com/item?id=50940786  \n Points: 128 \n # Comments: 44 ",
+    "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+    "url": "https://arxiv.org/abs/2612.28930",
+    "summary": " Article URL:  https://arxiv.org/abs/2612.28930  \n Comments URL:  https://news.ycombinator.com/item?id=50958326  \n Points: 71 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T06:39:58.422488+00:00"
+    "researched_at": "2026-12-19T06:18:14.599028+00:00"
   },
   {
-    "title": "Mathocalypse Tracker",
-    "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-    "summary": " Article URL:  https://defensesindepth.bio/mathocalypse-tracker/  \n Comments URL:  https://news.ycombinator.com/item?id=50945279  \n Points: 120 \n # Comments: 87 ",
+    "title": "New versions of CockroachDB are going to be closed source",
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "summary": " Article URL:  https://www.cockroachlabs.com/blog/source-code-protection/  \n Comments URL:  https://news.ycombinator.com/item?id=50957123  \n Points: 296 \n # Comments: 190 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T06:39:58.422449+00:00"
+    "researched_at": "2026-12-19T06:18:14.599052+00:00"
   },
   {
-    "title": "Magnolia, a free post-quantum CA operated in Europe",
-    "url": "https://blog.magnolia-ca.eu/hello/",
-    "summary": " Article URL:  https://blog.magnolia-ca.eu/hello/  \n Comments URL:  https://news.ycombinator.com/item?id=50942178  \n Points: 242 \n # Comments: 35 ",
+    "title": "Muse Glimmer 1.5",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "summary": "  https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B  \n \n Comments URL:  https://news.ycombinator.com/item?id=50957517  \n Points: 444 \n # Comments: 138 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T06:39:58.422484+00:00"
+    "researched_at": "2026-12-19T06:18:14.599042+00:00"
   },
   {
-    "title": "Keycloak authentication bypass/account takeover vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-    "summary": "  https://cert.europa.eu/publications/security-advisories/2026...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50942394  \n Points: 333 \n # Comments: 100 ",
+    "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+    "url": "https://arxiv.org/abs/2612.14168",
+    "summary": " Article URL:  https://arxiv.org/abs/2612.14168  \n Comments URL:  https://news.ycombinator.com/item?id=50958793  \n Points: 26 \n # Comments: 3 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T06:39:58.422480+00:00"
+    "researched_at": "2026-12-19T06:18:14.599022+00:00"
   },
   {
-    "title": "Go 1.28 Release Candidate is released",
-    "url": "https://go.dev/doc/go1.28",
-    "summary": " Article URL:  https://go.dev/doc/go1.28  \n Comments URL:  https://news.ycombinator.com/item?id=50938897  \n Points: 193 \n # Comments: 76 ",
+    "title": "Immich v4.0",
+    "url": "https://immich.app/blog/v4.0.0-release",
+    "summary": " Article URL:  https://immich.app/blog/v4.0.0-release  \n Comments URL:  https://news.ycombinator.com/item?id=50957839  \n Points: 239 \n # Comments: 92 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T06:39:58.422500+00:00"
+    "researched_at": "2026-12-19T06:18:14.599033+00:00"
   },
   {
-    "title": "GCC, Clang and Rust string sorting is quadratically slow",
-    "url": "https://github.com/tczajka/slow-sort",
-    "summary": " Article URL:  https://github.com/tczajka/slow-sort  \n Comments URL:  https://news.ycombinator.com/item?id=50946046  \n Points: 30 \n # Comments: 9 ",
+    "title": "Gitlab.com now supports post-quantum SSH keys",
+    "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "summary": " Article URL:  https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/  \n Comments URL:  https://news.ycombinator.com/item?id=50961089  \n Points: 7 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T06:39:58.422442+00:00"
+    "researched_at": "2026-12-19T06:18:14.598987+00:00"
   },
   {
-    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-    "url": "https://arxiv.org/abs/2612.26424",
-    "summary": " Article URL:  https://arxiv.org/abs/2612.26424  \n Comments URL:  https://news.ycombinator.com/item?id=50946331  \n Points: 46 \n # Comments: 13 ",
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "url": "https://portwatch-vi.xyz/",
+    "summary": " Article URL:  https://portwatch-vi.xyz/  \n Comments URL:  https://news.ycombinator.com/item?id=50957790  \n Points: 323 \n # Comments: 306 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T06:39:58.422438+00:00"
+    "researched_at": "2026-12-19T06:18:14.599037+00:00"
   },
   {
-    "title": "Claude Conjectures",
-    "url": "https://www.anthropic.com/conjectures",
-    "summary": " Article URL:  https://www.anthropic.com/conjectures  \n Comments URL:  https://news.ycombinator.com/item?id=50938868  \n Points: 556 \n # Comments: 326 ",
+    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "summary": " Article URL:  https://weirdware.io/aurora/cyberpunk-performance.html  \n Comments URL:  https://news.ycombinator.com/item?id=50960211  \n Points: 140 \n # Comments: 82 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T06:39:58.422504+00:00"
+    "researched_at": "2026-12-19T06:18:14.599009+00:00"
   },
   {
-    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-    "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-    "summary": " Article URL:  https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp  \n Comments URL:  https://news.ycombinator.com/item?id=50936130  \n Points: 235 \n # Comments: 100 ",
+    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "summary": " Article URL:  https://therecord.media/british-tax-agency-hacked-and-never-told-victims  \n Comments URL:  https://news.ycombinator.com/item?id=50955223  \n Points: 426 \n # Comments: 79 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T06:39:58.422528+00:00"
+    "researched_at": "2026-12-19T06:18:14.599066+00:00"
   },
   {
-    "title": "Bill C-22's passage is a generational mistake",
-    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-    "summary": " See also  https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s...  Related ongoing threads:  Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving  -  https://news.ycombinator.com/item?id=50927980   Windscribe Is Leaving Canada  -  https://news.ycombinator.com/item?id=50926931  \n \n Comments URL:  https://news.ycombinator.com/item?id=50936183  \n Points: 1416 \n # Comments: 393 ",
+    "title": "Bongo Cat",
+    "url": "https://bongo.cat/",
+    "summary": " Article URL:  https://bongo.cat/  \n Comments URL:  https://news.ycombinator.com/item?id=50956647  \n Points: 229 \n # Comments: 36 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-18T06:39:58.422513+00:00"
+    "researched_at": "2026-12-19T06:18:14.599056+00:00"
+  },
+  {
+    "title": "Anthropic's Rattle Language",
+    "url": "https://github.com/anthropics/rattle",
+    "summary": " Article URL:  https://github.com/anthropics/rattle  \n Comments URL:  https://news.ycombinator.com/item?id=50953345  \n Points: 622 \n # Comments: 371 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-19T06:18:14.599105+00:00"
+  },
+  {
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "url": "https://project-elyx.github.io/ATor/",
+    "summary": " Article URL:  https://project-elyx.github.io/ATor/  \n Comments URL:  https://news.ycombinator.com/item?id=50955002  \n Points: 1014 \n # Comments: 295 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-19T06:18:14.599071+00:00"
+  },
+  {
+    "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+    "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+    "summary": " Article URL:  https://rohan.padhye.org/posts/peer-review-is-broken.html  \n Comments URL:  https://news.ycombinator.com/item?id=50953837  \n Points: 127 \n # Comments: 94 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-19T06:18:14.599096+00:00"
   }
 ]
