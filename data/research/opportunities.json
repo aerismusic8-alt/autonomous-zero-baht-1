@@ -1,192 +1,197 @@
 [
   {
-    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "summary": "  https://github.com/openai/math/tree/82134501e62799757b9ca899...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50972208  \n Points: 185 \n # Comments: 148 ",
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "summary": " Article URL:  https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/  \n Comments URL:  https://news.ycombinator.com/item?id=50984133  \n Points: 163 \n # Comments: 92 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 2,
+    "matched_keywords": [
+      "ai",
+      "business"
+    ],
+    "researched_at": "2026-12-21T07:18:49.286678+00:00"
+  },
+  {
+    "title": "Unexpected goal drift during use of an internal model",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "summary": " Article URL:  https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/  \n Comments URL:  https://news.ycombinator.com/item?id=50982847  \n Points: 203 \n # Comments: 176 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-20T06:26:26.001907+00:00"
+    "researched_at": "2026-12-21T07:18:49.286725+00:00"
   },
   {
-    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-    "url": "https://news.ycombinator.com/item?id=50968353",
-    "summary": " I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surpr",
+    "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+    "url": "https://news.ycombinator.com/item?id=50983558",
+    "summary": " Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.com/lMyhlc7.gif To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2: click click ... click click click click ... click click Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out \"AVI\" (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter. The video stops, then the credits scroll up over a black background with rainbow-coloured text. Tested on Windows NT 4.0 Build 1381, service pack 6. mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a4",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-20T06:26:26.001966+00:00"
+    "researched_at": "2026-12-21T07:18:49.286704+00:00"
   },
   {
-    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-    "url": "https://news.ycombinator.com/item?id=50968901",
-    "summary": " I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a request for a service, you no longer can contact them directly and need a premium subscription to do so. All this makes sense from their POV to prevent people from bypassing a premium subscription. However, I took the bait after I had received a number of requests in the last 1 week alone, some connections looked genuinely useful and lived in my area. The second I paid for the subscription, my re",
+    "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "summary": " Article URL:  https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned  \n Comments URL:  https://news.ycombinator.com/item?id=50984235  \n Points: 221 \n # Comments: 99 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-20T06:26:26.001948+00:00"
+    "researched_at": "2026-12-21T07:18:49.286674+00:00"
   },
   {
-    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-    "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-    "summary": " Article URL:  https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/  \n Comments URL:  https://news.ycombinator.com/item?id=50969998  \n Points: 68 \n # Comments: 25 ",
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "summary": " Article URL:  https://twitter.com/hanoverr56/status/2134663585133412667  \n Comments URL:  https://news.ycombinator.com/item?id=50983734  \n Points: 446 \n # Comments: 200 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "developer"
+    ],
+    "researched_at": "2026-12-21T07:18:49.286687+00:00"
+  },
+  {
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "summary": " Article URL:  https://danclark.org/blog/anthropic-verified-ai-guardrails  \n Comments URL:  https://news.ycombinator.com/item?id=50983657  \n Points: 527 \n # Comments: 182 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-20T06:26:26.001929+00:00"
+    "researched_at": "2026-12-21T07:18:49.286691+00:00"
   },
   {
-    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-    "summary": " Article URL:  https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html  \n Comments URL:  https://news.ycombinator.com/item?id=50969462  \n Points: 92 \n # Comments: 7 ",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "summary": " Article URL:  https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html  \n Comments URL:  https://news.ycombinator.com/item?id=50984048  \n Points: 407 \n # Comments: 77 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-20T06:26:26.001937+00:00"
+    "researched_at": "2026-12-21T07:18:49.286683+00:00"
   },
   {
-    "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-    "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-    "summary": " Article URL:  https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter  \n Comments URL:  https://news.ycombinator.com/item?id=50961166  \n Points: 267 \n # Comments: 134 ",
+    "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+    "url": "https://words.filippo.io/yubikey-agent-pqc/",
+    "summary": " Article URL:  https://words.filippo.io/yubikey-agent-pqc/  \n Comments URL:  https://news.ycombinator.com/item?id=50984249  \n Points: 29 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.002015+00:00"
+    "researched_at": "2026-12-21T07:18:49.286666+00:00"
   },
   {
-    "title": "What code looks like when you're blind",
-    "url": "https://quin.fyi/posts/what-code-looks-like.html",
-    "summary": " Article URL:  https://quin.fyi/posts/what-code-looks-like.html  \n Comments URL:  https://news.ycombinator.com/item?id=50965110  \n Points: 301 \n # Comments: 38 ",
+    "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+    "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+    "summary": " Article URL:  https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661  \n Comments URL:  https://news.ycombinator.com/item?id=50984976  \n Points: 75 \n # Comments: 56 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.002005+00:00"
+    "researched_at": "2026-12-21T07:18:49.286652+00:00"
   },
   {
-    "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-    "url": "https://github.com/gianklug/esp-dect",
-    "summary": " Article URL:  https://github.com/gianklug/esp-dect  \n Comments URL:  https://news.ycombinator.com/item?id=50972864  \n Points: 41 \n # Comments: 4 ",
+    "title": "Mixture-of-Loops Transformer",
+    "url": "https://arxiv.org/abs/2611.34923",
+    "summary": " Article URL:  https://arxiv.org/abs/2611.34923  \n Comments URL:  https://news.ycombinator.com/item?id=50982646  \n Points: 89 \n # Comments: 4 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.001894+00:00"
+    "researched_at": "2026-12-21T07:18:49.286728+00:00"
   },
   {
-    "title": "SSHush – a policy-aware SSH agent",
-    "url": "https://sshu.sh/",
-    "summary": " Article URL:  https://sshu.sh/  \n Comments URL:  https://news.ycombinator.com/item?id=50970919  \n Points: 58 \n # Comments: 18 ",
+    "title": "MIT IAP 2027",
+    "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+    "summary": " Article URL:  https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/  \n Comments URL:  https://news.ycombinator.com/item?id=50984568  \n Points: 36 \n # Comments: 4 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.001924+00:00"
+    "researched_at": "2026-12-21T07:18:49.286662+00:00"
   },
   {
-    "title": "Precision Clock XL",
-    "url": "https://mitxela.com/projects/precision_clock_xl",
-    "summary": " Article URL:  https://mitxela.com/projects/precision_clock_xl  \n Comments URL:  https://news.ycombinator.com/item?id=50967415  \n Points: 78 \n # Comments: 7 ",
+    "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+    "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+    "summary": " Article URL:  https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens  \n Comments URL:  https://news.ycombinator.com/item?id=50983461  \n Points: 137 \n # Comments: 54 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.001988+00:00"
+    "researched_at": "2026-12-21T07:18:49.286709+00:00"
   },
   {
-    "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
-    "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
-    "summary": " Article URL:  https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133  \n Comments URL:  https://news.ycombinator.com/item?id=50958100  \n Points: 30 \n # Comments: 16 ",
+    "title": "It's already too late",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+    "summary": " Article URL:  https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html  \n Comments URL:  https://news.ycombinator.com/item?id=50978627  \n Points: 718 \n # Comments: 697 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.002025+00:00"
+    "researched_at": "2026-12-21T07:18:49.286745+00:00"
   },
   {
-    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-    "url": "https://github.com/the-shop/mitnc",
-    "summary": " Article URL:  https://github.com/the-shop/mitnc  \n Comments URL:  https://news.ycombinator.com/item?id=50966598  \n Points: 1804 \n # Comments: 427 ",
+    "title": "Iskierka – programming language for synthetic data generation",
+    "url": "https://github.com/wojfil/iskierka",
+    "summary": " Article URL:  https://github.com/wojfil/iskierka  \n Comments URL:  https://news.ycombinator.com/item?id=50981562  \n Points: 74 \n # Comments: 5 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.001994+00:00"
+    "researched_at": "2026-12-21T07:18:49.286734+00:00"
   },
   {
-    "title": "Don't pay Claude API rates",
-    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "summary": " Article URL:  https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html  \n Comments URL:  https://news.ycombinator.com/item?id=50971112  \n Points: 631 \n # Comments: 289 ",
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "summary": " Article URL:  https://paul.koeck.dev/writeups/gemini-chat-titles  \n Comments URL:  https://news.ycombinator.com/item?id=50980867  \n Points: 644 \n # Comments: 174 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.001916+00:00"
+    "researched_at": "2026-12-21T07:18:49.286738+00:00"
   },
   {
-    "title": "Digital Watercolors Postcards",
-    "url": "https://postcards.olup.me/windward-point",
-    "summary": " Article URL:  https://postcards.olup.me/windward-point  \n Comments URL:  https://news.ycombinator.com/item?id=50958165  \n Points: 98 \n # Comments: 10 ",
+    "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+    "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+    "summary": " Article URL:  https://www.petervijeh.com/projects/hacks-and-outages  \n Comments URL:  https://news.ycombinator.com/item?id=50982994  \n Points: 172 \n # Comments: 94 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.002019+00:00"
+    "researched_at": "2026-12-21T07:18:49.286720+00:00"
   },
   {
-    "title": "Claudnt: A chatbot that refuses every request",
-    "url": "https://www.daniellitt.com/research-preview/",
-    "summary": " Article URL:  https://www.daniellitt.com/research-preview/  \n Comments URL:  https://news.ycombinator.com/item?id=50972693  \n Points: 223 \n # Comments: 42 ",
+    "title": "Goodbye, Anthropic",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "summary": " Article URL:  https://verne.sh/goodbye-anthropic/  \n Comments URL:  https://news.ycombinator.com/item?id=50983207  \n Points: 1125 \n # Comments: 537 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.001899+00:00"
+    "researched_at": "2026-12-21T07:18:49.286712+00:00"
   },
   {
-    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-    "summary": " Article URL:  https://compute.cheap/models/deepseek-v4-1-flash  \n Comments URL:  https://news.ycombinator.com/item?id=50972876  \n Points: 189 \n # Comments: 76 ",
+    "title": "Anthropic designed Rattle to prevent ML research",
+    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "summary": " Article URL:  https://twitter.com/macintogdev/status/2134722652149358923  \n Comments URL:  https://news.ycombinator.com/item?id=50984921  \n Points: 200 \n # Comments: 66 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.001888+00:00"
+    "researched_at": "2026-12-21T07:18:49.286657+00:00"
   },
   {
-    "title": "Brilliant computer chip Diné weaving",
-    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-    "summary": " Article URL:  http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html  \n Comments URL:  https://news.ycombinator.com/item?id=50967977  \n Points: 159 \n # Comments: 19 ",
+    "title": "A 17 year old macOS bug",
+    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "summary": " Article URL:  https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug  \n Comments URL:  https://news.ycombinator.com/item?id=50979750  \n Points: 197 \n # Comments: 23 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.001981+00:00"
+    "researched_at": "2026-12-21T07:18:49.286741+00:00"
   },
   {
-    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "url": "https://twitter.com/mark_k/status/2134189805395120497",
-    "summary": " See also  https://twitter.com/ylecun/status/2134295429923676256  \n \n Comments URL:  https://news.ycombinator.com/item?id=50965083  \n Points: 2251 \n # Comments: 764 ",
+    "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+    "url": "https://mitncpulse.dev/",
+    "summary": " Article URL:  https://mitncpulse.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=50986383  \n Points: 56 \n # Comments: 17 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.002010+00:00"
-  },
-  {
-    "title": "AMD's Venice SoC: Navigating the Data Canals",
-    "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-    "summary": " Article URL:  https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data  \n Comments URL:  https://news.ycombinator.com/item?id=50973175  \n Points: 32 \n # Comments: 0 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.001867+00:00"
-  },
-  {
-    "title": "1Password to stop using Linux devices after fake job interview led to breach",
-    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-    "summary": " Article URL:  https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662  \n Comments URL:  https://news.ycombinator.com/item?id=50965782  \n Points: 330 \n # Comments: 299 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-20T06:26:26.002000+00:00"
+    "researched_at": "2026-12-21T07:18:49.286643+00:00"
   }
 ]
