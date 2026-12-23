@@ -1,196 +1,194 @@
 [
   {
-    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-    "url": "https://twitter.com/littmath/status/2135122318204526837",
-    "summary": " Article URL:  https://twitter.com/littmath/status/2135122318204526837  \n Comments URL:  https://news.ycombinator.com/item?id=50999499  \n Points: 438 \n # Comments: 85 ",
+    "title": "The bitter lesson is still upon us",
+    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "summary": " Article URL:  https://plicara.ai/essays/bitter-lesson-still-upon-us/  \n Comments URL:  https://news.ycombinator.com/item?id=51017768  \n Points: 91 \n # Comments: 33 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-22T07:35:37.888275+00:00"
+    "researched_at": "2026-12-23T07:18:12.029510+00:00"
   },
   {
-    "title": "Kimi K3.2 Flash",
-    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-    "summary": " Article URL:  https://www.kimi.ai/blog/kimi-k3-2-flash  \n Comments URL:  https://news.ycombinator.com/item?id=51000756  \n Points: 480 \n # Comments: 97 ",
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "summary": " Article URL:  https://openrouter.ai/blog/announcements/verified-zdr/  \n Comments URL:  https://news.ycombinator.com/item?id=51012951  \n Points: 443 \n # Comments: 199 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-22T07:35:37.888259+00:00"
+    "researched_at": "2026-12-23T07:18:12.029555+00:00"
   },
   {
-    "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-    "url": "https://iacr.org/policy/ai_statement.html",
-    "summary": " Article URL:  https://iacr.org/policy/ai_statement.html  \n Comments URL:  https://news.ycombinator.com/item?id=50998800  \n Points: 78 \n # Comments: 16 ",
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "url": "https://mistral.ai/pricing/",
+    "summary": " Article URL:  https://mistral.ai/pricing/  \n Comments URL:  https://news.ycombinator.com/item?id=51014479  \n Points: 259 \n # Comments: 59 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-22T07:35:37.888288+00:00"
+    "researched_at": "2026-12-23T07:18:12.029546+00:00"
   },
   {
-    "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
-    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "summary": " Article URL:  https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27  \n Comments URL:  https://news.ycombinator.com/item?id=51002442  \n Points: 227 \n # Comments: 64 ",
+    "title": "JP Morgan AI Tracker report [pdf]",
+    "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+    "summary": " Article URL:  https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=51018567  \n Points: 16 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-22T07:35:37.888223+00:00"
+    "researched_at": "2026-12-23T07:18:12.029485+00:00"
   },
   {
-    "title": "Ask HN: Where did you move to from Claude Code",
-    "url": "https://news.ycombinator.com/item?id=51002896",
-    "summary": " For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks! \n \n Comments URL:  https://news.ycombinator.com/item?id=51002896  \n Points: 9 \n # Comments: 1 ",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "summary": " On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.  https://web.archive.org/web/20261208220914/https://www.cloud...  By December 15 (the next archive.org snapshot), that sentence had been removed.  https://web.archive.org/web/20261215162727/https://www.cloud...  Does anyone know what LLMs they're now training on customers' data? \n \n Comments URL:  https://news.ycombinator.com/item?id=51016411  \n Points: 395 \n # Comments: 42 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-22T07:35:37.888210+00:00"
+    "researched_at": "2026-12-23T07:18:12.029532+00:00"
   },
   {
-    "title": "Apple Container (2025)",
-    "url": "https://github.com/apple/container",
-    "summary": " Article URL:  https://github.com/apple/container  \n Comments URL:  https://news.ycombinator.com/item?id=50999318  \n Points: 199 \n # Comments: 36 ",
+    "title": "Can decoding dog DNA explain how genes influence personality?",
+    "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+    "summary": " Article URL:  https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality  \n Comments URL:  https://news.ycombinator.com/item?id=51018215  \n Points: 21 \n # Comments: 13 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-22T07:35:37.888279+00:00"
+    "researched_at": "2026-12-23T07:18:12.029507+00:00"
   },
   {
-    "title": "\"I can't give you that tokenizer\"",
-    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-    "summary": " Article URL:  https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1  \n Comments URL:  https://news.ycombinator.com/item?id=50999227  \n Points: 1752 \n # Comments: 519 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-22T07:35:37.888284+00:00"
-  },
-  {
-    "title": "macOS Golden Gate 27.3.1 Released",
-    "url": "https://support.apple.com/en-us/150285",
-    "summary": " Article URL:  https://support.apple.com/en-us/150285  \n Comments URL:  https://news.ycombinator.com/item?id=50997263  \n Points: 160 \n # Comments: 88 ",
+    "title": "WLBR is born: help us fund GIMP",
+    "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+    "summary": " Article URL:  https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/  \n Comments URL:  https://news.ycombinator.com/item?id=51018319  \n Points: 68 \n # Comments: 34 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T07:35:37.888293+00:00"
+    "researched_at": "2026-12-23T07:18:12.029502+00:00"
   },
   {
-    "title": "Upload your agent logs to accelerate open-source LLM research",
-    "url": "https://commontraces.org/",
-    "summary": " See also  https://www.jonat.li/writing/share-your-traces  \n \n Comments URL:  https://news.ycombinator.com/item?id=50996047  \n Points: 660 \n # Comments: 240 ",
+    "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+    "url": "https://tellviolet.com/",
+    "summary": " Article URL:  https://tellviolet.com/  \n Comments URL:  https://news.ycombinator.com/item?id=51015197  \n Points: 124 \n # Comments: 50 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T07:35:37.888305+00:00"
+    "researched_at": "2026-12-23T07:18:12.029543+00:00"
   },
   {
-    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-    "url": "https://github.com/day50-dev/unrefuse",
-    "summary": " Article URL:  https://github.com/day50-dev/unrefuse  \n Comments URL:  https://news.ycombinator.com/item?id=51001491  \n Points: 49 \n # Comments: 6 ",
+    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+    "summary": " Article URL:  https://github.com/utmapp/UTM/releases/tag/v5.0.8  \n Comments URL:  https://news.ycombinator.com/item?id=51018472  \n Points: 110 \n # Comments: 4 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T07:35:37.888237+00:00"
+    "researched_at": "2026-12-23T07:18:12.029498+00:00"
   },
   {
-    "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-    "url": "https://mesmer.tools/free-tools/tts-generator",
-    "summary": " Article URL:  https://mesmer.tools/free-tools/tts-generator  \n Comments URL:  https://news.ycombinator.com/item?id=51000025  \n Points: 129 \n # Comments: 25 ",
+    "title": "Tiny Hat Linux – the new distro for old computers",
+    "url": "https://github.com/xyproto/tinyhat",
+    "summary": " Article URL:  https://github.com/xyproto/tinyhat  \n Comments URL:  https://news.ycombinator.com/item?id=51016887  \n Points: 70 \n # Comments: 22 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T07:35:37.888265+00:00"
+    "researched_at": "2026-12-23T07:18:12.029526+00:00"
   },
   {
-    "title": "Radiance Sweeping – Building Real-Time Global Illumination",
-    "url": "https://jason.today/radiance-sweeping-post",
-    "summary": " Article URL:  https://jason.today/radiance-sweeping-post  \n Comments URL:  https://news.ycombinator.com/item?id=51001954  \n Points: 23 \n # Comments: 2 ",
+    "title": "The Blood programming language",
+    "url": "https://github.com/anomalyco/blood",
+    "summary": " Article URL:  https://github.com/anomalyco/blood  \n Comments URL:  https://news.ycombinator.com/item?id=51013015  \n Points: 443 \n # Comments: 225 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T07:35:37.888232+00:00"
+    "researched_at": "2026-12-23T07:18:12.029552+00:00"
   },
   {
-    "title": "Opus 5.6 and Sonnet 5.6",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "summary": " System card:  https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...  \n \n Comments URL:  https://news.ycombinator.com/item?id=50995718  \n Points: 1143 \n # Comments: 1259 ",
+    "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "summary": " Article URL:  https://metr.org/blog/2026-12-22-anthropic-control-assessment/  \n Comments URL:  https://news.ycombinator.com/item?id=51019266  \n Points: 16 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T07:35:37.888310+00:00"
+    "researched_at": "2026-12-23T07:18:12.029456+00:00"
   },
   {
-    "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-    "summary": " Article URL:  https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/  \n Comments URL:  https://news.ycombinator.com/item?id=50995231  \n Points: 163 \n # Comments: 98 ",
+    "title": "I love you, William Morris",
+    "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+    "summary": " Article URL:  https://www.deadlanguagesociety.com/p/i-love-you-william-morris  \n Comments URL:  https://news.ycombinator.com/item?id=51016158  \n Points: 56 \n # Comments: 7 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T07:35:37.888315+00:00"
+    "researched_at": "2026-12-23T07:18:12.029539+00:00"
   },
   {
-    "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-    "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-    "summary": " Article URL:  https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford  \n Comments URL:  https://news.ycombinator.com/item?id=50994499  \n Points: 139 \n # Comments: 50 ",
+    "title": "Happy Birthday, London Underground",
+    "url": "https://plus.maths.org/happy-birthday-london-underground",
+    "summary": " Article URL:  https://plus.maths.org/happy-birthday-london-underground  \n Comments URL:  https://news.ycombinator.com/item?id=51019090  \n Points: 9 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T07:35:37.888329+00:00"
+    "researched_at": "2026-12-23T07:18:12.029472+00:00"
   },
   {
-    "title": "Git 2.98",
-    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-    "summary": "  https://lwn.net/Articles/1115628/  \n \n Comments URL:  https://news.ycombinator.com/item?id=50994523  \n Points: 198 \n # Comments: 61 ",
+    "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+    "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "summary": " Article URL:  https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/  \n Comments URL:  https://news.ycombinator.com/item?id=51018481  \n Points: 40 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T07:35:37.888320+00:00"
+    "researched_at": "2026-12-23T07:18:12.029493+00:00"
   },
   {
-    "title": "GNM – Google's new open-source 3D digital human head engine",
-    "url": "https://google.github.io/GNM/",
-    "summary": " Article URL:  https://google.github.io/GNM/  \n Comments URL:  https://news.ycombinator.com/item?id=50997015  \n Points: 129 \n # Comments: 19 ",
+    "title": "Clint Eastwood has died",
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "summary": " Article URL:  https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html  \n Comments URL:  https://news.ycombinator.com/item?id=51017091  \n Points: 539 \n # Comments: 134 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T07:35:37.888300+00:00"
+    "researched_at": "2026-12-23T07:18:12.029514+00:00"
   },
   {
-    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-    "summary": " Article URL:  https://mutable.cc/blog/deepseek-is-crushing-anthropic/  \n Comments URL:  https://news.ycombinator.com/item?id=51000839  \n Points: 484 \n # Comments: 187 ",
+    "title": "BOOX Picco",
+    "url": "https://shop.boox.com/products/picco",
+    "summary": " Article URL:  https://shop.boox.com/products/picco  \n Comments URL:  https://news.ycombinator.com/item?id=51014069  \n Points: 119 \n # Comments: 80 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T07:35:37.888253+00:00"
+    "researched_at": "2026-12-23T07:18:12.029549+00:00"
   },
   {
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "summary": " Article URL:  https://simonwillison.net/2026/Dec/21/claude-5-6/  \n Comments URL:  https://news.ycombinator.com/item?id=50999634  \n Points: 348 \n # Comments: 58 ",
+    "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+    "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+    "summary": " Article URL:  https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03  \n Comments URL:  https://news.ycombinator.com/item?id=51018766  \n Points: 62 \n # Comments: 11 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T07:35:37.888270+00:00"
+    "researched_at": "2026-12-23T07:18:12.029481+00:00"
   },
   {
-    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-    "url": "https://news.ycombinator.com/item?id=51000903",
-    "summary": " Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" \n \n Comments URL:  https://news.ycombinator.com/item?id=51000903  \n Points: 293 \n # Comments: 49 ",
+    "title": "A woman who mapped the moon",
+    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+    "summary": " Article URL:  https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/  \n Comments URL:  https://news.ycombinator.com/item?id=51016173  \n Points: 103 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-22T07:35:37.888243+00:00"
+    "researched_at": "2026-12-23T07:18:12.029536+00:00"
+  },
+  {
+    "title": "A simple trick to fix the data center debate",
+    "url": "https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/",
+    "summary": " Article URL:  https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/  \n Comments URL:  https://news.ycombinator.com/item?id=51019021  \n Points: 8 \n # Comments: 2 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-23T07:18:12.029477+00:00"
   }
 ]
