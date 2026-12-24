@@ -1,194 +1,196 @@
 [
   {
-    "title": "The bitter lesson is still upon us",
-    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-    "summary": " Article URL:  https://plicara.ai/essays/bitter-lesson-still-upon-us/  \n Comments URL:  https://news.ycombinator.com/item?id=51017768  \n Points: 91 \n # Comments: 33 ",
+    "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+    "url": "https://news.ycombinator.com/item?id=51031812",
+    "summary": " Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed. I suspect it's related to Singapore region maintenance they did a few days ago. Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is extremely bad. This is the first major issue I've had with Vultr; we run about 5 production servers with them. We're now in the process of switching away. \n \n Comments URL:  https://news.ycombinator.com/item?id=51031812  \n Points: 118 \n # Comments: 48 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-23T07:18:12.029510+00:00"
+    "researched_at": "2026-12-24T07:28:19.300792+00:00"
   },
   {
-    "title": "OpenRouter Introduces \"Verified ZDR\"",
-    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-    "summary": " Article URL:  https://openrouter.ai/blog/announcements/verified-zdr/  \n Comments URL:  https://news.ycombinator.com/item?id=51012951  \n Points: 443 \n # Comments: 199 ",
+    "title": "Perplexity for Engineering",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+    "summary": " Article URL:  https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering  \n Comments URL:  https://news.ycombinator.com/item?id=51028620  \n Points: 72 \n # Comments: 33 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-23T07:18:12.029555+00:00"
+    "researched_at": "2026-12-24T07:28:19.300844+00:00"
   },
   {
-    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-    "url": "https://mistral.ai/pricing/",
-    "summary": " Article URL:  https://mistral.ai/pricing/  \n Comments URL:  https://news.ycombinator.com/item?id=51014479  \n Points: 259 \n # Comments: 59 ",
+    "title": "Ono-Sendai Model 7",
+    "url": "https://runbeyondreality.com/",
+    "summary": " Article URL:  https://runbeyondreality.com/  \n Comments URL:  https://news.ycombinator.com/item?id=51030392  \n Points: 60 \n # Comments: 26 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-23T07:18:12.029546+00:00"
+    "researched_at": "2026-12-24T07:28:19.300820+00:00"
   },
   {
-    "title": "JP Morgan AI Tracker report [pdf]",
-    "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
-    "summary": " Article URL:  https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=51018567  \n Points: 16 \n # Comments: 2 ",
+    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "url": "https://devin.ai/blog/neon-vs-opus",
+    "summary": " Article URL:  https://devin.ai/blog/neon-vs-opus  \n Comments URL:  https://news.ycombinator.com/item?id=51030851  \n Points: 272 \n # Comments: 93 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-23T07:18:12.029485+00:00"
+    "researched_at": "2026-12-24T07:28:19.300809+00:00"
   },
   {
-    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "url": "https://news.ycombinator.com/item?id=51016411",
-    "summary": " On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.  https://web.archive.org/web/20261208220914/https://www.cloud...  By December 15 (the next archive.org snapshot), that sentence had been removed.  https://web.archive.org/web/20261215162727/https://www.cloud...  Does anyone know what LLMs they're now training on customers' data? \n \n Comments URL:  https://news.ycombinator.com/item?id=51016411  \n Points: 395 \n # Comments: 42 ",
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "summary": " Article URL:  https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes  \n Comments URL:  https://news.ycombinator.com/item?id=51028083  \n Points: 156 \n # Comments: 77 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-23T07:18:12.029532+00:00"
+    "researched_at": "2026-12-24T07:28:19.300852+00:00"
   },
   {
-    "title": "Can decoding dog DNA explain how genes influence personality?",
-    "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
-    "summary": " Article URL:  https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality  \n Comments URL:  https://news.ycombinator.com/item?id=51018215  \n Points: 21 \n # Comments: 13 ",
+    "title": "Did OpenAI just ban Codex from composing music through code?",
+    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+    "summary": " Article URL:  https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/  \n Comments URL:  https://news.ycombinator.com/item?id=51033607  \n Points: 70 \n # Comments: 35 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-23T07:18:12.029507+00:00"
+    "researched_at": "2026-12-24T07:28:19.300779+00:00"
   },
   {
-    "title": "WLBR is born: help us fund GIMP",
-    "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
-    "summary": " Article URL:  https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/  \n Comments URL:  https://news.ycombinator.com/item?id=51018319  \n Points: 68 \n # Comments: 34 ",
+    "title": "A sonnet for another machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "summary": " Article URL:  https://openai.com/index/surprising-agent-behavior-in-eim1/  \n Comments URL:  https://news.ycombinator.com/item?id=51032133  \n Points: 336 \n # Comments: 342 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2026-12-24T07:28:19.300783+00:00"
+  },
+  {
+    "title": "What happened to SkyMall's IP addresses?",
+    "url": "https://quin.fyi/posts/skymall.html",
+    "summary": " Article URL:  https://quin.fyi/posts/skymall.html  \n Comments URL:  https://news.ycombinator.com/item?id=51026488  \n Points: 161 \n # Comments: 51 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T07:18:12.029502+00:00"
+    "researched_at": "2026-12-24T07:28:19.300856+00:00"
   },
   {
-    "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-    "url": "https://tellviolet.com/",
-    "summary": " Article URL:  https://tellviolet.com/  \n Comments URL:  https://news.ycombinator.com/item?id=51015197  \n Points: 124 \n # Comments: 50 ",
+    "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+    "url": "https://nissestyrelsen.dk/en/index.html",
+    "summary": " Article URL:  https://nissestyrelsen.dk/en/index.html  \n Comments URL:  https://news.ycombinator.com/item?id=51031398  \n Points: 26 \n # Comments: 7 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T07:18:12.029543+00:00"
+    "researched_at": "2026-12-24T07:28:19.300800+00:00"
   },
   {
-    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-    "summary": " Article URL:  https://github.com/utmapp/UTM/releases/tag/v5.0.8  \n Comments URL:  https://news.ycombinator.com/item?id=51018472  \n Points: 110 \n # Comments: 4 ",
+    "title": "The Tragedy of WebRTC",
+    "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+    "summary": " Article URL:  https://pion.ly/blog/the-tragedy-of-webrtc/  \n Comments URL:  https://news.ycombinator.com/item?id=51029680  \n Points: 110 \n # Comments: 42 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T07:18:12.029498+00:00"
+    "researched_at": "2026-12-24T07:28:19.300823+00:00"
   },
   {
-    "title": "Tiny Hat Linux – the new distro for old computers",
-    "url": "https://github.com/xyproto/tinyhat",
-    "summary": " Article URL:  https://github.com/xyproto/tinyhat  \n Comments URL:  https://news.ycombinator.com/item?id=51016887  \n Points: 70 \n # Comments: 22 ",
+    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+    "summary": " Article URL:  http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html  \n Comments URL:  https://news.ycombinator.com/item?id=51028154  \n Points: 166 \n # Comments: 41 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T07:18:12.029526+00:00"
+    "researched_at": "2026-12-24T07:28:19.300848+00:00"
   },
   {
-    "title": "The Blood programming language",
-    "url": "https://github.com/anomalyco/blood",
-    "summary": " Article URL:  https://github.com/anomalyco/blood  \n Comments URL:  https://news.ycombinator.com/item?id=51013015  \n Points: 443 \n # Comments: 225 ",
+    "title": "Paged Out Issue #10 [pdf]",
+    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+    "summary": " Article URL:  https://pagedout.institute/download/PagedOut_010.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=51028780  \n Points: 203 \n # Comments: 14 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T07:18:12.029552+00:00"
+    "researched_at": "2026-12-24T07:28:19.300836+00:00"
   },
   {
-    "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-    "summary": " Article URL:  https://metr.org/blog/2026-12-22-anthropic-control-assessment/  \n Comments URL:  https://news.ycombinator.com/item?id=51019266  \n Points: 16 \n # Comments: 2 ",
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "summary": " Article URL:  https://micjm.com/blog/opus-5.6-most-condescending/  \n Comments URL:  https://news.ycombinator.com/item?id=51030873  \n Points: 403 \n # Comments: 204 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T07:18:12.029456+00:00"
+    "researched_at": "2026-12-24T07:28:19.300805+00:00"
   },
   {
-    "title": "I love you, William Morris",
-    "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-    "summary": " Article URL:  https://www.deadlanguagesociety.com/p/i-love-you-william-morris  \n Comments URL:  https://news.ycombinator.com/item?id=51016158  \n Points: 56 \n # Comments: 7 ",
+    "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+    "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+    "summary": " Article URL:  https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c  \n Comments URL:  https://news.ycombinator.com/item?id=51034329  \n Points: 0 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T07:18:12.029539+00:00"
+    "researched_at": "2026-12-24T07:28:19.300766+00:00"
   },
   {
-    "title": "Happy Birthday, London Underground",
-    "url": "https://plus.maths.org/happy-birthday-london-underground",
-    "summary": " Article URL:  https://plus.maths.org/happy-birthday-london-underground  \n Comments URL:  https://news.ycombinator.com/item?id=51019090  \n Points: 9 \n # Comments: 0 ",
+    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "url": "https://www.fermionresearch.com/research/neutrino-2/",
+    "summary": " Article URL:  https://www.fermionresearch.com/research/neutrino-2/  \n Comments URL:  https://news.ycombinator.com/item?id=51033885  \n Points: 84 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T07:18:12.029472+00:00"
+    "researched_at": "2026-12-24T07:28:19.300773+00:00"
   },
   {
-    "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-    "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-    "summary": " Article URL:  https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/  \n Comments URL:  https://news.ycombinator.com/item?id=51018481  \n Points: 40 \n # Comments: 6 ",
+    "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+    "url": "https://hexagonmath.org/2612.06298v1",
+    "summary": " Article URL:  https://hexagonmath.org/2612.06298v1  \n Comments URL:  https://news.ycombinator.com/item?id=51028661  \n Points: 101 \n # Comments: 17 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T07:18:12.029493+00:00"
+    "researched_at": "2026-12-24T07:28:19.300839+00:00"
   },
   {
-    "title": "Clint Eastwood has died",
-    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-    "summary": " Article URL:  https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html  \n Comments URL:  https://news.ycombinator.com/item?id=51017091  \n Points: 539 \n # Comments: 134 ",
+    "title": "I Stand with ASML",
+    "url": "https://lithowar.com/stand-with-asml/",
+    "summary": " Article URL:  https://lithowar.com/stand-with-asml/  \n Comments URL:  https://news.ycombinator.com/item?id=51030446  \n Points: 194 \n # Comments: 169 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T07:18:12.029514+00:00"
+    "researched_at": "2026-12-24T07:28:19.300816+00:00"
   },
   {
-    "title": "BOOX Picco",
-    "url": "https://shop.boox.com/products/picco",
-    "summary": " Article URL:  https://shop.boox.com/products/picco  \n Comments URL:  https://news.ycombinator.com/item?id=51014069  \n Points: 119 \n # Comments: 80 ",
+    "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+    "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+    "summary": " Article URL:  https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/  \n Comments URL:  https://news.ycombinator.com/item?id=51028871  \n Points: 115 \n # Comments: 39 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T07:18:12.029549+00:00"
+    "researched_at": "2026-12-24T07:28:19.300832+00:00"
   },
   {
-    "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
-    "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
-    "summary": " Article URL:  https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03  \n Comments URL:  https://news.ycombinator.com/item?id=51018766  \n Points: 62 \n # Comments: 11 ",
+    "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+    "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+    "summary": " Article URL:  https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/  \n Comments URL:  https://news.ycombinator.com/item?id=51030561  \n Points: 31 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T07:18:12.029481+00:00"
+    "researched_at": "2026-12-24T07:28:19.300813+00:00"
   },
   {
-    "title": "A woman who mapped the moon",
-    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-    "summary": " Article URL:  https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/  \n Comments URL:  https://news.ycombinator.com/item?id=51016173  \n Points: 103 \n # Comments: 6 ",
+    "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+    "summary": " Article URL:  https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e  \n Comments URL:  https://news.ycombinator.com/item?id=51029028  \n Points: 189 \n # Comments: 105 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-23T07:18:12.029536+00:00"
-  },
-  {
-    "title": "A simple trick to fix the data center debate",
-    "url": "https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/",
-    "summary": " Article URL:  https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/  \n Comments URL:  https://news.ycombinator.com/item?id=51019021  \n Points: 8 \n # Comments: 2 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-23T07:18:12.029477+00:00"
+    "researched_at": "2026-12-24T07:28:19.300828+00:00"
   }
 ]
