@@ -1,192 +1,191 @@
 [
   {
-    "title": "Zerotier Data Security Incident",
-    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-    "summary": " Article URL:  https://status.zerotier.com/posts/details/PEAUZTB  \n Comments URL:  https://news.ycombinator.com/item?id=51045551  \n Points: 81 \n # Comments: 39 ",
+    "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "summary": " Article URL:  https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/  \n Comments URL:  https://news.ycombinator.com/item?id=51051727  \n Points: 65 \n # Comments: 4 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 2,
+    "matched_keywords": [
+      "ai",
+      "developer"
+    ],
+    "researched_at": "2026-12-26T07:19:20.595940+00:00"
+  },
+  {
+    "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+    "url": "https://github.com/daedlock/hyperbox",
+    "summary": " Article URL:  https://github.com/daedlock/hyperbox  \n Comments URL:  https://news.ycombinator.com/item?id=51053511  \n Points: 153 \n # Comments: 86 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-25T07:42:23.528231+00:00"
+    "researched_at": "2026-12-26T07:19:20.595880+00:00"
   },
   {
-    "title": "Windows 3.1 source code from OS/2 leaked",
-    "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-    "summary": " Article URL:  https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code  \n Comments URL:  https://news.ycombinator.com/item?id=51046210  \n Points: 39 \n # Comments: 5 ",
+    "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+    "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "summary": "  https://www.space.com/space-exploration/international-space-...  \n \n Comments URL:  https://news.ycombinator.com/item?id=51052363  \n Points: 164 \n # Comments: 17 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-25T07:42:23.528205+00:00"
+    "researched_at": "2026-12-26T07:19:20.595911+00:00"
   },
   {
-    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "summary": " Article URL:  https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda  \n Comments URL:  https://news.ycombinator.com/item?id=51036170  \n Points: 1173 \n # Comments: 717 ",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "summary": " Article URL:  https://twitter.com/_sholtodouglas/status/2136543791209455758  \n Comments URL:  https://news.ycombinator.com/item?id=51053188  \n Points: 318 \n # Comments: 196 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-25T07:42:23.528284+00:00"
+    "researched_at": "2026-12-26T07:19:20.595887+00:00"
   },
   {
-    "title": "CollectWise (YC F24) Is Hiring",
-    "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-    "summary": " Article URL:  https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure  \n Comments URL:  https://news.ycombinator.com/item?id=51046929  \n Points: 0 \n # Comments: 0 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "software"
-    ],
-    "researched_at": "2026-12-25T07:42:23.528178+00:00"
-  },
-  {
-    "title": "A full 0-click AirDrop chain from a TLS bug",
-    "url": "https://calif.io/research/airdrop",
-    "summary": " Article URL:  https://calif.io/research/airdrop  \n Comments URL:  https://news.ycombinator.com/item?id=51043148  \n Points: 259 \n # Comments: 72 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-25T07:42:23.528241+00:00"
-  },
-  {
-    "title": "What's New in Ruby 4.1",
-    "url": "https://nithinbekal.com/posts/ruby-4-1/",
-    "summary": " Article URL:  https://nithinbekal.com/posts/ruby-4-1/  \n Comments URL:  https://news.ycombinator.com/item?id=51045612  \n Points: 109 \n # Comments: 37 ",
+    "title": "You Are Not Google",
+    "url": "https://thiesen.dev/posts/you-are-not-google/",
+    "summary": " Article URL:  https://thiesen.dev/posts/you-are-not-google/  \n Comments URL:  https://news.ycombinator.com/item?id=51057654  \n Points: 15 \n # Comments: 0 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528226+00:00"
+    "researched_at": "2026-12-26T07:19:20.595842+00:00"
   },
   {
-    "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-    "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-    "summary": " Article URL:  https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records  \n Comments URL:  https://news.ycombinator.com/item?id=51040075  \n Points: 244 \n # Comments: 114 ",
+    "title": "World's largest telescope dome perform its first half-turn",
+    "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+    "summary": " Article URL:  https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912  \n Comments URL:  https://news.ycombinator.com/item?id=51051998  \n Points: 116 \n # Comments: 41 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528263+00:00"
+    "researched_at": "2026-12-26T07:19:20.595925+00:00"
   },
   {
-    "title": "Tell HN: Merry Christmas",
-    "url": "https://news.ycombinator.com/item?id=51039205",
-    "summary": "      Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes'\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START/loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100  E5  eighth                  \n  w06: 011101  E5  quarter                 \n  w07: 011100  E5  eighth                  \n  w08: 100100  G5  eighth                  \n  w09: 010100  C5  eighth                  \n  w10: 011000  D5  eighth                  \n  w11: 011110  E5  half                    \n  w12: 100000  F5  eighth                  \n  w13: 100000  F5  eighth                  \n  w14: 100000  F5  eighth                  \n  w15: 100001  F5  quarter                 \n  w16: 100000  F5  eighth                  \n  w17: 0111",
+    "title": "Thin NbP wires outperform copper in computer chips",
+    "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+    "summary": " Article URL:  https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/  \n Comments URL:  https://news.ycombinator.com/item?id=51055742  \n Points: 56 \n # Comments: 34 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528274+00:00"
+    "researched_at": "2026-12-26T07:19:20.595858+00:00"
   },
   {
-    "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-    "url": "https://mackgrenfell.com/berlin-wall",
-    "summary": " Article URL:  https://mackgrenfell.com/berlin-wall  \n Comments URL:  https://news.ycombinator.com/item?id=51035998  \n Points: 252 \n # Comments: 91 ",
+    "title": "Leonard Bernstein – What is a Melody? [video]",
+    "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+    "summary": " Article URL:  https://www.youtube.com/watch?v=rytQgMhjh5I  \n Comments URL:  https://news.ycombinator.com/item?id=51051835  \n Points: 101 \n # Comments: 14 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528293+00:00"
+    "researched_at": "2026-12-26T07:19:20.595935+00:00"
   },
   {
-    "title": "Roc is sans-io",
-    "url": "https://arjunbajaj.com/roc-is-sans-io/",
-    "summary": " Article URL:  https://arjunbajaj.com/roc-is-sans-io/  \n Comments URL:  https://news.ycombinator.com/item?id=51042528  \n Points: 123 \n # Comments: 24 ",
+    "title": "Inference Cooperative",
+    "url": "https://docs.inference.coop/",
+    "summary": " Article URL:  https://docs.inference.coop/  \n Comments URL:  https://news.ycombinator.com/item?id=51050669  \n Points: 344 \n # Comments: 118 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528246+00:00"
+    "researched_at": "2026-12-26T07:19:20.595944+00:00"
   },
   {
-    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-    "summary": " Article URL:  https://twitter.com/wufang40615703/status/2136311263143874671  \n Comments URL:  https://news.ycombinator.com/item?id=51046440  \n Points: 250 \n # Comments: 66 ",
+    "title": "In-browser STM32 bare metal Arduino-like IDE",
+    "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+    "summary": " Article URL:  https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/  \n Comments URL:  https://news.ycombinator.com/item?id=51056331  \n Points: 31 \n # Comments: 2 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528199+00:00"
+    "researched_at": "2026-12-26T07:19:20.595854+00:00"
   },
   {
-    "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-    "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-    "summary": " Article URL:  https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm  \n Comments URL:  https://news.ycombinator.com/item?id=51044928  \n Points: 57 \n # Comments: 10 ",
+    "title": "I Built a Ruby Compiler",
+    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "summary": " Article URL:  https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/  \n Comments URL:  https://news.ycombinator.com/item?id=51053272  \n Points: 132 \n # Comments: 80 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528237+00:00"
+    "researched_at": "2026-12-26T07:19:20.595883+00:00"
   },
   {
-    "title": "I built a live commentator for my kids' table hockey game",
-    "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-    "summary": " Article URL:  https://simedw.com/2026/12/23/tinyrink-ice-hockey/  \n Comments URL:  https://news.ycombinator.com/item?id=51035762  \n Points: 144 \n # Comments: 23 ",
+    "title": "Hy4.1 Flash",
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "summary": " Article URL:  https://github.com/Tencent-Hunyuan/Hy4.1-flash  \n Comments URL:  https://news.ycombinator.com/item?id=51053113  \n Points: 150 \n # Comments: 39 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528298+00:00"
+    "researched_at": "2026-12-26T07:19:20.595907+00:00"
   },
   {
-    "title": "Evenlab, a new color space",
-    "url": "https://meetevenlab.vercel.app/",
-    "summary": " Article URL:  https://meetevenlab.vercel.app/  \n Comments URL:  https://news.ycombinator.com/item?id=51046539  \n Points: 4 \n # Comments: 1 ",
+    "title": "Freenet 1.0",
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "summary": " Article URL:  https://freenet.org/about/news/freenet-1-0/  \n Comments URL:  https://news.ycombinator.com/item?id=51052051  \n Points: 958 \n # Comments: 327 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528193+00:00"
+    "researched_at": "2026-12-26T07:19:20.595918+00:00"
   },
   {
-    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-    "summary": "  https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...  \n \n Comments URL:  https://news.ycombinator.com/item?id=51036098  \n Points: 780 \n # Comments: 1064 ",
+    "title": "FTLC is a _fast_ C and C++ compiler",
+    "url": "https://github.com/rysana-os/ftlc",
+    "summary": " Article URL:  https://github.com/rysana-os/ftlc  \n Comments URL:  https://news.ycombinator.com/item?id=51056627  \n Points: 31 \n # Comments: 17 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528289+00:00"
+    "researched_at": "2026-12-26T07:19:20.595850+00:00"
   },
   {
-    "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
-    "url": "https://github.com/Ionavel/WPSplinter-askey",
-    "summary": " Article URL:  https://github.com/Ionavel/WPSplinter-askey  \n Comments URL:  https://news.ycombinator.com/item?id=51045685  \n Points: 22 \n # Comments: 0 ",
+    "title": "Evil Attractor States in LLMs",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "summary": " Article URL:  https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms  \n Comments URL:  https://news.ycombinator.com/item?id=51054983  \n Points: 164 \n # Comments: 104 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528210+00:00"
+    "researched_at": "2026-12-26T07:19:20.595869+00:00"
   },
   {
-    "title": "Backdoor in upstream anacron since Dec 2025",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-    "summary": " Article URL:  https://www.openwall.com/lists/oss-security/2026/12/24/12  \n Comments URL:  https://news.ycombinator.com/item?id=51041924  \n Points: 482 \n # Comments: 137 ",
+    "title": "End of an Era",
+    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "summary": " Article URL:  https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era  \n Comments URL:  https://news.ycombinator.com/item?id=51054158  \n Points: 262 \n # Comments: 229 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528251+00:00"
+    "researched_at": "2026-12-26T07:19:20.595877+00:00"
   },
   {
-    "title": "Anacron was backdoored, what now",
-    "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-    "summary": " Article URL:  https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/  \n Comments URL:  https://news.ycombinator.com/item?id=51045657  \n Points: 19 \n # Comments: 7 ",
+    "title": "Dolphin Progress Release 2612",
+    "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+    "summary": " Article URL:  https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/  \n Comments URL:  https://news.ycombinator.com/item?id=51055724  \n Points: 97 \n # Comments: 20 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528220+00:00"
+    "researched_at": "2026-12-26T07:19:20.595862+00:00"
   },
   {
-    "title": "An Ode to Header Files (2025)",
-    "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-    "summary": " Article URL:  https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html  \n Comments URL:  https://news.ycombinator.com/item?id=51041097  \n Points: 121 \n # Comments: 90 ",
+    "title": "Challenging projects every programmer should try (2019)",
+    "url": "https://austinhenley.com/blog/challengingprojects.html",
+    "summary": " Article URL:  https://austinhenley.com/blog/challengingprojects.html  \n Comments URL:  https://news.ycombinator.com/item?id=51052301  \n Points: 170 \n # Comments: 86 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528256+00:00"
+    "researched_at": "2026-12-26T07:19:20.595915+00:00"
   },
   {
-    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-    "summary": " Article URL:  https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/  \n Comments URL:  https://news.ycombinator.com/item?id=51039008  \n Points: 481 \n # Comments: 217 ",
+    "title": "Ask HN: What fiction books have you been reading in 2026?",
+    "url": "https://news.ycombinator.com/item?id=51053147",
+    "summary": " Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories. I attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me. The last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would. \n \n Comments URL:  https://news.ycombinator.com/item?id=510",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-25T07:42:23.528279+00:00"
+    "researched_at": "2026-12-26T07:19:20.595903+00:00"
+  },
+  {
+    "title": "150 Years of the Telephone",
+    "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "summary": " Article URL:  https://spectrum.ieee.org/ieee-150-years-telephone  \n Comments URL:  https://news.ycombinator.com/item?id=51054657  \n Points: 86 \n # Comments: 25 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-26T07:19:20.595873+00:00"
   }
 ]
