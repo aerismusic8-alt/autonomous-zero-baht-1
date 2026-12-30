@@ -1,26 +1,26 @@
 [
   {
-    "path": "data/content/drafts/what-will-enter-the-public-domain-in-2027.json",
+    "path": "data/content/drafts/the-next-wave-of-software-innovation-will-come-from-removing-layers.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding.json",
+    "path": "data/content/drafts/show-hn-windows-3-1-ported-to-webassembly-no-emulator-or-vm.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/every-rogue-ai-incident-was-prompted-to-go-rogue.json",
+    "path": "data/content/drafts/marlin-4b-2-6-gb-model-beating-mistral-24b-and-gemma-12b-at-115t-s.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/ask-hn-did-anthropic-succeed-in-their-quest-to-become-the-most-hated-company.json",
+    "path": "data/content/drafts/japan-engineer-behind-qr-code-drew-inspiration-from-go-board-games-with-father.json",
     "passed": true,
     "errors": []
   },
   {
-    "path": "data/content/drafts/rm-rf-usr-2011.json",
+    "path": "data/content/drafts/ask-hn-best-short-but-information-dense-books.json",
     "passed": true,
     "errors": []
   }

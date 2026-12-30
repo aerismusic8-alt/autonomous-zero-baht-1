@@ -1,190 +1,192 @@
 [
   {
-    "title": "What will enter the public domain in 2027?",
-    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-    "summary": " Article URL:  https://publicdomainreview.org/features/entering-the-public-domain/2027/  \n Comments URL:  https://news.ycombinator.com/item?id=51092981  \n Points: 430 \n # Comments: 123 ",
+    "title": "The next wave of software innovation will come from removing layers",
+    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+    "summary": " Article URL:  https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers  \n Comments URL:  https://news.ycombinator.com/item?id=51105149  \n Points: 233 \n # Comments: 133 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "software"
+    ],
+    "researched_at": "2026-12-30T07:57:45.882458+00:00"
+  },
+  {
+    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+    "url": "https://john-leitch.github.io/win31.html",
+    "summary": " This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so don't use it in production, but it's good for a game of Solitaire. \n \n Comments URL:  https://news.ycombinator.com/item?id=51104864  \n Points: 157 \n # Comments: 77 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-29T08:23:09.481676+00:00"
+    "researched_at": "2026-12-30T07:57:45.882463+00:00"
   },
   {
-    "title": "Linux man-pages are no longer maintained due to lack of funding",
-    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-    "summary": " Article URL:  https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/  \n Comments URL:  https://news.ycombinator.com/item?id=51093501  \n Points: 764 \n # Comments: 361 ",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "url": "https://github.com/simeronAI/marlin",
+    "summary": " Article URL:  https://github.com/simeronAI/marlin  \n Comments URL:  https://news.ycombinator.com/item?id=51105330  \n Points: 507 \n # Comments: 132 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-29T08:23:09.481670+00:00"
+    "researched_at": "2026-12-30T07:57:45.882455+00:00"
   },
   {
-    "title": "Every \"rogue AI\" incident was prompted to go rogue",
-    "url": "https://emeraldbook.org/news/dec-2526-2/",
-    "summary": " Article URL:  https://emeraldbook.org/news/dec-2526-2/  \n Comments URL:  https://news.ycombinator.com/item?id=51098769  \n Points: 285 \n # Comments: 142 ",
+    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "summary": " Article URL:  https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c  \n Comments URL:  https://news.ycombinator.com/item?id=51106581  \n Points: 282 \n # Comments: 34 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-29T08:23:09.481630+00:00"
+    "researched_at": "2026-12-30T07:57:45.882446+00:00"
   },
   {
-    "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
-    "url": "https://news.ycombinator.com/item?id=51100230",
-    "summary": " Did Anthropic succeed in their quest to become the most hated company in the tech community? Microsoft, Oracle, Tesla, Google got their fair share of hate and protests. But judging by the online outrage and backlash against Anthropic not just on HN but all over the Internet, it seems we have a new champion of wrong doing. Anthropic justified its existence by fighting against the evil things OpenAI was doing, but they pushed evil to a new level. Also, they seem to not care if users, scientists, researchers and competition are disliking them. They think they are intangible and that corporations will be happy to hand them the cash no questions asked. They also seem to think they have the politicians on their side. They picture themselves as well invincible Goliaths not being bothered by protests of the small Davids of this world. \n \n Comments URL:  https://news.ycombinator.com/item?id=51100230  \n Points: 7 \n # Comments: 3 ",
+    "title": "Ask HN: Best short but information dense books?",
+    "url": "https://news.ycombinator.com/item?id=51109767",
+    "summary": " For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” \n \n Comments URL:  https://news.ycombinator.com/item?id=51109767  \n Points: 511 \n # Comments: 358 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-29T08:23:09.481613+00:00"
+    "researched_at": "2026-12-30T07:57:45.882423+00:00"
   },
   {
-    "title": "rm -rf /usr (2011)",
-    "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-    "summary": " Article URL:  https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123  \n Comments URL:  https://news.ycombinator.com/item?id=51099356  \n Points: 55 \n # Comments: 10 ",
+    "title": "Why is everyone making the same game?",
+    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+    "summary": " Article URL:  https://hkattelu.com/blog/why-is-everyone-making-the-same-game/  \n Comments URL:  https://news.ycombinator.com/item?id=51110905  \n Points: 496 \n # Comments: 347 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481617+00:00"
+    "researched_at": "2026-12-30T07:57:45.882406+00:00"
   },
   {
-    "title": "Time to DeClaude",
-    "url": "https://de-claude.net/",
-    "summary": " Article URL:  https://de-claude.net/  \n Comments URL:  https://news.ycombinator.com/item?id=51093837  \n Points: 1617 \n # Comments: 362 ",
+    "title": "We have forgotten that privacy is a means, not a goal [video]",
+    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+    "summary": " Article URL:  https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal  \n Comments URL:  https://news.ycombinator.com/item?id=51108394  \n Points: 198 \n # Comments: 100 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481667+00:00"
+    "researched_at": "2026-12-30T07:57:45.882436+00:00"
   },
   {
-    "title": "The recovery of the Morris Worm's original source code, after 38 years",
-    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-    "summary": " Article URL:  https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm  \n Comments URL:  https://news.ycombinator.com/item?id=51095312  \n Points: 198 \n # Comments: 39 ",
+    "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+    "url": "https://pentester.ca/blog/troomi",
+    "summary": " Article URL:  https://pentester.ca/blog/troomi  \n Comments URL:  https://news.ycombinator.com/item?id=51108351  \n Points: 172 \n # Comments: 62 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481661+00:00"
+    "researched_at": "2026-12-30T07:57:45.882440+00:00"
   },
   {
-    "title": "The Mind of a DeepSeek Engineer",
-    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-    "summary": " Article URL:  https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer  \n Comments URL:  https://news.ycombinator.com/item?id=51093131  \n Points: 529 \n # Comments: 263 ",
+    "title": "TexFont: A font that typesets LaTeX",
+    "url": "https://theblazehen.github.io/texfont/",
+    "summary": " Article URL:  https://theblazehen.github.io/texfont/  \n Comments URL:  https://news.ycombinator.com/item?id=51106701  \n Points: 102 \n # Comments: 13 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481673+00:00"
+    "researched_at": "2026-12-30T07:57:45.882443+00:00"
   },
   {
-    "title": "Removing a fraud prevention test from Claude",
-    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-    "summary": " Article URL:  https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude  \n Comments URL:  https://news.ycombinator.com/item?id=51097445  \n Points: 474 \n # Comments: 325 ",
+    "title": "String operations are evil",
+    "url": "https://boppreh.com/strings",
+    "summary": " Article URL:  https://boppreh.com/strings  \n Comments URL:  https://news.ycombinator.com/item?id=51110347  \n Points: 153 \n # Comments: 74 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481649+00:00"
+    "researched_at": "2026-12-30T07:57:45.882409+00:00"
   },
   {
-    "title": "Progress in the slow removal of high memory",
-    "url": "https://lwn.net/Articles/1111617/",
-    "summary": " Article URL:  https://lwn.net/Articles/1111617/  \n Comments URL:  https://news.ycombinator.com/item?id=51096046  \n Points: 62 \n # Comments: 9 ",
+    "title": "Small, quirky, needy: building language models from scratch [video]",
+    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "summary": " Article URL:  https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch  \n Comments URL:  https://news.ycombinator.com/item?id=51106023  \n Points: 263 \n # Comments: 33 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481658+00:00"
+    "researched_at": "2026-12-30T07:57:45.882452+00:00"
   },
   {
-    "title": "OpenRouter for Uncensored Models",
-    "url": "https://openuncensored.com",
-    "summary": " Article URL:  https://openuncensored.com  \n Comments URL:  https://news.ycombinator.com/item?id=51097527  \n Points: 187 \n # Comments: 85 ",
+    "title": "Happy 17th Birthday to Krebsonsecurity.com",
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "summary": " Article URL:  https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/  \n Comments URL:  https://news.ycombinator.com/item?id=51111927  \n Points: 245 \n # Comments: 24 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481646+00:00"
+    "researched_at": "2026-12-30T07:57:45.882400+00:00"
   },
   {
-    "title": "Mosquito biting preferences at a large music festival",
-    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-    "summary": " Article URL:  https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875  \n Comments URL:  https://news.ycombinator.com/item?id=51092939  \n Points: 179 \n # Comments: 101 ",
+    "title": "France's National Assembly website defaced",
+    "url": "https://www.assemblee-nationale.fr/",
+    "summary": " Article URL:  https://www.assemblee-nationale.fr/  \n Comments URL:  https://news.ycombinator.com/item?id=51114179  \n Points: 121 \n # Comments: 23 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481679+00:00"
+    "researched_at": "2026-12-30T07:57:45.882393+00:00"
   },
   {
-    "title": "Major breach of Ansible's official registry",
-    "url": "https://lava.security/blog/ansible-galaxy-compromise",
-    "summary": " Article URL:  https://lava.security/blog/ansible-galaxy-compromise  \n Comments URL:  https://news.ycombinator.com/item?id=51090466  \n Points: 544 \n # Comments: 141 ",
+    "title": "Europe's Electricity, Live",
+    "url": "https://380kv.eu/",
+    "summary": " Article URL:  https://380kv.eu/  \n Comments URL:  https://news.ycombinator.com/item?id=51106419  \n Points: 676 \n # Comments: 289 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481682+00:00"
+    "researched_at": "2026-12-30T07:57:45.882449+00:00"
   },
   {
-    "title": "Inference Cooperative",
-    "url": "https://inference.coop/",
-    "summary": " Article URL:  https://inference.coop/  \n Comments URL:  https://news.ycombinator.com/item?id=51096845  \n Points: 75 \n # Comments: 11 ",
+    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "summary": " Article URL:  https://www.openwall.com/lists/oss-security/2026/12/29/9  \n Comments URL:  https://news.ycombinator.com/item?id=51109304  \n Points: 224 \n # Comments: 37 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481655+00:00"
+    "researched_at": "2026-12-30T07:57:45.882426+00:00"
   },
   {
-    "title": "Humane",
-    "url": "https://www.yanirnulman.com/humane",
-    "summary": " Article URL:  https://www.yanirnulman.com/humane  \n Comments URL:  https://news.ycombinator.com/item?id=51097400  \n Points: 185 \n # Comments: 73 ",
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "summary": " Article URL:  https://twitter.com/GeorgeLubaretsi/status/2138044288638337072  \n Comments URL:  https://news.ycombinator.com/item?id=51114459  \n Points: 246 \n # Comments: 106 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481652+00:00"
+    "researched_at": "2026-12-30T07:57:45.882389+00:00"
   },
   {
-    "title": "Gratitude in the Time of Private Equity",
-    "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-    "summary": " Article URL:  https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/  \n Comments URL:  https://news.ycombinator.com/item?id=51098599  \n Points: 48 \n # Comments: 13 ",
+    "title": "ChatGPT is not your friend",
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "summary": " Article URL:  http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html  \n Comments URL:  https://news.ycombinator.com/item?id=51112813  \n Points: 181 \n # Comments: 194 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481638+00:00"
+    "researched_at": "2026-12-30T07:57:45.882397+00:00"
   },
   {
-    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-    "url": "https://facebookresearch.github.io/DeFormer/",
-    "summary": " Article URL:  https://facebookresearch.github.io/DeFormer/  \n Comments URL:  https://news.ycombinator.com/item?id=51098063  \n Points: 36 \n # Comments: 12 ",
+    "title": "Beating Neural Nets with Code",
+    "url": "https://trinkle23897.github.io/beating-neural-nets/",
+    "summary": " Article URL:  https://trinkle23897.github.io/beating-neural-nets/  \n Comments URL:  https://news.ycombinator.com/item?id=51115249  \n Points: 34 \n # Comments: 4 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481642+00:00"
+    "researched_at": "2026-12-30T07:57:45.882383+00:00"
   },
   {
-    "title": "Check if Claude Desktop's hidden device check ran on your computer",
-    "url": "https://github.com/LayoutXML/Umber-Finch-check",
-    "summary": " Article URL:  https://github.com/LayoutXML/Umber-Finch-check  \n Comments URL:  https://news.ycombinator.com/item?id=51093851  \n Points: 916 \n # Comments: 318 ",
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "summary": " Article URL:  https://wakefield.co/research/glibc-local-privilege-escalation  \n Comments URL:  https://news.ycombinator.com/item?id=51109070  \n Points: 1038 \n # Comments: 425 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481664+00:00"
+    "researched_at": "2026-12-30T07:57:45.882433+00:00"
   },
   {
-    "title": "Building a joyful and extensive font-testing machine",
-    "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
-    "summary": " Article URL:  https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/  \n Comments URL:  https://news.ycombinator.com/item?id=51100388  \n Points: 4 \n # Comments: 0 ",
+    "title": "5.4M Solar Panels",
+    "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+    "summary": " Article URL:  https://tech.marksblogg.com/american-solar-farms-v3.html  \n Comments URL:  https://news.ycombinator.com/item?id=51109261  \n Points: 109 \n # Comments: 53 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481599+00:00"
-  },
-  {
-    "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
-    "url": "https://github.com/JacksonDam/32Silicon",
-    "summary": " Article URL:  https://github.com/JacksonDam/32Silicon  \n Comments URL:  https://news.ycombinator.com/item?id=51099304  \n Points: 9 \n # Comments: 0 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-29T08:23:09.481626+00:00"
+    "researched_at": "2026-12-30T07:57:45.882429+00:00"
   }
 ]
