@@ -1,192 +1,186 @@
 [
   {
-    "title": "The next wave of software innovation will come from removing layers",
-    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-    "summary": " Article URL:  https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers  \n Comments URL:  https://news.ycombinator.com/item?id=51105149  \n Points: 233 \n # Comments: 133 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "software"
-    ],
-    "researched_at": "2026-12-30T07:57:45.882458+00:00"
-  },
-  {
-    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-    "url": "https://john-leitch.github.io/win31.html",
-    "summary": " This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so don't use it in production, but it's good for a game of Solitaire. \n \n Comments URL:  https://news.ycombinator.com/item?id=51104864  \n Points: 157 \n # Comments: 77 ",
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "summary": " Article URL:  https://ladybird.org/posts/windows-alpha/  \n Comments URL:  https://news.ycombinator.com/item?id=51120999  \n Points: 1089 \n # Comments: 496 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-30T07:57:45.882463+00:00"
+    "researched_at": "2026-12-31T07:59:00.322088+00:00"
   },
   {
-    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-    "url": "https://github.com/simeronAI/marlin",
-    "summary": " Article URL:  https://github.com/simeronAI/marlin  \n Comments URL:  https://news.ycombinator.com/item?id=51105330  \n Points: 507 \n # Comments: 132 ",
+    "title": "Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "summary": "  https://www.reuters.com/business/finance/after-weeks-specula...  \n \n Comments URL:  https://news.ycombinator.com/item?id=51125724  \n Points: 525 \n # Comments: 329 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
-      "ai"
+      "business"
     ],
-    "researched_at": "2026-12-30T07:57:45.882455+00:00"
+    "researched_at": "2026-12-31T07:59:00.322041+00:00"
   },
   {
-    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-    "summary": " Article URL:  https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c  \n Comments URL:  https://news.ycombinator.com/item?id=51106581  \n Points: 282 \n # Comments: 34 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-30T07:57:45.882446+00:00"
-  },
-  {
-    "title": "Ask HN: Best short but information dense books?",
-    "url": "https://news.ycombinator.com/item?id=51109767",
-    "summary": " For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” \n \n Comments URL:  https://news.ycombinator.com/item?id=51109767  \n Points: 511 \n # Comments: 358 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 1,
-    "matched_keywords": [
-      "ai"
-    ],
-    "researched_at": "2026-12-30T07:57:45.882423+00:00"
-  },
-  {
-    "title": "Why is everyone making the same game?",
-    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-    "summary": " Article URL:  https://hkattelu.com/blog/why-is-everyone-making-the-same-game/  \n Comments URL:  https://news.ycombinator.com/item?id=51110905  \n Points: 496 \n # Comments: 347 ",
+    "title": "Why I love Julia",
+    "url": "https://blog.ofdisorder.de/blogs/006.html",
+    "summary": " Article URL:  https://blog.ofdisorder.de/blogs/006.html  \n Comments URL:  https://news.ycombinator.com/item?id=51116563  \n Points: 138 \n # Comments: 53 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882406+00:00"
+    "researched_at": "2026-12-31T07:59:00.322109+00:00"
   },
   {
-    "title": "We have forgotten that privacy is a means, not a goal [video]",
-    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-    "summary": " Article URL:  https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal  \n Comments URL:  https://news.ycombinator.com/item?id=51108394  \n Points: 198 \n # Comments: 100 ",
+    "title": "Who gets the moon's radio spectrum?",
+    "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+    "summary": " Article URL:  https://spectrum.ieee.org/moon-radio-spectrum  \n Comments URL:  https://news.ycombinator.com/item?id=51119713  \n Points: 90 \n # Comments: 63 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882436+00:00"
+    "researched_at": "2026-12-31T07:59:00.322103+00:00"
   },
   {
-    "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
-    "url": "https://pentester.ca/blog/troomi",
-    "summary": " Article URL:  https://pentester.ca/blog/troomi  \n Comments URL:  https://news.ycombinator.com/item?id=51108351  \n Points: 172 \n # Comments: 62 ",
+    "title": "We live in a poorly written sci-fi movie",
+    "url": "https://galshaya.com/sci-fi",
+    "summary": " Article URL:  https://galshaya.com/sci-fi  \n Comments URL:  https://news.ycombinator.com/item?id=51128534  \n Points: 118 \n # Comments: 56 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882440+00:00"
+    "researched_at": "2026-12-31T07:59:00.322029+00:00"
   },
   {
-    "title": "TexFont: A font that typesets LaTeX",
-    "url": "https://theblazehen.github.io/texfont/",
-    "summary": " Article URL:  https://theblazehen.github.io/texfont/  \n Comments URL:  https://news.ycombinator.com/item?id=51106701  \n Points: 102 \n # Comments: 13 ",
+    "title": "Vegetables are now half as nutritious than 60 years ago?",
+    "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+    "summary": " Article URL:  https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html  \n Comments URL:  https://news.ycombinator.com/item?id=51120890  \n Points: 341 \n # Comments: 168 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882443+00:00"
+    "researched_at": "2026-12-31T07:59:00.322092+00:00"
   },
   {
-    "title": "String operations are evil",
-    "url": "https://boppreh.com/strings",
-    "summary": " Article URL:  https://boppreh.com/strings  \n Comments URL:  https://news.ycombinator.com/item?id=51110347  \n Points: 153 \n # Comments: 74 ",
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+    "summary": " Article URL:  https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/  \n Comments URL:  https://news.ycombinator.com/item?id=51125217  \n Points: 200 \n # Comments: 70 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882409+00:00"
+    "researched_at": "2026-12-31T07:59:00.322054+00:00"
   },
   {
-    "title": "Small, quirky, needy: building language models from scratch [video]",
-    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-    "summary": " Article URL:  https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch  \n Comments URL:  https://news.ycombinator.com/item?id=51106023  \n Points: 263 \n # Comments: 33 ",
+    "title": "Terminal Graphics Kit",
+    "url": "https://www.tgk.dev/",
+    "summary": " Article URL:  https://www.tgk.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=51123381  \n Points: 160 \n # Comments: 85 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882452+00:00"
+    "researched_at": "2026-12-31T07:59:00.322074+00:00"
   },
   {
-    "title": "Happy 17th Birthday to Krebsonsecurity.com",
-    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-    "summary": " Article URL:  https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/  \n Comments URL:  https://news.ycombinator.com/item?id=51111927  \n Points: 245 \n # Comments: 24 ",
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "summary": " Article URL:  https://github.com/xraymemory/shrooms.md  \n Comments URL:  https://news.ycombinator.com/item?id=51120843  \n Points: 517 \n # Comments: 155 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882400+00:00"
+    "researched_at": "2026-12-31T07:59:00.322100+00:00"
   },
   {
-    "title": "France's National Assembly website defaced",
-    "url": "https://www.assemblee-nationale.fr/",
-    "summary": " Article URL:  https://www.assemblee-nationale.fr/  \n Comments URL:  https://news.ycombinator.com/item?id=51114179  \n Points: 121 \n # Comments: 23 ",
+    "title": "Running Windows NT on a PlayStation 2",
+    "url": "https://rgsilva.com/blog/ps2-nt/",
+    "summary": " Article URL:  https://rgsilva.com/blog/ps2-nt/  \n Comments URL:  https://news.ycombinator.com/item?id=51125610  \n Points: 81 \n # Comments: 59 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882393+00:00"
+    "researched_at": "2026-12-31T07:59:00.322048+00:00"
   },
   {
-    "title": "Europe's Electricity, Live",
-    "url": "https://380kv.eu/",
-    "summary": " Article URL:  https://380kv.eu/  \n Comments URL:  https://news.ycombinator.com/item?id=51106419  \n Points: 676 \n # Comments: 289 ",
+    "title": "Request Your Claude Data",
+    "url": "https://declauding.org/",
+    "summary": " Article URL:  https://declauding.org/  \n Comments URL:  https://news.ycombinator.com/item?id=51128612  \n Points: 241 \n # Comments: 34 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882449+00:00"
+    "researched_at": "2026-12-31T07:59:00.322020+00:00"
   },
   {
-    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-    "summary": " Article URL:  https://www.openwall.com/lists/oss-security/2026/12/29/9  \n Comments URL:  https://news.ycombinator.com/item?id=51109304  \n Points: 224 \n # Comments: 37 ",
+    "title": "RSS is the modern web at a more sensible pace",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "summary": " Article URL:  https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html  \n Comments URL:  https://news.ycombinator.com/item?id=51123718  \n Points: 390 \n # Comments: 152 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882426+00:00"
+    "researched_at": "2026-12-31T07:59:00.322070+00:00"
   },
   {
-    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-    "summary": " Article URL:  https://twitter.com/GeorgeLubaretsi/status/2138044288638337072  \n Comments URL:  https://news.ycombinator.com/item?id=51114459  \n Points: 246 \n # Comments: 106 ",
+    "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+    "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+    "summary": " Article URL:  https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline  \n Comments URL:  https://news.ycombinator.com/item?id=51121758  \n Points: 323 \n # Comments: 267 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882389+00:00"
+    "researched_at": "2026-12-31T07:59:00.322081+00:00"
   },
   {
-    "title": "ChatGPT is not your friend",
-    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-    "summary": " Article URL:  http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html  \n Comments URL:  https://news.ycombinator.com/item?id=51112813  \n Points: 181 \n # Comments: 194 ",
+    "title": "How LLMs work, an intuitive and visual guide",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "summary": " Article URL:  https://www.jonathanlhuang.com/llms/  \n Comments URL:  https://news.ycombinator.com/item?id=51120884  \n Points: 950 \n # Comments: 200 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882397+00:00"
+    "researched_at": "2026-12-31T07:59:00.322095+00:00"
   },
   {
-    "title": "Beating Neural Nets with Code",
-    "url": "https://trinkle23897.github.io/beating-neural-nets/",
-    "summary": " Article URL:  https://trinkle23897.github.io/beating-neural-nets/  \n Comments URL:  https://news.ycombinator.com/item?id=51115249  \n Points: 34 \n # Comments: 4 ",
+    "title": "Down the USB-C rabbit hole",
+    "url": "https://chuck.is/usb-c/",
+    "summary": " Article URL:  https://chuck.is/usb-c/  \n Comments URL:  https://news.ycombinator.com/item?id=51121362  \n Points: 400 \n # Comments: 236 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882383+00:00"
+    "researched_at": "2026-12-31T07:59:00.322084+00:00"
   },
   {
-    "title": "A 26-year-old glibc bug that gives you root without a password",
-    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-    "summary": " Article URL:  https://wakefield.co/research/glibc-local-privilege-escalation  \n Comments URL:  https://news.ycombinator.com/item?id=51109070  \n Points: 1038 \n # Comments: 425 ",
+    "title": "Debunking the cats vs. snakes response time myth",
+    "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+    "summary": " Article URL:  https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/  \n Comments URL:  https://news.ycombinator.com/item?id=51119282  \n Points: 116 \n # Comments: 90 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882433+00:00"
+    "researched_at": "2026-12-31T07:59:00.322106+00:00"
   },
   {
-    "title": "5.4M Solar Panels",
-    "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-    "summary": " Article URL:  https://tech.marksblogg.com/american-solar-farms-v3.html  \n Comments URL:  https://news.ycombinator.com/item?id=51109261  \n Points: 109 \n # Comments: 53 ",
+    "title": "Computer, Please",
+    "url": "https://computerplease.dev/",
+    "summary": " Article URL:  https://computerplease.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=51127216  \n Points: 163 \n # Comments: 49 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-30T07:57:45.882429+00:00"
+    "researched_at": "2026-12-31T07:59:00.322032+00:00"
+  },
+  {
+    "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+    "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+    "summary": " Article URL:  https://twitter.com/Scott_Helme/status/2138230239595503641  \n Comments URL:  https://news.ycombinator.com/item?id=51122603  \n Points: 101 \n # Comments: 31 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-31T07:59:00.322077+00:00"
+  },
+  {
+    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "summary": " Article URL:  https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html  \n Comments URL:  https://news.ycombinator.com/item?id=51125212  \n Points: 157 \n # Comments: 46 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-31T07:59:00.322066+00:00"
+  },
+  {
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "summary": " Article URL:  https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/  \n Comments URL:  https://news.ycombinator.com/item?id=51127182  \n Points: 462 \n # Comments: 118 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 0,
+    "matched_keywords": [],
+    "researched_at": "2026-12-31T07:59:00.322037+00:00"
   }
 ]

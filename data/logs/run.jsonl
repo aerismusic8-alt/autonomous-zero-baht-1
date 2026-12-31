@@ -1378,3 +1378,18 @@
 {"timestamp": "2026-12-30T07:57:45.883755+00:00", "event": "draft_validation", "path": "data/content/drafts/ask-hn-best-short-but-information-dense-books.json", "passed": true, "errors": []}
 {"timestamp": "2026-12-30T07:57:45.883854+00:00", "event": "decision_recorded", "research_items": 20, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
 {"timestamp": "2026-12-30T07:57:45.883908+00:00", "event": "run_completed", "research_count": 20, "draft_count": 5, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
+{"timestamp": "2026-12-31T07:58:58.691448+00:00", "event": "run_started", "project": "AUTONOMOUS ZERO-BAHT BUSINESS OS", "mode": "autonomous-first", "budget_thb": 0}
+{"timestamp": "2026-12-31T07:59:00.223546+00:00", "event": "research_feed_success", "feed": "https://hnrss.org/frontpage", "item_count": 20}
+{"timestamp": "2026-12-31T07:59:00.321304+00:00", "event": "research_feed_failed", "feed": "https://www.reddit.com/r/Entrepreneur/.rss", "error": "HTTPError", "detail": "HTTP Error 404: Not Found"}
+{"timestamp": "2026-12-31T07:59:00.322860+00:00", "event": "draft_created", "draft_id": "ladybird-is-now-available-for-windows", "path": "data/content/drafts/ladybird-is-now-available-for-windows.json"}
+{"timestamp": "2026-12-31T07:59:00.322985+00:00", "event": "draft_created", "draft_id": "cryptographic-algorithm-transitions", "path": "data/content/drafts/cryptographic-algorithm-transitions.json"}
+{"timestamp": "2026-12-31T07:59:00.323070+00:00", "event": "draft_created", "draft_id": "why-i-love-julia", "path": "data/content/drafts/why-i-love-julia.json"}
+{"timestamp": "2026-12-31T07:59:00.323146+00:00", "event": "draft_created", "draft_id": "who-gets-the-moon-s-radio-spectrum", "path": "data/content/drafts/who-gets-the-moon-s-radio-spectrum.json"}
+{"timestamp": "2026-12-31T07:59:00.323224+00:00", "event": "draft_created", "draft_id": "we-live-in-a-poorly-written-sci-fi-movie", "path": "data/content/drafts/we-live-in-a-poorly-written-sci-fi-movie.json"}
+{"timestamp": "2026-12-31T07:59:00.323308+00:00", "event": "draft_validation", "path": "data/content/drafts/ladybird-is-now-available-for-windows.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-31T07:59:00.323362+00:00", "event": "draft_validation", "path": "data/content/drafts/cryptographic-algorithm-transitions.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-31T07:59:00.323407+00:00", "event": "draft_validation", "path": "data/content/drafts/why-i-love-julia.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-31T07:59:00.323449+00:00", "event": "draft_validation", "path": "data/content/drafts/who-gets-the-moon-s-radio-spectrum.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-31T07:59:00.323493+00:00", "event": "draft_validation", "path": "data/content/drafts/we-live-in-a-poorly-written-sci-fi-movie.json", "passed": true, "errors": []}
+{"timestamp": "2026-12-31T07:59:00.323591+00:00", "event": "decision_recorded", "research_items": 20, "drafts_created": 5, "validation_failures": 0, "recommended_action": "human_review_drafts_then_consider_platform_compliant_publishing", "reason": "Drafts passed basic structural checks only; factual and platform review is still required.", "publish_automatically": false}
+{"timestamp": "2026-12-31T07:59:00.323662+00:00", "event": "run_completed", "research_count": 20, "draft_count": 5, "next_action": "human_review_drafts_then_consider_platform_compliant_publishing"}
