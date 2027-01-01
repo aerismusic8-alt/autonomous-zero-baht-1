@@ -1,186 +1,196 @@
 [
   {
-    "title": "Ladybird is now available for Windows",
-    "url": "https://ladybird.org/posts/windows-alpha/",
-    "summary": " Article URL:  https://ladybird.org/posts/windows-alpha/  \n Comments URL:  https://news.ycombinator.com/item?id=51120999  \n Points: 1089 \n # Comments: 496 ",
+    "title": "Squid reveal a different evolutionary route to complex nervous systems",
+    "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+    "summary": " Article URL:  https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/  \n Comments URL:  https://news.ycombinator.com/item?id=51139122  \n Points: 77 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
       "ai"
     ],
-    "researched_at": "2026-12-31T07:59:00.322088+00:00"
+    "researched_at": "2027-01-01T08:26:58.281089+00:00"
   },
   {
-    "title": "Cryptographic Algorithm Transitions",
-    "url": "https://csrc.nist.gov/projects/crypto-transitions",
-    "summary": "  https://www.reuters.com/business/finance/after-weeks-specula...  \n \n Comments URL:  https://news.ycombinator.com/item?id=51125724  \n Points: 525 \n # Comments: 329 ",
+    "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+    "url": "https://henrygetz.github.io/PhotoBomb3D/",
+    "summary": " Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here:  https://henrygetz.github.io/PhotoBomb3D/  I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution. I also made this project out of curiosity to see how well AI can do at understanding 3D objects like origami. It took a fair amount of time iterating with Antigravity and Gemini 4 Hydrogen Xhigh, running asynchronously for a combined 30 hours between check-ins. The orchestrator model I used was Gemini 4 Neon High, which also did a very good job giving design feedback and critique. I included the cube map generation prompt in here as well because it actually took a fair amount of iteration to get right. I also added M",
     "source": "https://hnrss.org/frontpage",
     "score": 1,
     "matched_keywords": [
-      "business"
+      "ai"
     ],
-    "researched_at": "2026-12-31T07:59:00.322041+00:00"
+    "researched_at": "2027-01-01T08:26:58.281028+00:00"
   },
   {
-    "title": "Why I love Julia",
-    "url": "https://blog.ofdisorder.de/blogs/006.html",
-    "summary": " Article URL:  https://blog.ofdisorder.de/blogs/006.html  \n Comments URL:  https://news.ycombinator.com/item?id=51116563  \n Points: 138 \n # Comments: 53 ",
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "url": "https://river.ai/river-1-base",
+    "summary": "  https://x.com/river_ai_inc/status/2138699338805301254  \n \n Comments URL:  https://news.ycombinator.com/item?id=51136885  \n Points: 809 \n # Comments: 193 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2027-01-01T08:26:58.281117+00:00"
+  },
+  {
+    "title": "Humans will walk on the moon again before HS2 is finished",
+    "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+    "summary": " Article URL:  https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished  \n Comments URL:  https://news.ycombinator.com/item?id=51137603  \n Points: 86 \n # Comments: 108 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2027-01-01T08:26:58.281098+00:00"
+  },
+  {
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "summary": " Article URL:  https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions  \n Comments URL:  https://news.ycombinator.com/item?id=51139415  \n Points: 184 \n # Comments: 129 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2027-01-01T08:26:58.281072+00:00"
+  },
+  {
+    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+    "url": "https://github.com/openai/codex/issues/71902",
+    "summary": " Article URL:  https://github.com/openai/codex/issues/71902  \n Comments URL:  https://news.ycombinator.com/item?id=51143884  \n Points: 21 \n # Comments: 5 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2027-01-01T08:26:58.280995+00:00"
+  },
+  {
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "summary": "  https://x.com/DavidRBellamy/status/2138458339247833340   Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain :  https://www.tomshardware.com/tech-industry/cyber-security/cl...   Chat titles and location data erroneously shared with fraud prevention provider :  https://support.claude.com/en/articles/19350237-chat-titles-...  \n \n Comments URL:  https://news.ycombinator.com/item?id=51134890  \n Points: 869 \n # Comments: 606 ",
+    "source": "https://hnrss.org/frontpage",
+    "score": 1,
+    "matched_keywords": [
+      "ai"
+    ],
+    "researched_at": "2027-01-01T08:26:58.281123+00:00"
+  },
+  {
+    "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+    "url": "https://thelastshelf.org/",
+    "summary": " Article URL:  https://thelastshelf.org/  \n Comments URL:  https://news.ycombinator.com/item?id=51137492  \n Points: 361 \n # Comments: 71 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322109+00:00"
+    "researched_at": "2027-01-01T08:26:58.281105+00:00"
   },
   {
-    "title": "Who gets the moon's radio spectrum?",
-    "url": "https://spectrum.ieee.org/moon-radio-spectrum",
-    "summary": " Article URL:  https://spectrum.ieee.org/moon-radio-spectrum  \n Comments URL:  https://news.ycombinator.com/item?id=51119713  \n Points: 90 \n # Comments: 63 ",
+    "title": "The Joy of Kintsugi",
+    "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+    "summary": " Article URL:  https://www.autodidacts.io/the-joy-of-kintsugi/  \n Comments URL:  https://news.ycombinator.com/item?id=51142878  \n Points: 52 \n # Comments: 10 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322103+00:00"
+    "researched_at": "2027-01-01T08:26:58.281040+00:00"
   },
   {
-    "title": "We live in a poorly written sci-fi movie",
-    "url": "https://galshaya.com/sci-fi",
-    "summary": " Article URL:  https://galshaya.com/sci-fi  \n Comments URL:  https://news.ycombinator.com/item?id=51128534  \n Points: 118 \n # Comments: 56 ",
+    "title": "The $25B Eigenvector (2006) [pdf]",
+    "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+    "summary": " Article URL:  https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=51140829  \n Points: 88 \n # Comments: 31 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322029+00:00"
+    "researched_at": "2027-01-01T08:26:58.281053+00:00"
   },
   {
-    "title": "Vegetables are now half as nutritious than 60 years ago?",
-    "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-    "summary": " Article URL:  https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html  \n Comments URL:  https://news.ycombinator.com/item?id=51120890  \n Points: 341 \n # Comments: 168 ",
+    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+    "url": "https://news.ycombinator.com/item?id=51139671",
+    "summary": " Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6 Pretty much untrustable now... Maybe I'll switch to codex. \n \n Comments URL:  https://news.ycombinator.com/item?id=51139671  \n Points: 515 \n # Comments: 379 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322092+00:00"
+    "researched_at": "2027-01-01T08:26:58.281062+00:00"
   },
   {
-    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-    "summary": " Article URL:  https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/  \n Comments URL:  https://news.ycombinator.com/item?id=51125217  \n Points: 200 \n # Comments: 70 ",
+    "title": "Optimus Gen 3 plays soccer [video]",
+    "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+    "summary": "  https://x.com/Tesla/status/2138675713834365309  \n \n Comments URL:  https://news.ycombinator.com/item?id=51137210  \n Points: 99 \n # Comments: 77 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322054+00:00"
+    "researched_at": "2027-01-01T08:26:58.281109+00:00"
   },
   {
-    "title": "Terminal Graphics Kit",
-    "url": "https://www.tgk.dev/",
-    "summary": " Article URL:  https://www.tgk.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=51123381  \n Points: 160 \n # Comments: 85 ",
+    "title": "Open Problems in History",
+    "url": "https://historyproblems.com/about",
+    "summary": " The list is at  https://historyproblems.com/  \n \n Comments URL:  https://news.ycombinator.com/item?id=51139625  \n Points: 154 \n # Comments: 46 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322074+00:00"
+    "researched_at": "2027-01-01T08:26:58.281066+00:00"
   },
   {
-    "title": "Shrooms.md – recreational drugs for your agent",
-    "url": "https://github.com/xraymemory/shrooms.md",
-    "summary": " Article URL:  https://github.com/xraymemory/shrooms.md  \n Comments URL:  https://news.ycombinator.com/item?id=51120843  \n Points: 517 \n # Comments: 155 ",
+    "title": "Keeping SSH keys off my laptop",
+    "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+    "summary": " Article URL:  https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/  \n Comments URL:  https://news.ycombinator.com/item?id=51141224  \n Points: 90 \n # Comments: 26 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322100+00:00"
+    "researched_at": "2027-01-01T08:26:58.281045+00:00"
   },
   {
-    "title": "Running Windows NT on a PlayStation 2",
-    "url": "https://rgsilva.com/blog/ps2-nt/",
-    "summary": " Article URL:  https://rgsilva.com/blog/ps2-nt/  \n Comments URL:  https://news.ycombinator.com/item?id=51125610  \n Points: 81 \n # Comments: 59 ",
+    "title": "Home Assistant, beyond the light switch",
+    "url": "https://dr-knz.net/ha/",
+    "summary": " Article URL:  https://dr-knz.net/ha/  \n Comments URL:  https://news.ycombinator.com/item?id=51133521  \n Points: 160 \n # Comments: 83 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322048+00:00"
+    "researched_at": "2027-01-01T08:26:58.281128+00:00"
   },
   {
-    "title": "Request Your Claude Data",
-    "url": "https://declauding.org/",
-    "summary": " Article URL:  https://declauding.org/  \n Comments URL:  https://news.ycombinator.com/item?id=51128612  \n Points: 241 \n # Comments: 34 ",
+    "title": "Grok 5",
+    "url": "https://spacexsi.com/news/grok-5",
+    "summary": " Article URL:  https://spacexsi.com/news/grok-5  \n Comments URL:  https://news.ycombinator.com/item?id=51138528  \n Points: 933 \n # Comments: 654 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322020+00:00"
+    "researched_at": "2027-01-01T08:26:58.281093+00:00"
   },
   {
-    "title": "RSS is the modern web at a more sensible pace",
-    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-    "summary": " Article URL:  https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html  \n Comments URL:  https://news.ycombinator.com/item?id=51123718  \n Points: 390 \n # Comments: 152 ",
+    "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+    "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+    "summary": " Article URL:  https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/  \n Comments URL:  https://news.ycombinator.com/item?id=51143406  \n Points: 75 \n # Comments: 14 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322070+00:00"
+    "researched_at": "2027-01-01T08:26:58.281035+00:00"
   },
   {
-    "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-    "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-    "summary": " Article URL:  https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline  \n Comments URL:  https://news.ycombinator.com/item?id=51121758  \n Points: 323 \n # Comments: 267 ",
+    "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+    "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+    "summary": " Article URL:  https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf  \n Comments URL:  https://news.ycombinator.com/item?id=51139410  \n Points: 51 \n # Comments: 12 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322081+00:00"
+    "researched_at": "2027-01-01T08:26:58.281077+00:00"
   },
   {
-    "title": "How LLMs work, an intuitive and visual guide",
-    "url": "https://www.jonathanlhuang.com/llms/",
-    "summary": " Article URL:  https://www.jonathanlhuang.com/llms/  \n Comments URL:  https://news.ycombinator.com/item?id=51120884  \n Points: 950 \n # Comments: 200 ",
+    "title": "Bliss lies on the other side of boredom",
+    "url": "https://www.henrikkarlsson.xyz/p/boredom",
+    "summary": " Article URL:  https://www.henrikkarlsson.xyz/p/boredom  \n Comments URL:  https://news.ycombinator.com/item?id=51136895  \n Points: 89 \n # Comments: 6 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322095+00:00"
+    "researched_at": "2027-01-01T08:26:58.281113+00:00"
   },
   {
-    "title": "Down the USB-C rabbit hole",
-    "url": "https://chuck.is/usb-c/",
-    "summary": " Article URL:  https://chuck.is/usb-c/  \n Comments URL:  https://news.ycombinator.com/item?id=51121362  \n Points: 400 \n # Comments: 236 ",
+    "title": "Ask HN: Good alternatives to Claude?",
+    "url": "https://news.ycombinator.com/item?id=51139409",
+    "summary": " OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I  really  liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches. Astra is currently ...  OK , but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5? \n \n Comments URL:  https://news.ycombinator.com/item?id=51139409  \n Points: 308 \n # Comments: 183 ",
     "source": "https://hnrss.org/frontpage",
     "score": 0,
     "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322084+00:00"
-  },
-  {
-    "title": "Debunking the cats vs. snakes response time myth",
-    "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-    "summary": " Article URL:  https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/  \n Comments URL:  https://news.ycombinator.com/item?id=51119282  \n Points: 116 \n # Comments: 90 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322106+00:00"
-  },
-  {
-    "title": "Computer, Please",
-    "url": "https://computerplease.dev/",
-    "summary": " Article URL:  https://computerplease.dev/  \n Comments URL:  https://news.ycombinator.com/item?id=51127216  \n Points: 163 \n # Comments: 49 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322032+00:00"
-  },
-  {
-    "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-    "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-    "summary": " Article URL:  https://twitter.com/Scott_Helme/status/2138230239595503641  \n Comments URL:  https://news.ycombinator.com/item?id=51122603  \n Points: 101 \n # Comments: 31 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322077+00:00"
-  },
-  {
-    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-    "summary": " Article URL:  https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html  \n Comments URL:  https://news.ycombinator.com/item?id=51125212  \n Points: 157 \n # Comments: 46 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322066+00:00"
-  },
-  {
-    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-    "summary": " Article URL:  https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/  \n Comments URL:  https://news.ycombinator.com/item?id=51127182  \n Points: 462 \n # Comments: 118 ",
-    "source": "https://hnrss.org/frontpage",
-    "score": 0,
-    "matched_keywords": [],
-    "researched_at": "2026-12-31T07:59:00.322037+00:00"
+    "researched_at": "2027-01-01T08:26:58.281084+00:00"
   }
 ]
